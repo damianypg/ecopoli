@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Clasificar residuo</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1F5E43}a:hover{color:#164530}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #11151C; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #16181D; box-sizing: border-box">
+
+  <div style="position: absolute; left: 0; top: 0; width: 390px; height: 480px; background: #1A2029">
+    <div style="position: absolute; left: 0; right: 0; top: 24px; padding: 0 20px; display: flex; justify-content: space-between; align-items: center; box-sizing: border-box">
+      <a href="Main.dc.html" aria-label="Cerrar cámara" style="width: 44px; height: 44px; border-radius: 22px; background: rgba(255,255,255,0.14); display: flex; align-items: center; justify-content: center; color: #FFFFFF">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </a>
+      <span style="font-size: 16px; font-weight: 700; color: #FFFFFF">Clasificar residuo</span>
+      <button aria-label="Activar flash" style="width: 44px; height: 44px; border-radius: 22px; background: rgba(255,255,255,0.14); border: 0; display: flex; align-items: center; justify-content: center; color: #FFFFFF; cursor: pointer">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg>
+      </button>
+    </div>
+
+    <div style="position: absolute; left: 105px; top: 110px; width: 180px; height: 280px">
+      <span style="position: absolute; left: 0; top: 0; width: 34px; height: 34px; border-left: 4px solid #9FD3B4; border-top: 4px solid #9FD3B4; border-top-left-radius: 14px"></span>
+      <span style="position: absolute; right: 0; top: 0; width: 34px; height: 34px; border-right: 4px solid #9FD3B4; border-top: 4px solid #9FD3B4; border-top-right-radius: 14px"></span>
+      <span style="position: absolute; left: 0; bottom: 0; width: 34px; height: 34px; border-left: 4px solid #9FD3B4; border-bottom: 4px solid #9FD3B4; border-bottom-left-radius: 14px"></span>
+      <span style="position: absolute; right: 0; bottom: 0; width: 34px; height: 34px; border-right: 4px solid #9FD3B4; border-bottom: 4px solid #9FD3B4; border-bottom-right-radius: 14px"></span>
+      <svg role="img" aria-label="Botella detectada en la cámara" width="180" height="280" viewBox="0 0 180 280" style="position: absolute; left: 0; top: 0">
+        <rect x="74" y="34" width="32" height="22" rx="4" fill="#4C6A8C"/>
+        <path d="M78 56h24v18c0 8 22 20 22 44v120c0 10-8 16-18 16H74c-10 0-18-6-18-16V118c0-24 22-36 22-44z" fill="#5F84AD" fill-opacity="0.55" stroke="#A9C7F0" stroke-width="2"/>
+        <rect x="58" y="140" width="64" height="44" rx="4" fill="#A9C7F0" fill-opacity="0.6"/>
+      </svg>
+      <span style="position: absolute; left: 50%; top: -38px; transform: translateX(-50%); white-space: nowrap; background: #9FD3B4; color: #11151C; font-size: 13px; font-weight: 700; padding: 6px 12px; border-radius: 14px">Botella plástica · 94 %</span>
+    </div>
+  </div>
+
+  <section style="position: absolute; left: 0; right: 0; top: 444px; bottom: 0; background: #FAF9F7; border-top-left-radius: 28px; border-top-right-radius: 28px; padding: 12px 20px 24px; display: flex; flex-direction: column; gap: 14px; box-sizing: border-box">
+    <span style="align-self: center; width: 40px; height: 4px; border-radius: 2px; background: #D3D1CB"></span>
+
+    <div style="display: flex; justify-content: space-between; align-items: center">
+      <div style="display: flex; flex-direction: column; gap: 2px">
+        <span style="font-size: 13px; color: #5E6168">Resultado</span>
+        <h1 style="margin: 0; font-size: 21px; font-weight: 800">Botella de plástico (PET)</h1>
+      </div>
+    </div>
+
+    <div style="background: #1F6FB2; color: #FFFFFF; border-radius: 20px; padding: 16px; display: flex; align-items: center; gap: 14px">
+      <span style="width: 52px; height: 52px; border-radius: 14px; background: rgba(255,255,255,0.18); display: flex; align-items: center; justify-content: center; flex-shrink: 0">
+        <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"/><path d="M10 4h4"/><path d="M6 7l1 13a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1l1-13"/><path d="M10 11v6M14 11v6"/></svg>
+      </span>
+      <div style="display: flex; flex-direction: column; gap: 2px">
+        <span style="font-size: 13px; color: #DCE9F7">Va en el tacho</span>
+        <span style="font-size: 20px; font-weight: 800">Azul · Reciclables</span>
+      </div>
+    </div>
+
+    <p style="margin: 0; font-size: 14px; line-height: 1.45; color: #3B3E45">Vacíala, enjuágala y aplástala antes de botarla. La tapa también es reciclable.</p>
+
+    <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px">
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 10px; font-weight: 600; color: #3B3E45; text-align: center"><span style="width: 100%; height: 8px; border-radius: 4px; background: #1F6FB2"></span>Reciclables</div>
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 10px; font-weight: 600; color: #3B3E45; text-align: center"><span style="width: 100%; height: 8px; border-radius: 4px; background: #237A4B"></span>Orgánicos</div>
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 10px; font-weight: 600; color: #3B3E45; text-align: center"><span style="width: 100%; height: 8px; border-radius: 4px; background: #1E1E1E"></span>No reciclables</div>
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 10px; font-weight: 600; color: #3B3E45; text-align: center"><span style="width: 100%; height: 8px; border-radius: 4px; background: #C62F2F"></span>Peligrosos</div>
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 10px; font-weight: 600; color: #3B3E45; text-align: center"><span style="width: 100%; height: 8px; border-radius: 4px; background: #E07B1A"></span>Especiales</div>
+    </div>
+
+    <div style="display: flex; gap: 10px; margin-top: auto">
+      <button style="flex: 1; height: 52px; border-radius: 18px; border: 1px solid #D3D1CB; background: #FAF9F7; font-family: inherit; font-size: 15px; font-weight: 700; color: #16181D; cursor: pointer">Corregir</button>
+      <a href="Clasificar.dc.html" style="flex: 1.4; height: 52px; border-radius: 18px; background: #1C2433; color: #FFFFFF; display: flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; font-size: 15px; font-weight: 700">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></svg>Clasificar otro</a>
+    </div>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

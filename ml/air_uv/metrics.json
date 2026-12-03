@@ -1,0 +1,124 @@
+{
+  "generado": "2026-12-02T06:10:15+00:00",
+  "datos": "Open-Meteo Air Quality API (CAMS global), Riobamba, horario",
+  "planteamiento": "Cada día a las 00:00 se pronostican sus 24 horas con datos hasta las 23:00 del día anterior.",
+  "metrica": "MAE (error absoluto medio) en unidades de la variable",
+  "modelo": "HistGradientBoostingRegressor (scikit-learn); pérdida elegida en validación (ver perdida_elegida)",
+  "features": [
+    "hour",
+    "dow",
+    "doy_sin",
+    "doy_cos",
+    "sun_elev",
+    "lag24",
+    "lag48",
+    "lag168",
+    "prev_mean",
+    "prev_max",
+    "last_obs"
+  ],
+  "limpieza": {
+    "filas_originales": 37968,
+    "duplicados_quitados": 0,
+    "horas_en_rango": 37949,
+    "valores_imposibles": {
+      "pm2_5": 0,
+      "pm10": 0,
+      "ozone": 0,
+      "nitrogen_dioxide": 25,
+      "carbon_monoxide": 0,
+      "us_aqi": 0,
+      "uv_index": 0,
+      "uv_index_clear_sky": 0
+    },
+    "huecos_rellenados": {
+      "pm2_5": 0,
+      "pm10": 0,
+      "ozone": 0,
+      "nitrogen_dioxide": 25,
+      "carbon_monoxide": 0,
+      "us_aqi": 0,
+      "uv_index": 0,
+      "uv_index_clear_sky": 0
+    },
+    "faltantes_finales": {
+      "pm2_5": 0,
+      "pm10": 0,
+      "ozone": 0,
+      "nitrogen_dioxide": 0,
+      "carbon_monoxide": 0,
+      "us_aqi": 24,
+      "uv_index": 0,
+      "uv_index_clear_sky": 0
+    },
+    "desde": "2022-08-03T19:00:00",
+    "hasta": "2026-12-01T23:00:00"
+  },
+  "resultados": {
+    "uv_index": {
+      "filas_entrenamiento": 29021,
+      "filas_prueba": 8760,
+      "entrenamiento": [
+        "2022-08-10T19:00:00",
+        "2025-12-01T23:00:00"
+      ],
+      "prueba": [
+        "2025-12-02T00:00:00",
+        "2026-12-01T23:00:00"
+      ],
+      "validacion": [
+        "2024-12-02T00:00:00",
+        "2025-12-01T23:00:00"
+      ],
+      "mae_validacion_por_perdida": {
+        "squared_error": 1.372,
+        "absolute_error": 3.452
+      },
+      "perdida_elegida": "squared_error",
+      "mae_todas_las_horas": {
+        "persistencia": 0.63,
+        "climatologia": 0.64,
+        "modelo": 0.598
+      },
+      "mae_horas_de_sol_7_17": {
+        "persistencia": 1.374,
+        "climatologia": 1.391,
+        "modelo": 1.292
+      },
+      "mejora_vs_persistencia_pct": 6.0,
+      "mejora_vs_mejor_baseline_pct": 6.0,
+      "modelo_gana_a_persistencia": true,
+      "modelo_gana_a_ambos_baselines": true
+    },
+    "pm2_5": {
+      "filas_entrenamiento": 29021,
+      "filas_prueba": 8760,
+      "entrenamiento": [
+        "2022-08-10T19:00:00",
+        "2025-12-01T23:00:00"
+      ],
+      "prueba": [
+        "2025-12-02T00:00:00",
+        "2026-12-01T23:00:00"
+      ],
+      "validacion": [
+        "2024-12-02T00:00:00",
+        "2025-12-01T23:00:00"
+      ],
+      "mae_validacion_por_perdida": {
+        "squared_error": 3.216,
+        "absolute_error": 2.913
+      },
+      "perdida_elegida": "absolute_error",
+      "mae_todas_las_horas": {
+        "persistencia": 3.716,
+        "climatologia": 3.727,
+        "modelo": 2.602
+      },
+      "mejora_vs_persistencia_pct": 30.0,
+      "mejora_vs_mejor_baseline_pct": 30.0,
+      "modelo_gana_a_persistencia": true,
+      "modelo_gana_a_ambos_baselines": true
+    }
+  }
+}

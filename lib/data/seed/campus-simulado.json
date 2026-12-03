@@ -1,0 +1,4310 @@
+{
+ "_nota": "DATOS SIMULADOS para la demo de EcoPoli. No son relevamientos reales del campus. Generado por ml/bins/generate_seed.py a partir de ml/bins/simulate.py.",
+ "generatedAt": "2026-12-01T17:00:00Z",
+ "bins": [
+  {
+   "id": "5c290462-5453-48f2-97a4-a474e2f933ee",
+   "location": {
+    "lat": -1.650453,
+    "lon": -78.684473
+   },
+   "color": "negro",
+   "category": "no_reciclables",
+   "capacityL": 240,
+   "condition": "sin_tapa",
+   "fillLevel": "medio",
+   "litterAround": "poca",
+   "photoUrl": null,
+   "notes": "Dato simulado para la demo.",
+   "recordedBy": "simulación",
+   "recordedAt": "2026-04-07T07:00:00Z",
+   "campusZone": "Noroeste",
+   "simulated": true
+  },
+  {
+   "id": "8cbde029-f585-4701-a224-64cb8454395d",
+   "location": {
+    "lat": -1.650594,
+    "lon": -78.684446
+   },
+   "color": "azul",
+   "category": "reciclables",
+   "capacityL": 80,
+   "condition": "danado",
+   "fillLevel": "lleno",
+   "litterAround": "ninguna",
+   "photoUrl": null,
+   "notes": "Dato simulado para la demo.",
+   "recordedBy": "simulación",
+   "recordedAt": "2026-04-06T07:00:00Z",
+   "campusZone": "Noroeste",
+   "simulated": true
+  },
+  {
+   "id": "f2172f83-6bdf-415b-8d9f-612b8b873c30",
+   "location": {
+    "lat": -1.650522,
+    "lon": -78.684624
+   },
+   "color": "negro",
+   "category": "no_reciclables",
+   "capacityL": 80,
+   "condition": "bueno",
+   "fillLevel": "vacio",
+   "litterAround": "ninguna",
+   "photoUrl": null,
+   "notes": "Dato simulado para la demo.",
+   "recordedBy": "simulación",
+   "recordedAt": "2026-04-19T07:00:00Z",
+   "campusZone": "Noroeste",
+   "simulated": true
+  },
+  {
+   "id": "213d5299-4ed7-4828-bfc4-ffb236c987db",
+   "location": {
+    "lat": -1.649,
+    "lon": -78.684955
+   },
+   "color": "azul",
+   "category": "reciclables",
+   "capacityL": 240,
+   "condition": "bueno",
+   "fillLevel": "vacio",
+   "litterAround": "ninguna",
+   "photoUrl": null,
+   "notes": "Dato simulado para la demo.",
+   "recordedBy": "simulación",
+   "recordedAt": "2026-04-18T07:00:00Z",
+   "campusZone": "Noroeste",
+   "simulated": true
+  },
+  {
+   "id": "4714bfd0-844c-4eea-bd3e-33cb1781c172",
+   "location": {
+    "lat": -1.649093,
+    "lon": -78.685034
+   },
+   "color": "negro",
+   "category": "no_reciclables",
+   "capacityL": 80,
+   "condition": "danado",
+   "fillLevel": "medio",
+   "litterAround": "ninguna",
+   "photoUrl": null,
+   "notes": "Dato simulado para la demo.",
+   "recordedBy": "simulación",
+   "recordedAt": "2026-04-18T07:00:00Z",
+   "campusZone": "Noroeste",
+   "simulated": true
+  },
+  {
+   "id": "49e14a96-da21-4201-921f-c648bc4a5b71",
+   "location": {
+    "lat": -1.653446,
+    "lon": -78.6805
+   },
+   "color": "azul",
+   "category": "reciclables",
+   "capacityL": 240,
+   "condition": "sin_tapa",
+   "fillLevel": "medio",
+   "litterAround": "ninguna",
+   "photoUrl": null,
+   "notes": "Dato simulado para la demo.",
+   "recordedBy": "simulación",
+   "recordedAt": "2026-04-06T07:00:00Z",
+   "campusZone": "Centro",
+   "simulated": true
+  },
+  {
+   "id": "b916b5a2-4d88-492d-afcb-79c61042c0c2",
+   "location": {
+    "lat": -1.654523,
+    "lon": -78.678461
+   },
+   "color": "azul",
+   "category": "reciclables",
+   "capacityL": 120,
+   "condition": "bueno",
+   "fillLevel": "vacio",
+   "litterAround": "poca",
+   "photoUrl": null,
+   "notes": "Dato simulado para la demo.",
+   "recordedBy": "simulación",
+   "recordedAt": "2026-04-12T07:00:00Z",
+   "campusZone": "Centro",
+   "simulated": true
+  },
+  {
+   "id": "4d532103-86d2-4347-9009-5d3799f6fdc6",
+   "location": {
+    "lat": -1.654441,
+    "lon": -78.678601
+   },
+   "color": "azul",
+   "category": "reciclables",
+   "capacityL": 120,
+   "condition": "danado",
+   "fillLevel": "medio",
+   "litterAround": "ninguna",
+   "photoUrl": null,
+   "notes": "Dato simulado para la demo.",
+   "recordedBy": "simulación",
+   "recordedAt": "2026-04-12T07:00:00Z",
+   "campusZone": "Centro",
+   "simulated": true
+  },
+  {
+   "id": "97fdb45d-8f36-4a8e-af4d-ef743fdd78e8",
+   "location": {
+    "lat": -1.655955,
+    "lon": -78.676456
+   },
+   "color": "negro",
+   "category": "no_reciclables",
+   "capacityL": 120,
+   "condition": "bueno",
+   "fillLevel": "lleno",
+   "litterAround": "poca",
+   "photoUrl": null,
+   "notes": "Dato simulado para la demo.",
+   "recordedBy": "simulación",
+   "recordedAt": "2026-04-17T07:00:00Z",
+   "campusZone": "Sureste",
+   "simulated": true
+  },
+  {
+   "id": "3a3dd769-356b-47a0-a202-48fbad3aa6c5",
+   "location": {
+    "lat": -1.652931,
+    "lon": -78.681747
+   },
+   "color": "negro",
+   "category": "no_reciclables",
+   "capacityL": 60,
+   "condition": "bueno",
+   "fillLevel": "medio",
+   "litterAround": "poca",
+   "photoUrl": null,
+   "notes": "Dato simulado para la demo.",
+   "recordedBy": "simulación",
+   "recordedAt": "2026-04-08T07:00:00Z",
+   "campusZone": "Centro",
+   "simulated": true
+  },
+  {
+   "id": "7dbaa778-d7e0-4520-b96c-f2675a2b620a",
+   "location": {
+    "lat": -1.657624,
+    "lon": -78.677716
+   },
+   "color": "negro",
+   "category": "no_reciclables",
+   "capacityL": 240,
+   "condition": "bueno",
+   "fillLevel": "medio",
+   "litterAround": "mucha",
+   "photoUrl": null,
+   "notes": "Dato simulado para la demo.",
+   "recordedBy": "simulación",
+   "recordedAt": "2026-04-17T07:00:00Z",
+   "campusZone": "Centro",
+   "simulated": true
+  },
+  {
+   "id": "086ea1a5-83e7-4b18-b4ff-5d44c8f051a2",
+   "location": {
+    "lat": -1.654394,
+    "lon": -78.673439
+   },
+   "color": "negro",
+   "category": "no_reciclables",
+   "capacityL": 120,
+   "condition": "bueno",
+   "fillLevel": "medio",
+   "litterAround": "ninguna",
+   "photoUrl": null,
+   "notes": "Dato simulado para la demo.",
+   "recordedBy": "simulación",
+   "recordedAt": "2026-04-17T07:00:00Z",
+   "campusZone": "Sureste",
+   "simulated": true
+  },
+  {
+   "id": "85d209da-bce9-4f6b-a8a4-75011d126b37",
+   "location": {
+    "lat": -1.648474,
+    "lon": -78.683181
+   },
+   "color": "azul",
+   "category": "reciclables",
+   "capacityL": 120,
+   "condition": "bueno",
+   "fillLevel": "lleno",
+   "litterAround": "ninguna",
+   "photoUrl": null,
+   "notes": "Dato simulado para la demo.",
+   "recordedBy": "simulación",
+   "recordedAt": "2026-04-10T07:00:00Z",
+   "campusZone": "Noroeste",
+   "simulated": true
+  },
+  {
+   "id": "478f25d6-6f76-419d-a8c1-750ff5166882",
+   "location": {
+    "lat": -1.650235,
+    "lon": -78.682807
+   },
+   "color": "negro",
+   "category": "no_reciclables",
+   "capacityL": 60,
+   "condition": "bueno",
+   "fillLevel": "medio",
+   "litterAround": "poca",
+   "photoUrl": null,
+   "notes": "Dato simulado para la demo.",
+   "recordedBy": "simulación",
+   "recordedAt": "2026-04-12T07:00:00Z",
+   "campusZone": "Noroeste",
+   "simulated": true
+  },
+  {
+   "id": "30b17dbd-4793-4cc0-8158-a0e829162084",
+   "location": {
+    "lat": -1.65279,
+    "lon": -78.683773
+   },
+   "color": "verde",
+   "category": "organicos",
+   "capacityL": 60,
+   "condition": "bueno",
+   "fillLevel": "medio",
+   "litterAround": "ninguna",
+   "photoUrl": null,
+   "notes": "Dato simulado para la demo.",
+   "recordedBy": "simulación",
+   "recordedAt": "2026-04-17T07:00:00Z",
+   "campusZone": "Noroeste",
+   "simulated": true
+  },
+  {
+   "id": "0af3d7cc-d834-4251-b4c5-3924742c79b9",
+   "location": {
+    "lat": -1.65723,
+    "lon": -78.67571
+   },
+   "color": "azul",
+   "category": "reciclables",
+   "capacityL": 120,
+   "condition": "sin_tapa",
+   "fillLevel": "medio",
+   "litterAround": "poca",
+   "photoUrl": null,
+   "notes": "Dato simulado para la demo.",
+   "recordedBy": "simulación",
+   "recordedAt": "2026-04-06T07:00:00Z",
+   "campusZone": "Sureste",
+   "simulated": true
+  },
+  {
+   "id": "efbededf-0d7f-42ab-b090-8e3a86c497ae",
+   "location": {
+    "lat": -1.656169,
+    "lon": -78.672707
+   },
+   "color": "negro",
+   "category": "no_reciclables",
+   "capacityL": 240,
+   "condition": "bueno",
+   "fillLevel": "vacio",
+   "litterAround": "mucha",
+   "photoUrl": null,
+   "notes": "Dato simulado para la demo.",
+   "recordedBy": "simulación",
+   "recordedAt": "2026-04-19T07:00:00Z",
+   "campusZone": "Sureste",
+   "simulated": true
+  },
+  {
+   "id": "e091e626-f8d1-4e7a-a5ff-c1672114b2c4",
+   "location": {
+    "lat": -1.657521,
+    "lon": -78.675619
+   },
+   "color": "rojo",
+   "category": "peligrosos",
+   "capacityL": 120,
+   "condition": "bueno",
+   "fillLevel": "vacio",
+   "litterAround": "poca",
+   "photoUrl": null,
+   "notes": "Dato simulado para la demo.",
+   "recordedBy": "simulación",
+   "recordedAt": "2026-04-13T07:00:00Z",
+   "campusZone": "Sureste",
+   "simulated": true
+  },
+  {
+   "id": "0a7cdb42-c64b-4fef-9fe9-50bb8109410f",
+   "location": {
+    "lat": -1.650571,
+    "lon": -78.683301
+   },
+   "color": "negro",
+   "category": "no_reciclables",
+   "capacityL": 120,
+   "condition": "bueno",
+   "fillLevel": "lleno",
+   "litterAround": "poca",
+   "photoUrl": null,
+   "notes": "Dato simulado para la demo.",
+   "recordedBy": "simulación",
+   "recordedAt": "2026-04-17T07:00:00Z",
+   "campusZone": "Noroeste",
+   "simulated": true
+  },
+  {
+   "id": "d79da7fa-c04b-4655-9e34-b3c6ae98ef5b",
+   "location": {
+    "lat": -1.648976,
+    "lon": -78.683659
+   },
+   "color": "azul",
+   "category": "reciclables",
+   "capacityL": 240,
+   "condition": "bueno",
+   "fillLevel": "desbordado",
+   "litterAround": "ninguna",
+   "photoUrl": null,
+   "notes": "Dato simulado para la demo.",
+   "recordedBy": "simulación",
+   "recordedAt": "2026-04-09T07:00:00Z",
+   "campusZone": "Noroeste",
+   "simulated": true
+  }
+ ],
+ "litterReports": [
+  {
+   "id": "6def9b97-391a-4aa8-821c-cfcfdca51364",
+   "location": {
+    "lat": -1.65984,
+    "lon": -78.678609
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-11T09:50:00Z",
+   "simulated": true
+  },
+  {
+   "id": "8f8a3fad-1a83-448f-b6de-a821e3f9339d",
+   "location": {
+    "lat": -1.650543,
+    "lon": -78.684558
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-11T16:42:00Z",
+   "simulated": true
+  },
+  {
+   "id": "ce999a8a-af9e-4ec3-ad60-228db8fbe066",
+   "location": {
+    "lat": -1.656787,
+    "lon": -78.674634
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-04T09:26:00Z",
+   "simulated": true
+  },
+  {
+   "id": "644fc070-cae0-4bf5-9bf2-1fcb3ce8c0f9",
+   "location": {
+    "lat": -1.655851,
+    "lon": -78.676381
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-05-03T07:45:00Z",
+   "simulated": true
+  },
+  {
+   "id": "bebc0dda-9fc0-4f7f-93b8-488386db00ac",
+   "location": {
+    "lat": -1.657977,
+    "lon": -78.677578
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-29T11:41:00Z",
+   "simulated": true
+  },
+  {
+   "id": "234b9369-3221-45ee-8baf-3f45301c5d97",
+   "location": {
+    "lat": -1.65697,
+    "lon": -78.674515
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-04-17T09:17:00Z",
+   "simulated": true
+  },
+  {
+   "id": "96b93684-5974-4d10-8246-90a998c2ee90",
+   "location": {
+    "lat": -1.653383,
+    "lon": -78.680444
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-27T10:36:00Z",
+   "simulated": true
+  },
+  {
+   "id": "e66b4b22-767d-4e96-98ec-cfd42f452c4c",
+   "location": {
+    "lat": -1.656969,
+    "lon": -78.674526
+   },
+   "wasteType": "organicos",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-05-22T14:50:00Z",
+   "simulated": true
+  },
+  {
+   "id": "7c09e4f3-f075-4db5-94f8-f0d67b8d0534",
+   "location": {
+    "lat": -1.6544,
+    "lon": -78.678339
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-16T10:21:00Z",
+   "simulated": true
+  },
+  {
+   "id": "cb123811-89b2-4806-aa16-f44a29b5418c",
+   "location": {
+    "lat": -1.650444,
+    "lon": -78.684503
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-26T13:15:00Z",
+   "simulated": true
+  },
+  {
+   "id": "bf397ef9-d5b4-4f1b-b6f4-d411eda115e1",
+   "location": {
+    "lat": -1.657201,
+    "lon": -78.674474
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-01T07:54:00Z",
+   "simulated": true
+  },
+  {
+   "id": "976d8e55-21eb-4362-bfd5-2b3646663185",
+   "location": {
+    "lat": -1.652264,
+    "lon": -78.681227
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-08-06T12:36:00Z",
+   "simulated": true
+  },
+  {
+   "id": "78d603c9-dc3f-44dc-be64-acafba3fda38",
+   "location": {
+    "lat": -1.650468,
+    "lon": -78.684418
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-04-15T13:26:00Z",
+   "simulated": true
+  },
+  {
+   "id": "0557ab64-fa71-4968-945c-cfc69b53dbbb",
+   "location": {
+    "lat": -1.650421,
+    "lon": -78.684561
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-20T07:48:00Z",
+   "simulated": true
+  },
+  {
+   "id": "98fc5216-3086-4396-b405-a61975f0ba5e",
+   "location": {
+    "lat": -1.654424,
+    "lon": -78.678466
+   },
+   "wasteType": "organicos",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-06-06T07:49:00Z",
+   "simulated": true
+  },
+  {
+   "id": "c1fdd474-4986-4a31-98c6-59aa60216c49",
+   "location": {
+    "lat": -1.649153,
+    "lon": -78.685052
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-23T09:22:00Z",
+   "simulated": true
+  },
+  {
+   "id": "2f0bb1a0-4364-4c10-a3c2-2be3c88410ae",
+   "location": {
+    "lat": -1.654563,
+    "lon": -78.678337
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-06T08:29:00Z",
+   "simulated": true
+  },
+  {
+   "id": "4f51b484-3846-4b55-95e3-3ffb24994f9b",
+   "location": {
+    "lat": -1.656718,
+    "lon": -78.674307
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-16T07:08:00Z",
+   "simulated": true
+  },
+  {
+   "id": "e7eff56e-f592-45a0-bca8-0675eb90c788",
+   "location": {
+    "lat": -1.657288,
+    "lon": -78.674282
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-03T15:33:00Z",
+   "simulated": true
+  },
+  {
+   "id": "4cb055fb-3309-4189-9d35-51d634c6d49f",
+   "location": {
+    "lat": -1.654572,
+    "lon": -78.678494
+   },
+   "wasteType": "organicos",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-05-16T15:15:00Z",
+   "simulated": true
+  },
+  {
+   "id": "d83f5ff9-0c0e-4a92-a665-103c866f7f7d",
+   "location": {
+    "lat": -1.648826,
+    "lon": -78.685049
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-08-23T09:49:00Z",
+   "simulated": true
+  },
+  {
+   "id": "7fe8ec1d-cfbb-41c4-ba8c-0f2ff0389168",
+   "location": {
+    "lat": -1.656957,
+    "lon": -78.674754
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-19T08:12:00Z",
+   "simulated": true
+  },
+  {
+   "id": "c3f251d7-5c04-4c7e-a509-eac7baaa1a26",
+   "location": {
+    "lat": -1.6492,
+    "lon": -78.68499
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-10T07:22:00Z",
+   "simulated": true
+  },
+  {
+   "id": "4bacf9aa-a4e0-43a3-9c3e-6f6e1cce38a0",
+   "location": {
+    "lat": -1.650597,
+    "lon": -78.684423
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-21T12:49:00Z",
+   "simulated": true
+  },
+  {
+   "id": "b8b59b05-7fbf-4a19-9ef1-02730777add1",
+   "location": {
+    "lat": -1.658001,
+    "lon": -78.677539
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-23T08:21:00Z",
+   "simulated": true
+  },
+  {
+   "id": "b4a9fef0-7477-4356-a72d-f9fce9f84eb1",
+   "location": {
+    "lat": -1.654421,
+    "lon": -78.678552
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-05T15:57:00Z",
+   "simulated": true
+  },
+  {
+   "id": "2b7c335b-b4a2-4be5-b345-417c188ed574",
+   "location": {
+    "lat": -1.659936,
+    "lon": -78.678459
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-06T11:10:00Z",
+   "simulated": true
+  },
+  {
+   "id": "04e1f59d-5d4a-4b98-99a7-c0822cdebc91",
+   "location": {
+    "lat": -1.652218,
+    "lon": -78.681288
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-15T13:55:00Z",
+   "simulated": true
+  },
+  {
+   "id": "b1fc6a91-6d00-434f-a876-9f1332308524",
+   "location": {
+    "lat": -1.65351,
+    "lon": -78.680561
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-04-30T08:25:00Z",
+   "simulated": true
+  },
+  {
+   "id": "9d6e1ac3-722d-4e41-85aa-3f518a963b6d",
+   "location": {
+    "lat": -1.654189,
+    "lon": -78.678621
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-19T10:31:00Z",
+   "simulated": true
+  },
+  {
+   "id": "7a99453d-9749-4803-a5f2-e65654d81577",
+   "location": {
+    "lat": -1.654499,
+    "lon": -78.678629
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-05-31T13:27:00Z",
+   "simulated": true
+  },
+  {
+   "id": "4c121019-19bc-4c64-bf0e-459f959e911e",
+   "location": {
+    "lat": -1.658061,
+    "lon": -78.677541
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-11T10:59:00Z",
+   "simulated": true
+  },
+  {
+   "id": "3e6f06a5-41a0-46b3-ae87-66ec2ada422c",
+   "location": {
+    "lat": -1.652243,
+    "lon": -78.681447
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-04T14:23:00Z",
+   "simulated": true
+  },
+  {
+   "id": "508762a6-4bbb-4483-803b-642c59af353f",
+   "location": {
+    "lat": -1.654402,
+    "lon": -78.678271
+   },
+   "wasteType": "organicos",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-13T14:25:00Z",
+   "simulated": true
+  },
+  {
+   "id": "1674580d-ad03-42c3-ad63-78c8bb0d6b93",
+   "location": {
+    "lat": -1.652348,
+    "lon": -78.681186
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-13T09:46:00Z",
+   "simulated": true
+  },
+  {
+   "id": "4ffcc727-fc6b-466d-b801-aa7f4edc0b2f",
+   "location": {
+    "lat": -1.656989,
+    "lon": -78.674517
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-24T14:17:00Z",
+   "simulated": true
+  },
+  {
+   "id": "6cbf593d-ec54-4a1d-ad49-f3a2067edb73",
+   "location": {
+    "lat": -1.660034,
+    "lon": -78.678597
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-22T14:19:00Z",
+   "simulated": true
+  },
+  {
+   "id": "a22577a2-e374-4302-a4e2-257ff0064d35",
+   "location": {
+    "lat": -1.660046,
+    "lon": -78.678538
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-04-23T08:55:00Z",
+   "simulated": true
+  },
+  {
+   "id": "9af82444-65a9-491a-b82a-4a9ab2e0ffda",
+   "location": {
+    "lat": -1.657138,
+    "lon": -78.674488
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-08-26T11:49:00Z",
+   "simulated": true
+  },
+  {
+   "id": "1bfb6137-0d10-458f-9a4a-adc7cd050232",
+   "location": {
+    "lat": -1.653401,
+    "lon": -78.680481
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-05T08:09:00Z",
+   "simulated": true
+  },
+  {
+   "id": "82f8a5c6-5ce4-4fd5-bab5-657b213a34bc",
+   "location": {
+    "lat": -1.653538,
+    "lon": -78.680387
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-20T14:23:00Z",
+   "simulated": true
+  },
+  {
+   "id": "fa9fcfd7-4dd9-4b21-b994-75d334dfcd73",
+   "location": {
+    "lat": -1.6505,
+    "lon": -78.684649
+   },
+   "wasteType": "organicos",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-12T13:16:00Z",
+   "simulated": true
+  },
+  {
+   "id": "5be8c963-6d80-424d-b48e-a2b72e5076ca",
+   "location": {
+    "lat": -1.659922,
+    "lon": -78.678505
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-08-05T12:05:00Z",
+   "simulated": true
+  },
+  {
+   "id": "3c20617b-4d25-4676-8d5f-62483a149313",
+   "location": {
+    "lat": -1.658951,
+    "lon": -78.675894
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-15T13:31:00Z",
+   "simulated": true
+  },
+  {
+   "id": "b05b5f27-1564-46fe-9520-0915c82b1105",
+   "location": {
+    "lat": -1.648849,
+    "lon": -78.685093
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-27T12:36:00Z",
+   "simulated": true
+  },
+  {
+   "id": "5a672733-3b22-4fbf-800f-5eee870da390",
+   "location": {
+    "lat": -1.649189,
+    "lon": -78.684951
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-19T10:38:00Z",
+   "simulated": true
+  },
+  {
+   "id": "6dc8c027-01a2-4a36-b299-7187c5dbe47c",
+   "location": {
+    "lat": -1.652309,
+    "lon": -78.681568
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-08-15T16:32:00Z",
+   "simulated": true
+  },
+  {
+   "id": "0d7bc6ef-5f1e-4f82-a652-a5ebeda544a1",
+   "location": {
+    "lat": -1.654491,
+    "lon": -78.678562
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-10T14:02:00Z",
+   "simulated": true
+  },
+  {
+   "id": "e5cc3271-0cb2-4744-8980-97280f38d611",
+   "location": {
+    "lat": -1.653445,
+    "lon": -78.680547
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-05-20T13:54:00Z",
+   "simulated": true
+  },
+  {
+   "id": "a0a7c93c-91c1-4461-8ca6-5e66b56f1b2d",
+   "location": {
+    "lat": -1.650436,
+    "lon": -78.684415
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-04T09:54:00Z",
+   "simulated": true
+  },
+  {
+   "id": "eac0470c-4635-46ce-980b-d1e0846255ab",
+   "location": {
+    "lat": -1.656009,
+    "lon": -78.676543
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-03T10:27:00Z",
+   "simulated": true
+  },
+  {
+   "id": "4da6f1c6-fa89-4c0b-9307-3a630ab5d92d",
+   "location": {
+    "lat": -1.6535,
+    "lon": -78.680366
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-20T12:54:00Z",
+   "simulated": true
+  },
+  {
+   "id": "c7e0e0d5-e6cc-484c-90c6-63403354248d",
+   "location": {
+    "lat": -1.657913,
+    "lon": -78.677545
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-13T12:38:00Z",
+   "simulated": true
+  },
+  {
+   "id": "99ff70a7-b834-4654-bb0c-a374e5010b2b",
+   "location": {
+    "lat": -1.657005,
+    "lon": -78.674568
+   },
+   "wasteType": "organicos",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-24T10:30:00Z",
+   "simulated": true
+  },
+  {
+   "id": "d778539c-e0f5-4959-bf12-912b712b729b",
+   "location": {
+    "lat": -1.652553,
+    "lon": -78.681412
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-08-20T15:45:00Z",
+   "simulated": true
+  },
+  {
+   "id": "4890d1d7-378d-4881-8e5e-1b3ce08e6b77",
+   "location": {
+    "lat": -1.658022,
+    "lon": -78.677624
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-04-10T08:49:00Z",
+   "simulated": true
+  },
+  {
+   "id": "87d18ee6-834f-406b-8842-58ce75e2c971",
+   "location": {
+    "lat": -1.648987,
+    "lon": -78.684869
+   },
+   "wasteType": "organicos",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-05-09T10:05:00Z",
+   "simulated": true
+  },
+  {
+   "id": "f19d6390-e0c7-4ef4-9b49-43341deb7b02",
+   "location": {
+    "lat": -1.657032,
+    "lon": -78.674587
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-06-10T09:31:00Z",
+   "simulated": true
+  },
+  {
+   "id": "738da91b-6158-4f3a-a571-3e23c102a7a9",
+   "location": {
+    "lat": -1.656003,
+    "lon": -78.67649
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-05T07:14:00Z",
+   "simulated": true
+  },
+  {
+   "id": "4616d4a9-dfcd-493e-b87a-79710cf627a6",
+   "location": {
+    "lat": -1.652131,
+    "lon": -78.68129
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-05T09:46:00Z",
+   "simulated": true
+  },
+  {
+   "id": "5466e104-1d48-4fb7-906e-88945bc0b17d",
+   "location": {
+    "lat": -1.64938,
+    "lon": -78.68494
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-08-01T13:58:00Z",
+   "simulated": true
+  },
+  {
+   "id": "4585a9f6-24bf-4d25-a5c8-7da990129d47",
+   "location": {
+    "lat": -1.65792,
+    "lon": -78.67737
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-30T07:39:00Z",
+   "simulated": true
+  },
+  {
+   "id": "492a6c2b-3388-4276-91dc-025e4e888eb3",
+   "location": {
+    "lat": -1.659281,
+    "lon": -78.676133
+   },
+   "wasteType": "organicos",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-28T15:50:00Z",
+   "simulated": true
+  },
+  {
+   "id": "25df5f90-7a6d-459e-bd6f-fbb4f8d02f4b",
+   "location": {
+    "lat": -1.653407,
+    "lon": -78.680431
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-07T08:42:00Z",
+   "simulated": true
+  },
+  {
+   "id": "8a0856dd-ecd8-4c7d-a587-fccedd44723d",
+   "location": {
+    "lat": -1.656981,
+    "lon": -78.674336
+   },
+   "wasteType": "organicos",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-04-23T11:24:00Z",
+   "simulated": true
+  },
+  {
+   "id": "0add262a-58c0-48a2-867f-8c3a9d2891ad",
+   "location": {
+    "lat": -1.6526,
+    "lon": -78.681243
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-27T14:11:00Z",
+   "simulated": true
+  },
+  {
+   "id": "84212051-b173-43b4-bc0c-12fceff4d2cc",
+   "location": {
+    "lat": -1.654722,
+    "lon": -78.678375
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-04-07T08:10:00Z",
+   "simulated": true
+  },
+  {
+   "id": "bbd8ce21-7bef-481e-a2a4-4f4b4b7d486f",
+   "location": {
+    "lat": -1.654576,
+    "lon": -78.678509
+   },
+   "wasteType": "organicos",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-04-12T15:36:00Z",
+   "simulated": true
+  },
+  {
+   "id": "d0178ef6-f05f-49e7-a82b-51c26c1b514a",
+   "location": {
+    "lat": -1.64888,
+    "lon": -78.684913
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-11T07:26:00Z",
+   "simulated": true
+  },
+  {
+   "id": "fe18b55c-e489-41ec-b43f-fbc78d4f39b4",
+   "location": {
+    "lat": -1.659012,
+    "lon": -78.675901
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-30T10:04:00Z",
+   "simulated": true
+  },
+  {
+   "id": "17edc823-5b45-4b8d-818a-70f4a7733b67",
+   "location": {
+    "lat": -1.656716,
+    "lon": -78.674407
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-23T07:55:00Z",
+   "simulated": true
+  },
+  {
+   "id": "c06e0db0-a1b8-4eac-b4cc-e3c474bf58c9",
+   "location": {
+    "lat": -1.66008,
+    "lon": -78.678412
+   },
+   "wasteType": "organicos",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-30T14:38:00Z",
+   "simulated": true
+  },
+  {
+   "id": "ab5a1997-a9e5-43d6-ac35-06cca01140f0",
+   "location": {
+    "lat": -1.652382,
+    "lon": -78.681796
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-25T13:05:00Z",
+   "simulated": true
+  },
+  {
+   "id": "5ad3ba0f-b7eb-45d9-bf7a-fed230a5ecc5",
+   "location": {
+    "lat": -1.658119,
+    "lon": -78.677807
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-20T12:18:00Z",
+   "simulated": true
+  },
+  {
+   "id": "1dd058e3-3e1a-4778-bb1e-6f41f0c35f2b",
+   "location": {
+    "lat": -1.653618,
+    "lon": -78.680456
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-08-11T09:28:00Z",
+   "simulated": true
+  },
+  {
+   "id": "f3f83ada-7b78-4f32-b695-1b6aebb6dfa2",
+   "location": {
+    "lat": -1.656062,
+    "lon": -78.676518
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-04-10T11:23:00Z",
+   "simulated": true
+  },
+  {
+   "id": "dda8ed28-ba7a-4da3-a40c-024380300df8",
+   "location": {
+    "lat": -1.655894,
+    "lon": -78.676487
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-26T14:58:00Z",
+   "simulated": true
+  },
+  {
+   "id": "ec68ea8a-ba94-44fa-bba6-8bdc258312a6",
+   "location": {
+    "lat": -1.648651,
+    "lon": -78.685159
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-23T12:17:00Z",
+   "simulated": true
+  },
+  {
+   "id": "6adc4be6-7b74-4788-8677-c5f17aa88817",
+   "location": {
+    "lat": -1.657026,
+    "lon": -78.67469
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-17T11:48:00Z",
+   "simulated": true
+  },
+  {
+   "id": "b9309480-e922-44eb-abc7-041b7d7ec758",
+   "location": {
+    "lat": -1.649073,
+    "lon": -78.685198
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-01T10:48:00Z",
+   "simulated": true
+  },
+  {
+   "id": "15e52a5c-6901-44c3-97a0-a2bc32dc05bf",
+   "location": {
+    "lat": -1.654571,
+    "lon": -78.678613
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-06-06T10:19:00Z",
+   "simulated": true
+  },
+  {
+   "id": "60b21132-64fb-490d-937b-167380d227c0",
+   "location": {
+    "lat": -1.64913,
+    "lon": -78.684786
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-30T10:57:00Z",
+   "simulated": true
+  },
+  {
+   "id": "9ca6b368-b8b1-402d-8fef-bae57ad70188",
+   "location": {
+    "lat": -1.659174,
+    "lon": -78.676069
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-05-16T16:36:00Z",
+   "simulated": true
+  },
+  {
+   "id": "466bedee-59c8-40b0-aed3-9f7eb073c3ad",
+   "location": {
+    "lat": -1.654464,
+    "lon": -78.678518
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-24T16:40:00Z",
+   "simulated": true
+  },
+  {
+   "id": "ca8f2b5d-bf43-4421-b2f0-14500cc641fa",
+   "location": {
+    "lat": -1.658771,
+    "lon": -78.676206
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-06-10T16:49:00Z",
+   "simulated": true
+  },
+  {
+   "id": "bcdd8058-f301-4e95-a8e4-86dc2d9a7872",
+   "location": {
+    "lat": -1.649115,
+    "lon": -78.68491
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-18T14:08:00Z",
+   "simulated": true
+  },
+  {
+   "id": "18c28328-72dc-4950-8325-86cf6232516b",
+   "location": {
+    "lat": -1.654508,
+    "lon": -78.678565
+   },
+   "wasteType": "organicos",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-21T16:16:00Z",
+   "simulated": true
+  },
+  {
+   "id": "37987607-a6f6-403d-8ce3-7c372062177f",
+   "location": {
+    "lat": -1.650624,
+    "lon": -78.684279
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-04-19T16:50:00Z",
+   "simulated": true
+  },
+  {
+   "id": "1a5d6070-b506-4876-b9a4-16910fb7a6e8",
+   "location": {
+    "lat": -1.652291,
+    "lon": -78.681554
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-08-04T16:36:00Z",
+   "simulated": true
+  },
+  {
+   "id": "43739a1a-5819-4b45-abe4-c06307d95ac4",
+   "location": {
+    "lat": -1.651385,
+    "lon": -78.682595
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-16T16:19:00Z",
+   "simulated": true
+  },
+  {
+   "id": "872abb47-b875-4af0-866a-b44e41bd4d6d",
+   "location": {
+    "lat": -1.656984,
+    "lon": -78.674506
+   },
+   "wasteType": "organicos",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-08-09T09:40:00Z",
+   "simulated": true
+  },
+  {
+   "id": "9b23a2e7-4699-4856-9dbc-7c44fb308abe",
+   "location": {
+    "lat": -1.657099,
+    "lon": -78.67438
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-07T09:37:00Z",
+   "simulated": true
+  },
+  {
+   "id": "0dfa97f0-db98-41d5-aa94-8c0324d8cf2d",
+   "location": {
+    "lat": -1.652357,
+    "lon": -78.681245
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-28T11:08:00Z",
+   "simulated": true
+  },
+  {
+   "id": "660c0d09-540f-468d-850f-9534c4c6a126",
+   "location": {
+    "lat": -1.6546,
+    "lon": -78.678443
+   },
+   "wasteType": "organicos",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-08-01T15:00:00Z",
+   "simulated": true
+  },
+  {
+   "id": "923ae71d-fe6d-4a96-8361-fd76af3ccdfb",
+   "location": {
+    "lat": -1.658005,
+    "lon": -78.677446
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-08T16:14:00Z",
+   "simulated": true
+  },
+  {
+   "id": "7fffc3c9-2fb9-475a-a8c6-3809e4077b06",
+   "location": {
+    "lat": -1.655937,
+    "lon": -78.676573
+   },
+   "wasteType": "organicos",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-29T09:13:00Z",
+   "simulated": true
+  },
+  {
+   "id": "9bb54e16-8652-45d6-82c2-e77b53cbfae5",
+   "location": {
+    "lat": -1.658128,
+    "lon": -78.677612
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-31T10:32:00Z",
+   "simulated": true
+  },
+  {
+   "id": "5ddabf1d-2ed3-4df4-b981-276f9dce2129",
+   "location": {
+    "lat": -1.650567,
+    "lon": -78.684426
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-19T10:33:00Z",
+   "simulated": true
+  },
+  {
+   "id": "1fc35a0f-c0ec-47a1-a361-70354bc3dde6",
+   "location": {
+    "lat": -1.656972,
+    "lon": -78.674443
+   },
+   "wasteType": "organicos",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-18T08:42:00Z",
+   "simulated": true
+  },
+  {
+   "id": "d6929556-d961-44c2-9523-510a7b565327",
+   "location": {
+    "lat": -1.656036,
+    "lon": -78.676531
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-07T16:20:00Z",
+   "simulated": true
+  },
+  {
+   "id": "1f374b11-0144-44eb-b9e6-2074b04118c9",
+   "location": {
+    "lat": -1.648725,
+    "lon": -78.685094
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-15T07:18:00Z",
+   "simulated": true
+  },
+  {
+   "id": "1d12befd-b4aa-44b1-9e90-f68b5bf3da24",
+   "location": {
+    "lat": -1.65805,
+    "lon": -78.677558
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-05-11T09:57:00Z",
+   "simulated": true
+  },
+  {
+   "id": "d13ffb63-1212-487d-a0a4-67fda355f0d5",
+   "location": {
+    "lat": -1.650525,
+    "lon": -78.684536
+   },
+   "wasteType": "organicos",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-06-14T16:55:00Z",
+   "simulated": true
+  },
+  {
+   "id": "301f7c62-4f51-4312-a964-8c925ae980ef",
+   "location": {
+    "lat": -1.65347,
+    "lon": -78.680566
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-21T16:19:00Z",
+   "simulated": true
+  },
+  {
+   "id": "2d30ec65-1a01-4f03-bd24-2a0cb8a16021",
+   "location": {
+    "lat": -1.651369,
+    "lon": -78.682679
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-24T14:30:00Z",
+   "simulated": true
+  },
+  {
+   "id": "b050a580-f3ae-472f-a839-c09958b2c631",
+   "location": {
+    "lat": -1.652272,
+    "lon": -78.681334
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-26T12:44:00Z",
+   "simulated": true
+  },
+  {
+   "id": "08131309-6b04-4ba7-9c4b-22cee11ba195",
+   "location": {
+    "lat": -1.648995,
+    "lon": -78.684833
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-14T13:59:00Z",
+   "simulated": true
+  },
+  {
+   "id": "45f5e36c-5aa2-44ef-9240-dc9dad604230",
+   "location": {
+    "lat": -1.654458,
+    "lon": -78.67862
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-10T12:12:00Z",
+   "simulated": true
+  },
+  {
+   "id": "682bb545-54d7-4e73-be51-d1cd54b006d7",
+   "location": {
+    "lat": -1.656979,
+    "lon": -78.674531
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-07T14:08:00Z",
+   "simulated": true
+  },
+  {
+   "id": "a38138d6-bb21-4d3a-a862-5bd0d324849b",
+   "location": {
+    "lat": -1.649075,
+    "lon": -78.68496
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-03T12:17:00Z",
+   "simulated": true
+  },
+  {
+   "id": "6f789a8e-f4fc-4a9b-ad90-ee01b0cfbbea",
+   "location": {
+    "lat": -1.650516,
+    "lon": -78.68452
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-06T10:14:00Z",
+   "simulated": true
+  },
+  {
+   "id": "77f28036-a1d9-4c40-ba2c-1ae36512c2b9",
+   "location": {
+    "lat": -1.651569,
+    "lon": -78.682488
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-04T12:34:00Z",
+   "simulated": true
+  },
+  {
+   "id": "d7842d0d-cb12-4874-89c9-302288b4afed",
+   "location": {
+    "lat": -1.649143,
+    "lon": -78.684931
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-04-19T14:44:00Z",
+   "simulated": true
+  },
+  {
+   "id": "e3abe1d2-7b28-4f72-a694-63ee17462b10",
+   "location": {
+    "lat": -1.656946,
+    "lon": -78.674547
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-11T15:17:00Z",
+   "simulated": true
+  },
+  {
+   "id": "d1494357-d427-41c8-a295-2b6b71224744",
+   "location": {
+    "lat": -1.659102,
+    "lon": -78.675978
+   },
+   "wasteType": "organicos",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-27T13:30:00Z",
+   "simulated": true
+  },
+  {
+   "id": "c33daa07-d088-4570-a5d4-fee9c3f331bf",
+   "location": {
+    "lat": -1.650487,
+    "lon": -78.684593
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-08-06T13:08:00Z",
+   "simulated": true
+  },
+  {
+   "id": "e01dcb65-f8dd-4dc5-b98d-6463ba13c586",
+   "location": {
+    "lat": -1.659032,
+    "lon": -78.675997
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-08T08:03:00Z",
+   "simulated": true
+  },
+  {
+   "id": "66c5b3b0-db34-4a1a-895e-7400bf9fa9cb",
+   "location": {
+    "lat": -1.656839,
+    "lon": -78.674249
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-17T12:04:00Z",
+   "simulated": true
+  },
+  {
+   "id": "3d66a876-f8ba-490b-b0ac-7af921212895",
+   "location": {
+    "lat": -1.648951,
+    "lon": -78.684986
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-04-13T16:19:00Z",
+   "simulated": true
+  },
+  {
+   "id": "c0f03944-cb89-4fa1-b00d-7e6a7c4981cb",
+   "location": {
+    "lat": -1.650544,
+    "lon": -78.684609
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-23T13:29:00Z",
+   "simulated": true
+  },
+  {
+   "id": "2dec0b1d-71a5-4b2e-a5de-d414992f079e",
+   "location": {
+    "lat": -1.651677,
+    "lon": -78.682562
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-25T11:34:00Z",
+   "simulated": true
+  },
+  {
+   "id": "e7933fbe-5855-4006-9687-fa9f19827b29",
+   "location": {
+    "lat": -1.648896,
+    "lon": -78.685084
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-17T09:11:00Z",
+   "simulated": true
+  },
+  {
+   "id": "6e6faae2-17f3-4f63-b216-1c72008865ea",
+   "location": {
+    "lat": -1.65699,
+    "lon": -78.674468
+   },
+   "wasteType": "organicos",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-16T15:02:00Z",
+   "simulated": true
+  },
+  {
+   "id": "1578a1fe-ddb9-4656-bf55-e9ddbe294975",
+   "location": {
+    "lat": -1.650569,
+    "lon": -78.684476
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-05-05T16:36:00Z",
+   "simulated": true
+  },
+  {
+   "id": "28a2ea1b-3734-4d6a-be0c-4137110322f5",
+   "location": {
+    "lat": -1.653555,
+    "lon": -78.680478
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-06-05T11:24:00Z",
+   "simulated": true
+  },
+  {
+   "id": "3158dd3d-bbed-4469-ac36-ecef1fd29169",
+   "location": {
+    "lat": -1.653524,
+    "lon": -78.680426
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-07T09:17:00Z",
+   "simulated": true
+  },
+  {
+   "id": "08720c8c-dbce-4816-a13c-d55ed5224592",
+   "location": {
+    "lat": -1.650745,
+    "lon": -78.684287
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-26T08:18:00Z",
+   "simulated": true
+  },
+  {
+   "id": "5c799b0a-732e-4167-9e84-fe2ec8f36085",
+   "location": {
+    "lat": -1.653492,
+    "lon": -78.680308
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-12T16:08:00Z",
+   "simulated": true
+  },
+  {
+   "id": "94396d6a-54b3-4e74-82c1-df31298df5e5",
+   "location": {
+    "lat": -1.657093,
+    "lon": -78.674724
+   },
+   "wasteType": "organicos",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-27T07:38:00Z",
+   "simulated": true
+  },
+  {
+   "id": "33c0abad-e5ff-49d5-a1ea-fc89ae13e88b",
+   "location": {
+    "lat": -1.654376,
+    "lon": -78.678472
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-13T11:27:00Z",
+   "simulated": true
+  },
+  {
+   "id": "d14ed1e8-ae30-4214-980d-3cdca87dae91",
+   "location": {
+    "lat": -1.657988,
+    "lon": -78.677358
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-25T13:04:00Z",
+   "simulated": true
+  },
+  {
+   "id": "4cade94e-4c7d-470c-8a6e-66b75bf78685",
+   "location": {
+    "lat": -1.6534,
+    "lon": -78.680557
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-30T11:06:00Z",
+   "simulated": true
+  },
+  {
+   "id": "1da5f707-bb08-45ce-8a72-d0420afc8681",
+   "location": {
+    "lat": -1.65054,
+    "lon": -78.684517
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-03T09:23:00Z",
+   "simulated": true
+  },
+  {
+   "id": "75295c60-ef18-45b2-9b6e-cb780b6959ac",
+   "location": {
+    "lat": -1.650325,
+    "lon": -78.684478
+   },
+   "wasteType": "organicos",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-16T09:59:00Z",
+   "simulated": true
+  },
+  {
+   "id": "b505d5e7-0ccc-4266-9c62-abc7a0ff56ac",
+   "location": {
+    "lat": -1.65717,
+    "lon": -78.674188
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-26T15:39:00Z",
+   "simulated": true
+  },
+  {
+   "id": "15f3c29c-4abc-4b70-b47b-e6978d6b03d3",
+   "location": {
+    "lat": -1.654458,
+    "lon": -78.678374
+   },
+   "wasteType": "organicos",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-28T12:07:00Z",
+   "simulated": true
+  },
+  {
+   "id": "ecbd5887-e023-42d2-94f4-451dd9fb2d3a",
+   "location": {
+    "lat": -1.65721,
+    "lon": -78.674496
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-15T16:53:00Z",
+   "simulated": true
+  },
+  {
+   "id": "d111fa3d-0780-4ab8-b116-7dde924a4f44",
+   "location": {
+    "lat": -1.656086,
+    "lon": -78.676601
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-13T10:29:00Z",
+   "simulated": true
+  },
+  {
+   "id": "cbb16ea1-8fa1-4b5a-b79c-8c7bd9df1fd0",
+   "location": {
+    "lat": -1.650455,
+    "lon": -78.684556
+   },
+   "wasteType": "organicos",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-31T16:12:00Z",
+   "simulated": true
+  },
+  {
+   "id": "a7d03556-b15b-44b0-be8b-3d0558d406c4",
+   "location": {
+    "lat": -1.659967,
+    "lon": -78.678574
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-04-18T16:17:00Z",
+   "simulated": true
+  },
+  {
+   "id": "9e73f31c-622f-46fb-9737-8933d6e8ad1d",
+   "location": {
+    "lat": -1.660106,
+    "lon": -78.67847
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-08-21T12:57:00Z",
+   "simulated": true
+  },
+  {
+   "id": "b39fda4d-93d1-4e65-b99c-e89ec77ccc93",
+   "location": {
+    "lat": -1.657908,
+    "lon": -78.67752
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-15T15:53:00Z",
+   "simulated": true
+  },
+  {
+   "id": "0ef45b7c-f075-42b2-b509-2626343d3376",
+   "location": {
+    "lat": -1.659178,
+    "lon": -78.676029
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-07T16:02:00Z",
+   "simulated": true
+  },
+  {
+   "id": "5956a878-d135-4c95-92e2-9ae642ea5126",
+   "location": {
+    "lat": -1.652402,
+    "lon": -78.681475
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-26T15:32:00Z",
+   "simulated": true
+  },
+  {
+   "id": "4e6c70df-65ff-445b-985d-a19b6a014552",
+   "location": {
+    "lat": -1.653668,
+    "lon": -78.680602
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-04-24T09:08:00Z",
+   "simulated": true
+  },
+  {
+   "id": "abf5bc22-a009-4626-b27f-1507bb8203bd",
+   "location": {
+    "lat": -1.660129,
+    "lon": -78.678519
+   },
+   "wasteType": "organicos",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-23T09:52:00Z",
+   "simulated": true
+  },
+  {
+   "id": "e4debe9d-075d-4dce-849b-df58869e2d9c",
+   "location": {
+    "lat": -1.650576,
+    "lon": -78.684317
+   },
+   "wasteType": "organicos",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-05-14T11:28:00Z",
+   "simulated": true
+  },
+  {
+   "id": "3c700625-703c-4503-8840-4a4ad59f0a17",
+   "location": {
+    "lat": -1.650643,
+    "lon": -78.684555
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-01T11:22:00Z",
+   "simulated": true
+  },
+  {
+   "id": "8829e083-d0c0-4131-bb55-6b5ad70ddadb",
+   "location": {
+    "lat": -1.650348,
+    "lon": -78.684569
+   },
+   "wasteType": "organicos",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-01T16:31:00Z",
+   "simulated": true
+  },
+  {
+   "id": "a474265c-1545-459f-90e6-69412a3b6624",
+   "location": {
+    "lat": -1.660039,
+    "lon": -78.67835
+   },
+   "wasteType": "organicos",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-07T11:35:00Z",
+   "simulated": true
+  },
+  {
+   "id": "e862d631-5069-4784-b2ba-e6f29d37df74",
+   "location": {
+    "lat": -1.658969,
+    "lon": -78.675831
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-02T13:52:00Z",
+   "simulated": true
+  },
+  {
+   "id": "ace35bd3-0a15-47c4-8cfb-897e1f41d2b9",
+   "location": {
+    "lat": -1.656843,
+    "lon": -78.674443
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-01T16:46:00Z",
+   "simulated": true
+  },
+  {
+   "id": "349889e1-0f60-4e33-be0a-ee45ce206942",
+   "location": {
+    "lat": -1.649034,
+    "lon": -78.685049
+   },
+   "wasteType": "organicos",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-12T10:34:00Z",
+   "simulated": true
+  },
+  {
+   "id": "207968cc-108a-4c96-baf3-f1b2df3a0d97",
+   "location": {
+    "lat": -1.652601,
+    "lon": -78.68151
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-08-08T07:10:00Z",
+   "simulated": true
+  },
+  {
+   "id": "4a26bd4f-0b85-4681-a9c5-02b77defc58c",
+   "location": {
+    "lat": -1.656132,
+    "lon": -78.676311
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-02T14:36:00Z",
+   "simulated": true
+  },
+  {
+   "id": "d08ff8ff-45f8-404f-97e9-27e540e1af8c",
+   "location": {
+    "lat": -1.656024,
+    "lon": -78.676585
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-06-07T07:40:00Z",
+   "simulated": true
+  },
+  {
+   "id": "3e081b1c-93b7-424c-8e6d-7202032ee681",
+   "location": {
+    "lat": -1.656196,
+    "lon": -78.676656
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-05-15T13:05:00Z",
+   "simulated": true
+  },
+  {
+   "id": "a64d0286-e081-483d-ae7d-54a1ece57a91",
+   "location": {
+    "lat": -1.648782,
+    "lon": -78.685147
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-17T10:04:00Z",
+   "simulated": true
+  },
+  {
+   "id": "b845ca43-7a14-4834-8d8b-ccd4f6191c27",
+   "location": {
+    "lat": -1.656995,
+    "lon": -78.674582
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-16T12:21:00Z",
+   "simulated": true
+  },
+  {
+   "id": "813ca5a6-82ef-47aa-a40f-afce739f7fa5",
+   "location": {
+    "lat": -1.658111,
+    "lon": -78.677573
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-31T08:01:00Z",
+   "simulated": true
+  },
+  {
+   "id": "6fa5aead-0280-4361-98bd-73c10f4de478",
+   "location": {
+    "lat": -1.650542,
+    "lon": -78.684539
+   },
+   "wasteType": "organicos",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-22T15:29:00Z",
+   "simulated": true
+  },
+  {
+   "id": "a9630870-43bc-49b2-8c4f-450f92e06d93",
+   "location": {
+    "lat": -1.65998,
+    "lon": -78.678575
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-27T13:13:00Z",
+   "simulated": true
+  },
+  {
+   "id": "46daff97-c249-4ffd-b0ae-7494a79f04d9",
+   "location": {
+    "lat": -1.657081,
+    "lon": -78.674401
+   },
+   "wasteType": "organicos",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-05-14T16:25:00Z",
+   "simulated": true
+  },
+  {
+   "id": "46dfb4e8-cc58-4681-82ae-b7205c26c8f4",
+   "location": {
+    "lat": -1.65796,
+    "lon": -78.677599
+   },
+   "wasteType": "organicos",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-13T14:51:00Z",
+   "simulated": true
+  },
+  {
+   "id": "f6595550-2e45-4524-bbff-82900f0b24f3",
+   "location": {
+    "lat": -1.649186,
+    "lon": -78.685018
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-05T07:48:00Z",
+   "simulated": true
+  },
+  {
+   "id": "0a101acc-8999-432a-9ecc-1780fdf6c361",
+   "location": {
+    "lat": -1.648802,
+    "lon": -78.685027
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-12T16:20:00Z",
+   "simulated": true
+  },
+  {
+   "id": "d95410dd-b7e2-4830-9109-af4978f27130",
+   "location": {
+    "lat": -1.652305,
+    "lon": -78.681916
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-07T14:39:00Z",
+   "simulated": true
+  },
+  {
+   "id": "5be6d1ad-5a4d-4424-8b08-3046fe8ae735",
+   "location": {
+    "lat": -1.654555,
+    "lon": -78.678356
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-10T12:14:00Z",
+   "simulated": true
+  },
+  {
+   "id": "0d7f81b4-ad95-47dd-9221-8e5dfa0e9a57",
+   "location": {
+    "lat": -1.659729,
+    "lon": -78.67839
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-17T09:44:00Z",
+   "simulated": true
+  },
+  {
+   "id": "62494d7c-5072-4e8c-9272-8278c38993dc",
+   "location": {
+    "lat": -1.652627,
+    "lon": -78.681485
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-21T10:41:00Z",
+   "simulated": true
+  },
+  {
+   "id": "0d6c72e2-5380-4c11-833b-8c3a9d92f2d0",
+   "location": {
+    "lat": -1.654467,
+    "lon": -78.678635
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-05T11:26:00Z",
+   "simulated": true
+  },
+  {
+   "id": "c789a7ed-bd37-4ddb-82cb-f99907737997",
+   "location": {
+    "lat": -1.652201,
+    "lon": -78.681672
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-06-28T09:13:00Z",
+   "simulated": true
+  },
+  {
+   "id": "967dd602-cdae-4093-8a17-ace51e9faa4a",
+   "location": {
+    "lat": -1.649055,
+    "lon": -78.685087
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-06-21T09:11:00Z",
+   "simulated": true
+  },
+  {
+   "id": "8aa2f645-ac7a-4e43-af1e-a8ce17a9fbf2",
+   "location": {
+    "lat": -1.650577,
+    "lon": -78.684601
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-06-24T08:16:00Z",
+   "simulated": true
+  },
+  {
+   "id": "b8272a73-d29f-40cd-b9ef-fe733563eaba",
+   "location": {
+    "lat": -1.650766,
+    "lon": -78.684535
+   },
+   "wasteType": "organicos",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-12T12:44:00Z",
+   "simulated": true
+  },
+  {
+   "id": "fbaa0ce0-d11e-4ea0-8dfe-a5ae6495a584",
+   "location": {
+    "lat": -1.654505,
+    "lon": -78.678489
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-07T12:49:00Z",
+   "simulated": true
+  },
+  {
+   "id": "e2584b4f-bd8b-4707-9724-e7e3c4222303",
+   "location": {
+    "lat": -1.649073,
+    "lon": -78.685049
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-08T12:31:00Z",
+   "simulated": true
+  },
+  {
+   "id": "1aaf8320-775a-46fa-bd23-b0430c6aff15",
+   "location": {
+    "lat": -1.660002,
+    "lon": -78.678526
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-23T13:15:00Z",
+   "simulated": true
+  },
+  {
+   "id": "1b9cce70-1b1b-46fa-b43d-dda844e9977c",
+   "location": {
+    "lat": -1.654495,
+    "lon": -78.678627
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-06T11:42:00Z",
+   "simulated": true
+  },
+  {
+   "id": "9cc06294-9ac4-4247-bf0a-dd1e493b860d",
+   "location": {
+    "lat": -1.648939,
+    "lon": -78.684895
+   },
+   "wasteType": "organicos",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-05T10:36:00Z",
+   "simulated": true
+  },
+  {
+   "id": "0c68f7c6-b802-480a-b330-8365f2f18e8c",
+   "location": {
+    "lat": -1.657234,
+    "lon": -78.674273
+   },
+   "wasteType": "reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-16T15:48:00Z",
+   "simulated": true
+  },
+  {
+   "id": "2a7d1eef-72bd-4496-9c95-b53f4329878e",
+   "location": {
+    "lat": -1.660138,
+    "lon": -78.678683
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-08-18T11:06:00Z",
+   "simulated": true
+  },
+  {
+   "id": "8af458af-76d5-4e0c-b722-72c777a381d3",
+   "location": {
+    "lat": -1.657951,
+    "lon": -78.677461
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-08-09T14:54:00Z",
+   "simulated": true
+  },
+  {
+   "id": "e37184ee-c1ec-43b1-8706-6c9330705118",
+   "location": {
+    "lat": -1.652673,
+    "lon": -78.68148
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-30T11:52:00Z",
+   "simulated": true
+  },
+  {
+   "id": "c4f27bd2-3964-4313-a262-704460a2050b",
+   "location": {
+    "lat": -1.654346,
+    "lon": -78.678538
+   },
+   "wasteType": "organicos",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-29T13:05:00Z",
+   "simulated": true
+  },
+  {
+   "id": "3464f1a4-55a5-427a-b636-46e2b619e3cf",
+   "location": {
+    "lat": -1.654308,
+    "lon": -78.678578
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-04-22T12:16:00Z",
+   "simulated": true
+  },
+  {
+   "id": "f592545b-5151-405a-a51a-6a4469f03a2b",
+   "location": {
+    "lat": -1.659948,
+    "lon": -78.678478
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-20T15:22:00Z",
+   "simulated": true
+  },
+  {
+   "id": "4e15afaa-4a54-4e38-9bb0-fbe5e6570c46",
+   "location": {
+    "lat": -1.652868,
+    "lon": -78.681747
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-13T16:03:00Z",
+   "simulated": true
+  },
+  {
+   "id": "593b4992-d087-40e6-b02e-63d9f92ab843",
+   "location": {
+    "lat": -1.64914,
+    "lon": -78.685271
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-25T10:02:00Z",
+   "simulated": true
+  },
+  {
+   "id": "afe08465-1c74-4f7f-9b95-f8e666e70cfd",
+   "location": {
+    "lat": -1.654404,
+    "lon": -78.678262
+   },
+   "wasteType": "organicos",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-20T13:37:00Z",
+   "simulated": true
+  },
+  {
+   "id": "e9de2f02-bc33-45ef-9370-2aa4bacad136",
+   "location": {
+    "lat": -1.655979,
+    "lon": -78.676424
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-03T11:28:00Z",
+   "simulated": true
+  },
+  {
+   "id": "fcb14fc2-2260-4fdb-9d9e-2020a80fe608",
+   "location": {
+    "lat": -1.657132,
+    "lon": -78.67455
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-06-16T14:17:00Z",
+   "simulated": true
+  },
+  {
+   "id": "feb16394-fab1-4a13-a041-d2acdcc81ea3",
+   "location": {
+    "lat": -1.650227,
+    "lon": -78.681633
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-10T12:39:00Z",
+   "simulated": true
+  },
+  {
+   "id": "d7f8ebe3-24cc-4ce3-959f-6b158ff7bf83",
+   "location": {
+    "lat": -1.65037,
+    "lon": -78.682407
+   },
+   "wasteType": "peligrosos",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-22T14:20:00Z",
+   "simulated": true
+  },
+  {
+   "id": "abc4e151-71ef-4a1e-acb2-5f1979de4ad2",
+   "location": {
+    "lat": -1.652495,
+    "lon": -78.68141
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-05T07:55:00Z",
+   "simulated": true
+  },
+  {
+   "id": "f1d43823-78b0-4c72-8155-853265135393",
+   "location": {
+    "lat": -1.658294,
+    "lon": -78.679739
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-04-20T10:53:00Z",
+   "simulated": true
+  },
+  {
+   "id": "8573f10e-3115-450a-96d2-707b9de174ee",
+   "location": {
+    "lat": -1.649567,
+    "lon": -78.685492
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-06T07:41:00Z",
+   "simulated": true
+  },
+  {
+   "id": "fb77d607-bea4-4a3a-bfac-893e7340d3ec",
+   "location": {
+    "lat": -1.653137,
+    "lon": -78.676438
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-09T13:34:00Z",
+   "simulated": true
+  },
+  {
+   "id": "a7be17bf-0286-47de-bd9a-5188cd12502e",
+   "location": {
+    "lat": -1.651184,
+    "lon": -78.683478
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-30T14:48:00Z",
+   "simulated": true
+  },
+  {
+   "id": "ea151c54-09f2-44f3-874e-5348b84e98bd",
+   "location": {
+    "lat": -1.657264,
+    "lon": -78.677286
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-01T10:48:00Z",
+   "simulated": true
+  },
+  {
+   "id": "0d795fca-6b24-4e74-9b76-d76468607981",
+   "location": {
+    "lat": -1.648801,
+    "lon": -78.687437
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-09T09:02:00Z",
+   "simulated": true
+  },
+  {
+   "id": "fe472691-8887-4792-b16b-4700184fc63b",
+   "location": {
+    "lat": -1.659532,
+    "lon": -78.677068
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-06-14T16:41:00Z",
+   "simulated": true
+  },
+  {
+   "id": "f1851ed1-dc64-4c87-9873-d96354e485d3",
+   "location": {
+    "lat": -1.65078,
+    "lon": -78.682109
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-24T10:23:00Z",
+   "simulated": true
+  },
+  {
+   "id": "d54b38bb-6be3-4480-bfe9-9a0b66583d1e",
+   "location": {
+    "lat": -1.658042,
+    "lon": -78.680036
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-27T13:32:00Z",
+   "simulated": true
+  },
+  {
+   "id": "bd5c3aa2-48be-43be-b1f4-000f0cf638dc",
+   "location": {
+    "lat": -1.651052,
+    "lon": -78.682265
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-01T14:46:00Z",
+   "simulated": true
+  },
+  {
+   "id": "a6ca6529-999d-4b9b-980a-8489e135daf9",
+   "location": {
+    "lat": -1.656059,
+    "lon": -78.672954
+   },
+   "wasteType": "peligrosos",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-21T12:37:00Z",
+   "simulated": true
+  },
+  {
+   "id": "b2359782-7e51-4f85-bcda-d89aa08b1cd7",
+   "location": {
+    "lat": -1.648942,
+    "lon": -78.681952
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-20T16:23:00Z",
+   "simulated": true
+  },
+  {
+   "id": "c3fd375a-f571-4d22-bf52-13a5af079e68",
+   "location": {
+    "lat": -1.65203,
+    "lon": -78.681803
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-05-31T16:56:00Z",
+   "simulated": true
+  },
+  {
+   "id": "4c1af793-8c6c-44d3-9e2c-4cbe04696cb1",
+   "location": {
+    "lat": -1.652904,
+    "lon": -78.678348
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-29T15:09:00Z",
+   "simulated": true
+  },
+  {
+   "id": "8236faa1-3394-477e-b08d-bc85e28372de",
+   "location": {
+    "lat": -1.658443,
+    "lon": -78.675693
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-07T11:50:00Z",
+   "simulated": true
+  },
+  {
+   "id": "7d62ae19-7d4e-4707-9809-b8d65b585302",
+   "location": {
+    "lat": -1.657735,
+    "lon": -78.674766
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-05-26T16:27:00Z",
+   "simulated": true
+  },
+  {
+   "id": "7de32165-014c-4715-979b-fc70b2cebd5a",
+   "location": {
+    "lat": -1.655665,
+    "lon": -78.677401
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-06-19T09:25:00Z",
+   "simulated": true
+  },
+  {
+   "id": "15bc2344-5e0a-48d6-b591-9cd80bf13753",
+   "location": {
+    "lat": -1.660165,
+    "lon": -78.678885
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-05-26T11:10:00Z",
+   "simulated": true
+  },
+  {
+   "id": "ffd029a4-3d1c-4111-9b9f-785106c91c9f",
+   "location": {
+    "lat": -1.65805,
+    "lon": -78.677324
+   },
+   "wasteType": "especiales",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-18T07:04:00Z",
+   "simulated": true
+  },
+  {
+   "id": "6d88c17d-849b-4427-a0a7-ceb587353254",
+   "location": {
+    "lat": -1.654492,
+    "lon": -78.673999
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-06-28T07:59:00Z",
+   "simulated": true
+  },
+  {
+   "id": "05a758d1-a4aa-49c6-a57a-d3e78d069c79",
+   "location": {
+    "lat": -1.656606,
+    "lon": -78.676871
+   },
+   "wasteType": "organicos",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-20T10:33:00Z",
+   "simulated": true
+  },
+  {
+   "id": "45e6d0db-2782-4a28-a33d-b1f18ceabed2",
+   "location": {
+    "lat": -1.652658,
+    "lon": -78.682546
+   },
+   "wasteType": "organicos",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-11T08:50:00Z",
+   "simulated": true
+  },
+  {
+   "id": "e0849588-372e-44f2-936e-cdf1866a662c",
+   "location": {
+    "lat": -1.653593,
+    "lon": -78.678825
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "mucha",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-18T07:46:00Z",
+   "simulated": true
+  },
+  {
+   "id": "505d1f80-0ef7-43fb-90ca-7a049399b759",
+   "location": {
+    "lat": -1.649235,
+    "lon": -78.685061
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-15T09:59:00Z",
+   "simulated": true
+  },
+  {
+   "id": "d41fe17a-b8b8-4d25-8ec1-7fa8bd7168ec",
+   "location": {
+    "lat": -1.659732,
+    "lon": -78.675765
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-06T10:15:00Z",
+   "simulated": true
+  },
+  {
+   "id": "9db8e139-9789-451d-b202-9716e54998a8",
+   "location": {
+    "lat": -1.655731,
+    "lon": -78.673901
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-05T10:38:00Z",
+   "simulated": true
+  },
+  {
+   "id": "5b254184-e61f-4232-a7c6-bf04e4739a88",
+   "location": {
+    "lat": -1.649438,
+    "lon": -78.686119
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-09T16:06:00Z",
+   "simulated": true
+  },
+  {
+   "id": "76ea1c03-57e1-4632-824e-0aaf7799605d",
+   "location": {
+    "lat": -1.654738,
+    "lon": -78.678164
+   },
+   "wasteType": "peligrosos",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-06-19T12:13:00Z",
+   "simulated": true
+  },
+  {
+   "id": "0d4f8bc5-fa12-486d-9e7a-ebb7bc4f4d3c",
+   "location": {
+    "lat": -1.653009,
+    "lon": -78.682629
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-29T07:36:00Z",
+   "simulated": true
+  },
+  {
+   "id": "59e3f82e-6517-49c7-9de0-52e66d048690",
+   "location": {
+    "lat": -1.653102,
+    "lon": -78.677164
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-29T13:15:00Z",
+   "simulated": true
+  },
+  {
+   "id": "023f0d58-93cf-4ee4-ab6d-1b4f3a36dbac",
+   "location": {
+    "lat": -1.649151,
+    "lon": -78.68313
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-05-07T13:56:00Z",
+   "simulated": true
+  },
+  {
+   "id": "cef0f46c-1722-437d-a494-9e18ee586b55",
+   "location": {
+    "lat": -1.651938,
+    "lon": -78.685032
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-14T14:57:00Z",
+   "simulated": true
+  },
+  {
+   "id": "ca16ee11-5875-4eea-8024-ac482bc51c59",
+   "location": {
+    "lat": -1.647506,
+    "lon": -78.684042
+   },
+   "wasteType": "organicos",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-11T15:19:00Z",
+   "simulated": true
+  },
+  {
+   "id": "79d012e3-2f5b-4139-a8a3-1b1d52f95d09",
+   "location": {
+    "lat": -1.653837,
+    "lon": -78.681286
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-04-22T09:02:00Z",
+   "simulated": true
+  },
+  {
+   "id": "6a2eaa53-0cc0-43aa-9fa8-25830dbcea86",
+   "location": {
+    "lat": -1.651174,
+    "lon": -78.680636
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-27T14:18:00Z",
+   "simulated": true
+  },
+  {
+   "id": "bb2bafb9-46aa-4318-a9d1-7786355c344b",
+   "location": {
+    "lat": -1.654848,
+    "lon": -78.679504
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-07-13T12:34:00Z",
+   "simulated": true
+  },
+  {
+   "id": "d4d25fb4-3057-4491-a7e7-790bde986006",
+   "location": {
+    "lat": -1.656063,
+    "lon": -78.680371
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-08-08T14:52:00Z",
+   "simulated": true
+  },
+  {
+   "id": "76822125-e16b-43f3-9523-f3fada1b0c50",
+   "location": {
+    "lat": -1.653607,
+    "lon": -78.679814
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-05-27T14:17:00Z",
+   "simulated": true
+  },
+  {
+   "id": "c747a438-4e17-4ac9-80f9-dccdb9284d6a",
+   "location": {
+    "lat": -1.649751,
+    "lon": -78.685971
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-04-21T16:33:00Z",
+   "simulated": true
+  },
+  {
+   "id": "b285c842-a637-48be-a120-a147a7757375",
+   "location": {
+    "lat": -1.655708,
+    "lon": -78.67693
+   },
+   "wasteType": "especiales",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-06-16T16:22:00Z",
+   "simulated": true
+  },
+  {
+   "id": "3b68b0e2-a92a-4a5e-a621-6af5aa132b02",
+   "location": {
+    "lat": -1.653848,
+    "lon": -78.679251
+   },
+   "wasteType": "reciclables",
+   "quantity": "media",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-08-20T13:41:00Z",
+   "simulated": true
+  },
+  {
+   "id": "04b860f0-ae45-47d5-b0e6-1f0da4417bc4",
+   "location": {
+    "lat": -1.650877,
+    "lon": -78.679633
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-26T11:46:00Z",
+   "simulated": true
+  },
+  {
+   "id": "dc7cf790-433f-4221-a77d-eb6452a28f34",
+   "location": {
+    "lat": -1.650366,
+    "lon": -78.685039
+   },
+   "wasteType": "organicos",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-13T08:59:00Z",
+   "simulated": true
+  },
+  {
+   "id": "19f5d097-dbc9-4624-90ef-26b9357070c4",
+   "location": {
+    "lat": -1.652454,
+    "lon": -78.682536
+   },
+   "wasteType": "reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "recorrido",
+   "createdAt": "2026-07-20T11:59:00Z",
+   "simulated": true
+  },
+  {
+   "id": "52c706d4-7a4a-4172-a0d3-29d1faa4a7a1",
+   "location": {
+    "lat": -1.656891,
+    "lon": -78.677533
+   },
+   "wasteType": "no_reciclables",
+   "quantity": "poca",
+   "photoUrl": null,
+   "source": "app",
+   "createdAt": "2026-08-19T07:14:00Z",
+   "simulated": true
+  }
+ ],
+ "candidateSites": [
+  {
+   "id": "5c7d28d8-e8d2-42b7-a6ba-ef0ed3f2d901",
+   "location": {
+    "lat": -1.65047,
+    "lon": -78.684467
+   },
+   "description": "Junto a Bar A · sitio 1 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "46c1596f-8010-4cb5-9879-f7fec11805ee",
+   "location": {
+    "lat": -1.650379,
+    "lon": -78.684367
+   },
+   "description": "Junto a Bar A · sitio 2 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "d0ba4469-fd84-45d0-a760-d48bc071579b",
+   "location": {
+    "lat": -1.650634,
+    "lon": -78.68438
+   },
+   "description": "Junto a Bar A · sitio 3 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "02f0dbc2-8115-485b-a2bd-3dfa3b063215",
+   "location": {
+    "lat": -1.650621,
+    "lon": -78.684633
+   },
+   "description": "Junto a Bar A · sitio 4 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "e156b5ff-fe4b-4135-80d6-6f537fb763e0",
+   "location": {
+    "lat": -1.650366,
+    "lon": -78.68462
+   },
+   "description": "Junto a Bar A · sitio 5 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "209c4ea6-b59e-475c-981c-43211bb04614",
+   "location": {
+    "lat": -1.648977,
+    "lon": -78.684961
+   },
+   "description": "Junto a Bloque de aulas 1 · sitio 1 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "0edc5c2f-8733-47e0-b048-d859cfef6977",
+   "location": {
+    "lat": -1.64891,
+    "lon": -78.684844
+   },
+   "description": "Junto a Bloque de aulas 1 · sitio 2 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "6aa7baaf-2b9b-4a32-9b1f-287f0bfbdd60",
+   "location": {
+    "lat": -1.649157,
+    "lon": -78.68491
+   },
+   "description": "Junto a Bloque de aulas 1 · sitio 3 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "1a2c41c3-3cdb-438b-8a18-f1d1520d607d",
+   "location": {
+    "lat": -1.64909,
+    "lon": -78.685156
+   },
+   "description": "Junto a Bloque de aulas 1 · sitio 4 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "89c56b12-33a2-4cdb-89fa-9e019fa5ef73",
+   "location": {
+    "lat": -1.648843,
+    "lon": -78.68509
+   },
+   "description": "Junto a Bloque de aulas 1 · sitio 5 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "7f056407-8c4c-49d8-bf6e-a60ec5422efa",
+   "location": {
+    "lat": -1.652456,
+    "lon": -78.681489
+   },
+   "description": "Junto a Canchas deportivas · sitio 1 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "5c802968-98db-48b4-9446-f23b2c101fe1",
+   "location": {
+    "lat": -1.652325,
+    "lon": -78.681456
+   },
+   "description": "Junto a Canchas deportivas · sitio 2 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "ec76fb69-fce2-4f27-9621-0759aca0d30d",
+   "location": {
+    "lat": -1.652545,
+    "lon": -78.681326
+   },
+   "description": "Junto a Canchas deportivas · sitio 3 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "50194972-e919-4d8d-b166-17fdbc137924",
+   "location": {
+    "lat": -1.652675,
+    "lon": -78.681544
+   },
+   "description": "Junto a Canchas deportivas · sitio 4 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "cf3a2cb4-e132-44fb-82e6-01287f30edee",
+   "location": {
+    "lat": -1.652455,
+    "lon": -78.681674
+   },
+   "description": "Junto a Canchas deportivas · sitio 5 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "f5e9f532-3f4e-4e23-b901-5083eefa0154",
+   "location": {
+    "lat": -1.653458,
+    "lon": -78.680483
+   },
+   "description": "Junto a Biblioteca · sitio 1 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "0573ecb9-ce2e-4ab4-b4e7-bada942f2981",
+   "location": {
+    "lat": -1.653333,
+    "lon": -78.680432
+   },
+   "description": "Junto a Biblioteca · sitio 2 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "94d27e1d-f9aa-4299-825d-ff88e92afe17",
+   "location": {
+    "lat": -1.653568,
+    "lon": -78.680334
+   },
+   "description": "Junto a Biblioteca · sitio 3 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "6ec5fbec-dabb-4a7a-a4b1-6c5ed2381e55",
+   "location": {
+    "lat": -1.653667,
+    "lon": -78.680568
+   },
+   "description": "Junto a Biblioteca · sitio 4 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "fa8cbe17-ebb0-4546-85f0-109f13b5eda3",
+   "location": {
+    "lat": -1.653432,
+    "lon": -78.680666
+   },
+   "description": "Junto a Biblioteca · sitio 5 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "175d3471-0749-4f0f-be82-a86607fa99e4",
+   "location": {
+    "lat": -1.654478,
+    "lon": -78.678461
+   },
+   "description": "Junto a Bar B · sitio 1 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "4aefe8ec-c250-4946-99c0-8636e525ed2d",
+   "location": {
+    "lat": -1.65441,
+    "lon": -78.678344
+   },
+   "description": "Junto a Bar B · sitio 2 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "2c886b8f-561a-44a6-bacc-4938f69a9aec",
+   "location": {
+    "lat": -1.654657,
+    "lon": -78.678411
+   },
+   "description": "Junto a Bar B · sitio 3 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "b39a16fc-dd23-4416-ad14-9645e300518e",
+   "location": {
+    "lat": -1.65459,
+    "lon": -78.678656
+   },
+   "description": "Junto a Bar B · sitio 4 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "1edea6f4-5719-4f86-8fde-c6b35b31fea8",
+   "location": {
+    "lat": -1.654343,
+    "lon": -78.678589
+   },
+   "description": "Junto a Bar B · sitio 5 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "310e4bde-7a5e-40f2-9294-67c200e7256f",
+   "location": {
+    "lat": -1.655986,
+    "lon": -78.676457
+   },
+   "description": "Junto a Bloque de aulas 2 · sitio 1 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "60cc32bf-530f-4ac4-84aa-7c4cca698eef",
+   "location": {
+    "lat": -1.655943,
+    "lon": -78.67633
+   },
+   "description": "Junto a Bloque de aulas 2 · sitio 2 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "1472d6d2-32f3-4d65-b161-0b54ad94b6fd",
+   "location": {
+    "lat": -1.656172,
+    "lon": -78.676443
+   },
+   "description": "Junto a Bloque de aulas 2 · sitio 3 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "502f8191-a5ce-488a-aefd-b0e0d383d9d1",
+   "location": {
+    "lat": -1.656057,
+    "lon": -78.67667
+   },
+   "description": "Junto a Bloque de aulas 2 · sitio 4 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "a2079625-d522-4791-b8c8-d8c7bfb26d0f",
+   "location": {
+    "lat": -1.655828,
+    "lon": -78.676557
+   },
+   "description": "Junto a Bloque de aulas 2 · sitio 5 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "572343dd-2d7d-4ba7-8fb4-7e72205661dd",
+   "location": {
+    "lat": -1.657981,
+    "lon": -78.677459
+   },
+   "description": "Junto a Bloque de aulas 3 · sitio 1 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "250ece0d-4ebb-4ef4-8d0f-75f8ee10d100",
+   "location": {
+    "lat": -1.657924,
+    "lon": -78.677337
+   },
+   "description": "Junto a Bloque de aulas 3 · sitio 2 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "665658ad-a44b-4446-86dc-1ff77abd7270",
+   "location": {
+    "lat": -1.658164,
+    "lon": -78.677424
+   },
+   "description": "Junto a Bloque de aulas 3 · sitio 3 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "1dc95b38-4aa3-4f64-8783-0f965fb35aba",
+   "location": {
+    "lat": -1.658076,
+    "lon": -78.677663
+   },
+   "description": "Junto a Bloque de aulas 3 · sitio 4 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "0a070918-b49d-4f1d-bb9a-9fb765100d31",
+   "location": {
+    "lat": -1.657836,
+    "lon": -78.677576
+   },
+   "description": "Junto a Bloque de aulas 3 · sitio 5 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "5a421d83-623e-48e2-8895-8f2214e706c1",
+   "location": {
+    "lat": -1.656988,
+    "lon": -78.674457
+   },
+   "description": "Junto a Patio de comidas C · sitio 1 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "d62a160d-d4f6-45fa-85bc-2d274d0791cb",
+   "location": {
+    "lat": -1.65695,
+    "lon": -78.674327
+   },
+   "description": "Junto a Patio de comidas C · sitio 2 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "e9c6c227-7de5-4e74-ba62-fa67dc353532",
+   "location": {
+    "lat": -1.657174,
+    "lon": -78.674451
+   },
+   "description": "Junto a Patio de comidas C · sitio 3 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "e0953cb4-9e6a-4f6d-9a46-3bc9864ce5e5",
+   "location": {
+    "lat": -1.65705,
+    "lon": -78.674673
+   },
+   "description": "Junto a Patio de comidas C · sitio 4 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "1ae8819c-5f10-4e9a-87da-dc3e9f6cd89c",
+   "location": {
+    "lat": -1.656826,
+    "lon": -78.674549
+   },
+   "description": "Junto a Patio de comidas C · sitio 5 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "c2800b8f-5957-4220-ad28-af1d15c288bc",
+   "location": {
+    "lat": -1.659956,
+    "lon": -78.678489
+   },
+   "description": "Junto a Parada de bus · sitio 1 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "28615871-13b5-439b-9d89-a21048150a9a",
+   "location": {
+    "lat": -1.659825,
+    "lon": -78.678456
+   },
+   "description": "Junto a Parada de bus · sitio 2 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "dca0917e-7c2e-43da-9bdd-59c1f0f99809",
+   "location": {
+    "lat": -1.660045,
+    "lon": -78.678326
+   },
+   "description": "Junto a Parada de bus · sitio 3 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "ce816c5a-6ba3-4f54-ab30-83470fb2e7ea",
+   "location": {
+    "lat": -1.660175,
+    "lon": -78.678544
+   },
+   "description": "Junto a Parada de bus · sitio 4 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "b8636131-a5c0-4b64-9eb8-bcfd259166d8",
+   "location": {
+    "lat": -1.659955,
+    "lon": -78.678674
+   },
+   "description": "Junto a Parada de bus · sitio 5 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "602fb69d-a219-4635-b76c-e4793d29342f",
+   "location": {
+    "lat": -1.658976,
+    "lon": -78.675962
+   },
+   "description": "Junto a Coliseo · sitio 1 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "add0a81e-4c48-4121-9aef-f836c8000397",
+   "location": {
+    "lat": -1.658903,
+    "lon": -78.675849
+   },
+   "description": "Junto a Coliseo · sitio 2 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "d8733acb-9517-4935-b398-c2864abdd110",
+   "location": {
+    "lat": -1.659152,
+    "lon": -78.675903
+   },
+   "description": "Junto a Coliseo · sitio 3 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "f9ea70b3-7332-40d9-8fe7-627dcbd69c40",
+   "location": {
+    "lat": -1.659097,
+    "lon": -78.676151
+   },
+   "description": "Junto a Coliseo · sitio 4 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "5974b961-bb2c-4c05-b172-0e27936c1487",
+   "location": {
+    "lat": -1.658848,
+    "lon": -78.676097
+   },
+   "description": "Junto a Coliseo · sitio 5 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "91e4b4e9-4737-489d-9a3b-d5e39f484fcc",
+   "location": {
+    "lat": -1.651475,
+    "lon": -78.682462
+   },
+   "description": "Junto a Parqueadero · sitio 1 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "5c069c48-7974-41c9-9883-ca6e5af22447",
+   "location": {
+    "lat": -1.651401,
+    "lon": -78.68235
+   },
+   "description": "Junto a Parqueadero · sitio 2 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "fb94addf-f9cc-4d2c-ad24-bf7fb93ed9b4",
+   "location": {
+    "lat": -1.651651,
+    "lon": -78.682402
+   },
+   "description": "Junto a Parqueadero · sitio 3 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "3dd5a1a5-6ddf-42c1-a768-0f814a7a8883",
+   "location": {
+    "lat": -1.651599,
+    "lon": -78.68265
+   },
+   "description": "Junto a Parqueadero · sitio 4 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "0f3bccae-9d4a-4a9d-aee1-3088e2e2f63f",
+   "location": {
+    "lat": -1.651349,
+    "lon": -78.682598
+   },
+   "description": "Junto a Parqueadero · sitio 5 (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "5b9c4c24-c1fa-4e1e-bed5-d3c7326aa4d0",
+   "location": {
+    "lat": -1.658884,
+    "lon": -78.679137
+   },
+   "description": "Sitio libre 1 · Sur (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "0793bc6a-fc5c-41b0-a6fd-9235d490e54c",
+   "location": {
+    "lat": -1.652549,
+    "lon": -78.677919
+   },
+   "description": "Sitio libre 2 · Centro (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "a0aa48bc-925e-46bd-beeb-d36d0ce56c6f",
+   "location": {
+    "lat": -1.655703,
+    "lon": -78.674033
+   },
+   "description": "Sitio libre 3 · Sureste (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "2db9e23e-8fc7-4eb6-9624-38c4ad3e3c14",
+   "location": {
+    "lat": -1.655653,
+    "lon": -78.678435
+   },
+   "description": "Sitio libre 4 · Centro (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "ab928dcd-bdf9-4a9e-94de-1d57c6c894f3",
+   "location": {
+    "lat": -1.658163,
+    "lon": -78.678158
+   },
+   "description": "Sitio libre 5 · Centro (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "965a4ee9-1d53-4a68-9a9f-96683389c646",
+   "location": {
+    "lat": -1.655751,
+    "lon": -78.678172
+   },
+   "description": "Sitio libre 6 · Centro (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "a9135082-f86b-442f-9b03-866bdcc34810",
+   "location": {
+    "lat": -1.648658,
+    "lon": -78.687542
+   },
+   "description": "Sitio libre 7 · Noroeste (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "8f4f2d57-11e4-485d-bdbe-fd14948f1c96",
+   "location": {
+    "lat": -1.656186,
+    "lon": -78.67498
+   },
+   "description": "Sitio libre 8 · Sureste (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "3f15272a-e7cf-44b9-a5ca-d02cb62cb114",
+   "location": {
+    "lat": -1.656245,
+    "lon": -78.675085
+   },
+   "description": "Sitio libre 9 · Sureste (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "def67f57-5d96-44d3-9505-06930bf1ee30",
+   "location": {
+    "lat": -1.651568,
+    "lon": -78.683631
+   },
+   "description": "Sitio libre 10 · Noroeste (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "2c215366-b4b5-41ad-9748-faa3a5036f1f",
+   "location": {
+    "lat": -1.66044,
+    "lon": -78.679358
+   },
+   "description": "Sitio libre 11 · Sur (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "917c566d-d695-4890-9a42-bcebbdf4be46",
+   "location": {
+    "lat": -1.650584,
+    "lon": -78.679374
+   },
+   "description": "Sitio libre 12 · Centro (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "b935b97d-7311-4b83-a323-7b45a7bde56c",
+   "location": {
+    "lat": -1.651223,
+    "lon": -78.687254
+   },
+   "description": "Sitio libre 13 · Noroeste (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "0ee5d82d-a58b-487c-8642-1f0cf7c981d2",
+   "location": {
+    "lat": -1.658479,
+    "lon": -78.677824
+   },
+   "description": "Sitio libre 14 · Centro (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "40be4c2b-8ce3-43a7-a83c-7a3c073b4edb",
+   "location": {
+    "lat": -1.651347,
+    "lon": -78.685769
+   },
+   "description": "Sitio libre 15 · Noroeste (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "cf9519e4-4631-4abd-8157-bb1a016db218",
+   "location": {
+    "lat": -1.649965,
+    "lon": -78.683093
+   },
+   "description": "Sitio libre 16 · Noroeste (simulado)",
+   "feasible": false,
+   "simulated": true
+  },
+  {
+   "id": "c3c8b161-6322-48f7-943f-44a140c03ffd",
+   "location": {
+    "lat": -1.649297,
+    "lon": -78.684395
+   },
+   "description": "Sitio libre 17 · Noroeste (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "7aa8895e-ee17-47f7-9634-77c4acfa2b42",
+   "location": {
+    "lat": -1.653785,
+    "lon": -78.67628
+   },
+   "description": "Sitio libre 18 · Sureste (simulado)",
+   "feasible": false,
+   "simulated": true
+  },
+  {
+   "id": "1ec791d6-fb0f-49aa-bf56-d3ca985b5521",
+   "location": {
+    "lat": -1.651429,
+    "lon": -78.685482
+   },
+   "description": "Sitio libre 19 · Noroeste (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "b1f709d4-cd78-44a8-b6f1-42ac05bf0855",
+   "location": {
+    "lat": -1.65309,
+    "lon": -78.681421
+   },
+   "description": "Sitio libre 20 · Centro (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "7dcdd397-0fa6-4713-b00a-1b4c178f4dba",
+   "location": {
+    "lat": -1.648921,
+    "lon": -78.683519
+   },
+   "description": "Sitio libre 21 · Noroeste (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "1e27fa09-9a04-4edd-a41b-0a7ae5fb4216",
+   "location": {
+    "lat": -1.657,
+    "lon": -78.674143
+   },
+   "description": "Sitio libre 22 · Sureste (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "08fa2289-b513-4dab-8b42-31fe82c87e90",
+   "location": {
+    "lat": -1.652425,
+    "lon": -78.67853
+   },
+   "description": "Sitio libre 23 · Centro (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "ceb0c56f-5e26-4e0a-892c-8d3d4a0e8942",
+   "location": {
+    "lat": -1.653971,
+    "lon": -78.681023
+   },
+   "description": "Sitio libre 24 · Centro (simulado)",
+   "feasible": true,
+   "simulated": true
+  },
+  {
+   "id": "738a6b74-3ad6-41c7-bc03-7063fd44a536",
+   "location": {
+    "lat": -1.653228,
+    "lon": -78.681935
+   },
+   "description": "Sitio libre 25 · Centro (simulado)",
+   "feasible": true,
+   "simulated": true
+  }
+ ]
+}

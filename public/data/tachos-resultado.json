@@ -1,0 +1,665 @@
+{
+ "version": 1,
+ "simulated": true,
+ "aviso": "DATOS SIMULADOS: escenario de prueba, no un relevamiento real del campus.",
+ "source": "Escenario simulado (simulate.py)",
+ "generatedAt": "2026-12-02T14:28:01Z",
+ "dataFrom": "2026-04-06T07:41:00Z",
+ "dataTo": "2026-08-27T13:32:00Z",
+ "params": {
+  "radius_m": 30.0,
+  "eps_m": null,
+  "min_samples": 6,
+  "k_neighbors": 4,
+  "eps_bounds": [
+   10.0,
+   50.0
+  ],
+  "zone_coverage": 0.9,
+  "min_zone_weight": 0.0,
+  "extra_p": 3,
+  "min_gain_pct": 3.0,
+  "secondary_share": 0.3,
+  "eps_m_used": 29.3,
+  "eps_auto": true,
+  "projection": "EPSG:32717 (UTM 17S)"
+ },
+ "summary": {
+  "existingBins": 20,
+  "recommended": 14,
+  "recommendedStrict": 22,
+  "elbow": 11,
+  "keep": 5,
+  "relocate": 9,
+  "new": 0,
+  "surplus": 6,
+  "reports": 240,
+  "zones": 11,
+  "coveredBeforePct": 44.0,
+  "coveredAfterPct": 80.7,
+  "zoneCoveredBeforePct": 51.0,
+  "zoneCoveredAfterPct": 94.1
+ },
+ "coverageCurve": [
+  {
+   "p": 1,
+   "coveredPct": 13.1
+  },
+  {
+   "p": 2,
+   "coveredPct": 23.9
+  },
+  {
+   "p": 3,
+   "coveredPct": 33.9
+  },
+  {
+   "p": 4,
+   "coveredPct": 42.0
+  },
+  {
+   "p": 5,
+   "coveredPct": 48.6
+  },
+  {
+   "p": 6,
+   "coveredPct": 54.7
+  },
+  {
+   "p": 7,
+   "coveredPct": 60.2
+  },
+  {
+   "p": 8,
+   "coveredPct": 65.0
+  },
+  {
+   "p": 9,
+   "coveredPct": 68.7
+  },
+  {
+   "p": 10,
+   "coveredPct": 72.2
+  },
+  {
+   "p": 11,
+   "coveredPct": 75.3
+  },
+  {
+   "p": 12,
+   "coveredPct": 77.2
+  },
+  {
+   "p": 13,
+   "coveredPct": 79.0
+  },
+  {
+   "p": 14,
+   "coveredPct": 80.7
+  },
+  {
+   "p": 15,
+   "coveredPct": 81.8
+  },
+  {
+   "p": 16,
+   "coveredPct": 82.7
+  },
+  {
+   "p": 17,
+   "coveredPct": 83.6
+  },
+  {
+   "p": 18,
+   "coveredPct": 84.0
+  },
+  {
+   "p": 19,
+   "coveredPct": 84.2
+  },
+  {
+   "p": 20,
+   "coveredPct": 84.5
+  },
+  {
+   "p": 21,
+   "coveredPct": 84.7
+  },
+  {
+   "p": 22,
+   "coveredPct": 84.9
+  },
+  {
+   "p": 23,
+   "coveredPct": 85.1
+  },
+  {
+   "p": 24,
+   "coveredPct": 85.3
+  },
+  {
+   "p": 25,
+   "coveredPct": 85.6
+  }
+ ],
+ "zones": [
+  {
+   "id": 2,
+   "lat": -1.657014,
+   "lon": -78.674447,
+   "weight": 67.0,
+   "nReports": 29,
+   "radiusM": 36.3,
+   "dominantCategory": "reciclables",
+   "coveredBeforePct": 0.0,
+   "coveredAfterPct": 92.5
+  },
+  {
+   "id": 6,
+   "lat": -1.654473,
+   "lon": -78.678481,
+   "weight": 62.0,
+   "nReports": 26,
+   "radiusM": 45.8,
+   "dominantCategory": "organicos",
+   "coveredBeforePct": 98.4,
+   "coveredAfterPct": 96.8
+  },
+  {
+   "id": 1,
+   "lat": -1.650527,
+   "lon": -78.684498,
+   "weight": 53.0,
+   "nReports": 24,
+   "radiusM": 33.7,
+   "dominantCategory": "reciclables",
+   "coveredBeforePct": 100.0,
+   "coveredAfterPct": 92.5
+  },
+  {
+   "id": 8,
+   "lat": -1.649019,
+   "lon": -78.685024,
+   "weight": 48.0,
+   "nReports": 27,
+   "radiusM": 43.4,
+   "dominantCategory": "no_reciclables",
+   "coveredBeforePct": 81.2,
+   "coveredAfterPct": 95.8
+  },
+  {
+   "id": 7,
+   "lat": -1.652359,
+   "lon": -78.681487,
+   "weight": 32.0,
+   "nReports": 20,
+   "radiusM": 50.6,
+   "dominantCategory": "reciclables",
+   "coveredBeforePct": 0.0,
+   "coveredAfterPct": 78.1
+  },
+  {
+   "id": 4,
+   "lat": -1.658011,
+   "lon": -78.677519,
+   "weight": 31.0,
+   "nReports": 16,
+   "radiusM": 34.3,
+   "dominantCategory": "reciclables",
+   "coveredBeforePct": 0.0,
+   "coveredAfterPct": 96.8
+  },
+  {
+   "id": 0,
+   "lat": -1.659994,
+   "lon": -78.67853,
+   "weight": 29.0,
+   "nReports": 16,
+   "radiusM": 43.8,
+   "dominantCategory": "no_reciclables",
+   "coveredBeforePct": 0.0,
+   "coveredAfterPct": 96.6
+  },
+  {
+   "id": 5,
+   "lat": -1.653485,
+   "lon": -78.680464,
+   "weight": 25.0,
+   "nReports": 14,
+   "radiusM": 25.4,
+   "dominantCategory": "reciclables",
+   "coveredBeforePct": 100.0,
+   "coveredAfterPct": 100.0
+  },
+  {
+   "id": 3,
+   "lat": -1.656004,
+   "lon": -78.67649,
+   "weight": 23.0,
+   "nReports": 12,
+   "radiusM": 28.2,
+   "dominantCategory": "reciclables",
+   "coveredBeforePct": 95.7,
+   "coveredAfterPct": 95.7
+  },
+  {
+   "id": 9,
+   "lat": -1.659111,
+   "lon": -78.675997,
+   "weight": 14.0,
+   "nReports": 8,
+   "radiusM": 24.3,
+   "dominantCategory": "reciclables",
+   "coveredBeforePct": 0.0,
+   "coveredAfterPct": 100.0
+  },
+  {
+   "id": 10,
+   "lat": -1.651479,
+   "lon": -78.682584,
+   "weight": 8.0,
+   "nReports": 4,
+   "radiusM": 22.0,
+   "dominantCategory": "no_reciclables",
+   "coveredBeforePct": 0.0,
+   "coveredAfterPct": 100.0
+  }
+ ],
+ "recommended": [
+  {
+   "id": "rec-6",
+   "action": "mantener",
+   "lat": -1.654523,
+   "lon": -78.678461,
+   "category": "organicos",
+   "color": "verde",
+   "hex": "#3FA34D",
+   "alsoCategories": [
+    "reciclables"
+   ],
+   "radiusM": 30.0,
+   "coveredWeight": 60.0,
+   "nReports": 24,
+   "binId": "b916b5a2-4d88-492d-afcb-79c61042c0c2",
+   "siteId": null,
+   "currentCategory": "reciclables",
+   "notes": [
+    "Hoy es azul; la basura de su zona es sobre todo orgánicos: cambiar a verde o sumar un tacho verde.",
+    "Conviene un punto doble: también azul (reciclables)."
+   ]
+  },
+  {
+   "id": "rec-1",
+   "action": "mantener",
+   "lat": -1.650594,
+   "lon": -78.684446,
+   "category": "reciclables",
+   "color": "azul",
+   "hex": "#2F6FD6",
+   "alsoCategories": [
+    "organicos"
+   ],
+   "radiusM": 30.0,
+   "coveredWeight": 49.0,
+   "nReports": 23,
+   "binId": "8cbde029-f585-4701-a224-64cb8454395d",
+   "siteId": null,
+   "currentCategory": "reciclables",
+   "notes": [
+    "Estado: dañado → reparar o reemplazar.",
+    "Conviene un punto doble: también verde (orgánicos)."
+   ]
+  },
+  {
+   "id": "rec-4",
+   "action": "mantener",
+   "lat": -1.649093,
+   "lon": -78.685034,
+   "category": "no_reciclables",
+   "color": "negro",
+   "hex": "#16181D",
+   "alsoCategories": [
+    "reciclables"
+   ],
+   "radiusM": 30.0,
+   "coveredWeight": 31.0,
+   "nReports": 18,
+   "binId": "4714bfd0-844c-4eea-bd3e-33cb1781c172",
+   "siteId": null,
+   "currentCategory": "no_reciclables",
+   "notes": [
+    "Estado: dañado → reparar o reemplazar.",
+    "Conviene un punto doble: también azul (reciclables)."
+   ]
+  },
+  {
+   "id": "rec-5",
+   "action": "mantener",
+   "lat": -1.653446,
+   "lon": -78.6805,
+   "category": "reciclables",
+   "color": "azul",
+   "hex": "#2F6FD6",
+   "alsoCategories": [],
+   "radiusM": 30.0,
+   "coveredWeight": 25.0,
+   "nReports": 14,
+   "binId": "49e14a96-da21-4201-921f-c648bc4a5b71",
+   "siteId": null,
+   "currentCategory": "reciclables",
+   "notes": [
+    "Estado: sin tapa → reparar o reemplazar."
+   ]
+  },
+  {
+   "id": "rec-8",
+   "action": "mantener",
+   "lat": -1.655955,
+   "lon": -78.676456,
+   "category": "no_reciclables",
+   "color": "negro",
+   "hex": "#16181D",
+   "alsoCategories": [
+    "reciclables"
+   ],
+   "radiusM": 30.0,
+   "coveredWeight": 22.0,
+   "nReports": 11,
+   "binId": "97fdb45d-8f36-4a8e-af4d-ef743fdd78e8",
+   "siteId": null,
+   "currentCategory": "no_reciclables",
+   "notes": [
+    "Conviene un punto doble: también azul (reciclables)."
+   ]
+  },
+  {
+   "id": "rec-59",
+   "action": "reubicar",
+   "lat": -1.656826,
+   "lon": -78.674549,
+   "category": "reciclables",
+   "color": "azul",
+   "hex": "#2F6FD6",
+   "alsoCategories": [
+    "organicos"
+   ],
+   "radiusM": 30.0,
+   "coveredWeight": 32.0,
+   "nReports": 16,
+   "binId": "086ea1a5-83e7-4b18-b4ff-5d44c8f051a2",
+   "siteId": "1ae8819c-5f10-4e9a-87da-dc3e9f6cd89c",
+   "currentCategory": "no_reciclables",
+   "notes": [
+    "El tacho que se mueve es negro: rotularlo/pintarlo de azul.",
+    "Conviene un punto doble: también verde (orgánicos)."
+   ],
+   "from": {
+    "lat": -1.654394,
+    "lon": -78.673439
+   },
+   "moveM": 296
+  },
+  {
+   "id": "rec-50",
+   "action": "reubicar",
+   "lat": -1.657981,
+   "lon": -78.677459,
+   "category": "reciclables",
+   "color": "azul",
+   "hex": "#2F6FD6",
+   "alsoCategories": [
+    "no_reciclables"
+   ],
+   "radiusM": 30.0,
+   "coveredWeight": 30.0,
+   "nReports": 15,
+   "binId": "7dbaa778-d7e0-4520-b96c-f2675a2b620a",
+   "siteId": "572343dd-2d7d-4ba7-8fb4-7e72205661dd",
+   "currentCategory": "no_reciclables",
+   "notes": [
+    "El tacho que se mueve es negro: rotularlo/pintarlo de azul.",
+    "Conviene un punto doble: también negro (no reciclables)."
+   ],
+   "from": {
+    "lat": -1.657624,
+    "lon": -78.677716
+   },
+   "moveM": 49
+  },
+  {
+   "id": "rec-57",
+   "action": "reubicar",
+   "lat": -1.657174,
+   "lon": -78.674451,
+   "category": "reciclables",
+   "color": "azul",
+   "hex": "#2F6FD6",
+   "alsoCategories": [
+    "organicos"
+   ],
+   "radiusM": 30.0,
+   "coveredWeight": 30.0,
+   "nReports": 11,
+   "binId": "efbededf-0d7f-42ab-b090-8e3a86c497ae",
+   "siteId": "e9c6c227-7de5-4e74-ba62-fa67dc353532",
+   "currentCategory": "no_reciclables",
+   "notes": [
+    "El tacho que se mueve es negro: rotularlo/pintarlo de azul.",
+    "Conviene un punto doble: también verde (orgánicos)."
+   ],
+   "from": {
+    "lat": -1.656169,
+    "lon": -78.672707
+   },
+   "moveM": 224
+  },
+  {
+   "id": "rec-60",
+   "action": "reubicar",
+   "lat": -1.659956,
+   "lon": -78.678489,
+   "category": "no_reciclables",
+   "color": "negro",
+   "hex": "#16181D",
+   "alsoCategories": [],
+   "radiusM": 30.0,
+   "coveredWeight": 28.0,
+   "nReports": 15,
+   "binId": "4d532103-86d2-4347-9009-5d3799f6fdc6",
+   "siteId": "c2800b8f-5957-4220-ad28-af1d15c288bc",
+   "currentCategory": "reciclables",
+   "notes": [
+    "El tacho que se mueve es azul: rotularlo/pintarlo de negro."
+   ],
+   "from": {
+    "lat": -1.654441,
+    "lon": -78.678601
+   },
+   "moveM": 610
+  },
+  {
+   "id": "rec-29",
+   "action": "reubicar",
+   "lat": -1.648843,
+   "lon": -78.68509,
+   "category": "reciclables",
+   "color": "azul",
+   "hex": "#2F6FD6",
+   "alsoCategories": [
+    "no_reciclables"
+   ],
+   "radiusM": 30.0,
+   "coveredWeight": 15.0,
+   "nReports": 8,
+   "binId": "213d5299-4ed7-4828-bfc4-ffb236c987db",
+   "siteId": "89c56b12-33a2-4cdb-89fa-9e019fa5ef73",
+   "currentCategory": "reciclables",
+   "notes": [
+    "Conviene un punto doble: también negro (no reciclables)."
+   ],
+   "from": {
+    "lat": -1.649,
+    "lon": -78.684955
+   },
+   "moveM": 23
+  },
+  {
+   "id": "rec-31",
+   "action": "reubicar",
+   "lat": -1.652325,
+   "lon": -78.681456,
+   "category": "reciclables",
+   "color": "azul",
+   "hex": "#2F6FD6",
+   "alsoCategories": [
+    "no_reciclables"
+   ],
+   "radiusM": 30.0,
+   "coveredWeight": 14.0,
+   "nReports": 9,
+   "binId": "30b17dbd-4793-4cc0-8158-a0e829162084",
+   "siteId": "5c802968-98db-48b4-9446-f23b2c101fe1",
+   "currentCategory": "organicos",
+   "notes": [
+    "El tacho que se mueve es verde: rotularlo/pintarlo de azul.",
+    "Conviene un punto doble: también negro (no reciclables)."
+   ],
+   "from": {
+    "lat": -1.65279,
+    "lon": -78.683773
+   },
+   "moveM": 263
+  },
+  {
+   "id": "rec-67",
+   "action": "reubicar",
+   "lat": -1.659152,
+   "lon": -78.675903,
+   "category": "reciclables",
+   "color": "azul",
+   "hex": "#2F6FD6",
+   "alsoCategories": [
+    "organicos"
+   ],
+   "radiusM": 30.0,
+   "coveredWeight": 14.0,
+   "nReports": 8,
+   "binId": "0af3d7cc-d834-4251-b4c5-3924742c79b9",
+   "siteId": "d8733acb-9517-4935-b398-c2864abdd110",
+   "currentCategory": "reciclables",
+   "notes": [
+    "Conviene un punto doble: también verde (orgánicos)."
+   ],
+   "from": {
+    "lat": -1.65723,
+    "lon": -78.67571
+   },
+   "moveM": 214
+  },
+  {
+   "id": "rec-32",
+   "action": "reubicar",
+   "lat": -1.652545,
+   "lon": -78.681326,
+   "category": "reciclables",
+   "color": "azul",
+   "hex": "#2F6FD6",
+   "alsoCategories": [],
+   "radiusM": 30.0,
+   "coveredWeight": 11.0,
+   "nReports": 8,
+   "binId": "3a3dd769-356b-47a0-a202-48fbad3aa6c5",
+   "siteId": "ec76fb69-fce2-4f27-9621-0759aca0d30d",
+   "currentCategory": "no_reciclables",
+   "notes": [
+    "El tacho que se mueve es negro: rotularlo/pintarlo de azul."
+   ],
+   "from": {
+    "lat": -1.652931,
+    "lon": -78.681747
+   },
+   "moveM": 63
+  },
+  {
+   "id": "rec-73",
+   "action": "reubicar",
+   "lat": -1.651599,
+   "lon": -78.68265,
+   "category": "no_reciclables",
+   "color": "negro",
+   "hex": "#16181D",
+   "alsoCategories": [],
+   "radiusM": 30.0,
+   "coveredWeight": 8.0,
+   "nReports": 4,
+   "binId": "0a7cdb42-c64b-4fef-9fe9-50bb8109410f",
+   "siteId": "3dd5a1a5-6ddf-42c1-a768-0f814a7a8883",
+   "currentCategory": "no_reciclables",
+   "notes": [],
+   "from": {
+    "lat": -1.650571,
+    "lon": -78.683301
+   },
+   "moveM": 135
+  }
+ ],
+ "surplus": [
+  {
+   "binId": "5c290462-5453-48f2-97a4-a474e2f933ee",
+   "lat": -1.650453,
+   "lon": -78.684473,
+   "category": "no_reciclables",
+   "color": "negro",
+   "lostWeight": 4.0,
+   "note": null
+  },
+  {
+   "binId": "f2172f83-6bdf-415b-8d9f-612b8b873c30",
+   "lat": -1.650522,
+   "lon": -78.684624,
+   "category": "no_reciclables",
+   "color": "negro",
+   "lostWeight": 4.0,
+   "note": null
+  },
+  {
+   "binId": "85d209da-bce9-4f6b-a8a4-75011d126b37",
+   "lat": -1.648474,
+   "lon": -78.683181,
+   "category": "reciclables",
+   "color": "azul",
+   "lostWeight": 0.0,
+   "note": null
+  },
+  {
+   "binId": "478f25d6-6f76-419d-a8c1-750ff5166882",
+   "lat": -1.650235,
+   "lon": -78.682807,
+   "category": "no_reciclables",
+   "color": "negro",
+   "lostWeight": 0.0,
+   "note": null
+  },
+  {
+   "binId": "e091e626-f8d1-4e7a-a5ff-c1672114b2c4",
+   "lat": -1.657521,
+   "lon": -78.675619,
+   "category": "peligrosos",
+   "color": "rojo",
+   "lostWeight": 0.0,
+   "note": "Tacho rojo (peligrosos): revisar en campo antes de retirarlo; no se reubica como tacho común."
+  },
+  {
+   "binId": "d79da7fa-c04b-4655-9e34-b3c6ae98ef5b",
+   "lat": -1.648976,
+   "lon": -78.683659,
+   "category": "reciclables",
+   "color": "azul",
+   "lostWeight": 0.0,
+   "note": null
+  }
+ ],
+ "warnings": [
+  "3 reportes de zonas no tienen ningún sitio posible a ≤ 30 m: agrega sitios candidatos cerca de ellos en el próximo recorrido."
+ ]
+}

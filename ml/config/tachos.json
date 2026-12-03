@@ -1,0 +1,10 @@
+{
+  "_nota": "Espejo de config/tachos.ts. Colores según NTE INEN 2841:2014, por confirmar con la norma y el municipio.",
+  "categorias": {
+    "reciclables": { "label": "Reciclables", "color": "azul", "hex": "#2F6FD6" },
+    "organicos": { "label": "Orgánicos", "color": "verde", "hex": "#3FA34D" },
+    "no_reciclables": { "label": "No reciclables", "color": "negro", "hex": "#16181D" },
+    "peligrosos": { "label": "Peligrosos", "color": "rojo", "hex": "#D9443C" },
+    "especiales": { "label": "Especiales", "color": "naranja", "hex": "#EC8B2F" }
+  }
+}

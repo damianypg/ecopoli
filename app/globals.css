@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+/*
+ * Tokens de diseño de EcoPoli (sacados del mockup aprobado, ver CLAUDE.md).
+ * Uso en Tailwind: bg-primary, text-ink, text-muted, border-line, bg-uv-high, etc.
+ */
+@theme {
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+
+  /* Marca */
+  --color-primary: #1f5e43;
+  --color-primary-dark: #164530;
+  --color-primary-soft: #e1ede6;
+  --color-accent: #9fd3b4;
+
+  /* Superficies y texto */
+  --color-page: #faf9f7;
+  --color-surface: #ffffff;
+  --color-ink: #16181d;
+  --color-muted: #5e6168;
+  --color-line: #e2e0db;
+
+  /* Mapa y reportes */
+  --color-map: #1c2433;
+  --color-report: #d9622b;
+
+  /* Escala UV (OMS) */
+  --color-uv-low: #3fa34d;
+  --color-uv-moderate: #e8c33a;
+  --color-uv-high: #ec8b2f;
+  --color-uv-very-high: #d9443c;
+  --color-uv-extreme: #9b59c7;
+}
+
+/*
+ * Zonas seguras del teléfono (muesca, isla, barra de gestos). Con viewport-fit=cover
+ * el contenido llega a los bordes y estas variables lo apartan.
+ * Dentro del marco de escritorio (iframe) se simulan las de un iPhone.
+ */
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+}
+
+html.ecopoli-embedded {
+  --safe-top: 48px;
+  --safe-bottom: 20px;
+  /* El iframe no necesita barra de desplazamiento visible: se siente como un teléfono. */
+  scrollbar-width: none;
+}
+
+html.ecopoli-embedded::-webkit-scrollbar {
+  display: none;
+}
+
+html {
+  background: var(--color-page);
+  color: var(--color-ink);
+  -webkit-tap-highlight-color: transparent;
+  /* Sin zoom por doble toque ni retraso de 300 ms. */
+  touch-action: manipulation;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+html,
+body {
+  /* Sin rebote ni "tirar para recargar". */
+  overscroll-behavior: none;
+}
+
+body {
+  min-height: 100dvh;
+  /* Nada de barras de desplazamiento horizontales. */
+  overflow-x: clip;
+}
+
+#app-root {
+  padding-top: var(--safe-top);
+  padding-left: var(--safe-left);
+  padding-right: var(--safe-right);
+}
+
+/* Pantallas de borde a borde (Clasificar) manejan su propia zona segura. */
+#app-root:has([data-fullbleed]) {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+/* Transición suave al entrar a cada pantalla (app/template.tsx). Sin transform
+   al terminar, para no alterar elementos fijos. */
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.page-enter {
+  animation: page-enter 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Respuesta al toque en botones y enlaces que actúan como botón. */
+button,
+[role="button"],
+a.min-h-11,
+nav a {
+  transition:
+    transform 120ms ease,
+    background-color 150ms ease,
+    color 150ms ease;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+button:not(:disabled):active,
+[role="button"]:active,
+a.min-h-11:active,
+nav a:active {
+  transform: scale(0.96);
+}
+
+@media (max-width: 768px) {
+  /* iOS hace zoom si un campo tiene letra de menos de 16 px. Va fuera de las capas
+     de Tailwind para ganarle a las utilidades text-[13px], etc. */
+  input:not([type="checkbox"], [type="radio"], [type="range"]),
+  select,
+  textarea {
+    font-size: max(16px, 1em);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  button:not(:disabled):active,
+  [role="button"]:active,
+  a.min-h-11:active,
+  nav a:active {
+    transform: none;
+  }
+}
+
+/* --- Presentación de escritorio: la app dentro de un teléfono ------------------ */
+
+/* Antes de que React decida, se oculta la app para que no parpadee en escritorio. */
+html.ecopoli-desktop,
+html.ecopoli-desktop body {
+  background: #143d2c;
+  overflow: hidden;
+}
+
+html.ecopoli-desktop #app-root,
+html.ecopoli-desktop #bottom-nav {
+  display: none;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}

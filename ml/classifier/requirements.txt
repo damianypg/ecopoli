@@ -1,0 +1,16 @@
+# Entorno del clasificador (.venv-tf, Python 3.12). Se crea con scripts/setup-tf.sh
+# Versiones con las que se entrenó y exportó el modelo el 2026-12-02.
+tensorflow==2.19.1
+keras==3.15.1
+numpy==2.1.3
+h5py==3.16.0
+matplotlib==3.11.2
+scikit-learn==1.9.1
+pillow==13.0.0
+pytest==8.4.2
+# Para tensorflowjs (que se instala con --no-deps en setup-tf.sh, ver export_tfjs.py)
+tf-keras==2.19.0
+tensorflow-hub==0.16.1
+packaging==23.2
+setuptools==80.10.2
+importlib_resources>=5.9

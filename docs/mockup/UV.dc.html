@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Radiación UV</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1F5E43}a:hover{color:#164530}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #EDECE8; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #16181D; box-sizing: border-box">
+  <div style="padding: 28px 20px 120px; display: flex; flex-direction: column; gap: 14px; box-sizing: border-box">
+
+    <header style="display: flex; align-items: center; gap: 14px">
+      <div style="display: flex; flex-direction: column; gap: 2px">
+        <h1 style="margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.4px">Radiación UV</h1>
+        <span style="font-size: 13px; color: #5E6168">Riobamba · 2 750 m de altura</span>
+      </div>
+    </header>
+
+    <section style="background: #1C2433; color: #FFFFFF; border-radius: 24px; padding: 18px 20px; display: flex; flex-direction: column; gap: 14px">
+      <div style="display: flex; justify-content: space-between; align-items: flex-end">
+        <div style="display: flex; flex-direction: column; gap: 2px">
+          <span style="font-size: 12px; font-weight: 600; color: #C9CFDB; text-transform: uppercase; letter-spacing: 0.8px">Índice UV ahora</span>
+          <div style="display: flex; align-items: baseline; gap: 10px">
+            <span style="font-size: 52px; font-weight: 800; letter-spacing: -2px; line-height: 1">9</span>
+            <span style="font-size: 15px; font-weight: 700; color: #FFFFFF; background: #C23A34; padding: 5px 12px; border-radius: 12px">Muy alto</span>
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 2px">
+          <span style="font-size: 12px; color: #C9CFDB">Pico de hoy</span>
+          <span style="font-size: 17px; font-weight: 700">12 · 12:00</span>
+        </div>
+      </div>
+      <div style="position: relative; display: grid; grid-template-columns: 3fr 3fr 2fr 3fr 2fr; gap: 4px">
+        <span style="height: 8px; border-radius: 4px; background: #3FA34D"></span>
+        <span style="height: 8px; border-radius: 4px; background: #E8C33A"></span>
+        <span style="height: 8px; border-radius: 4px; background: #EC8B2F"></span>
+        <span style="height: 8px; border-radius: 4px; background: #D9443C"></span>
+        <span style="height: 8px; border-radius: 4px; background: #9B59C7"></span>
+        <span style="position: absolute; left: 66%; top: -6px; width: 20px; height: 20px; border-radius: 10px; background: #FFFFFF; border: 3px solid #1C2433; box-sizing: border-box"></span>
+      </div>
+      <div style="display: flex; justify-content: space-between; font-size: 11px; color: #C9CFDB">
+        <span>Bajo</span><span>Moderado</span><span>Alto</span><span>Muy alto</span><span>Extremo</span>
+      </div>
+    </section>
+
+    <section style="background: #FAF9F7; border: 1px solid #E2E0DB; border-radius: 20px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px">
+      <h2 style="margin: 0; font-size: 16px; font-weight: 700">Durante el día</h2>
+      <div style="display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 5px; align-items: end; height: 72px">
+        <sc-for list="{{hours}}" as="h" hint-placeholder-count="11">
+          <span style="{{h.style}}"></span>
+        </sc-for>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); gap: 5px; font-size: 10px; color: #5E6168; text-align: center">
+        <sc-for list="{{hours}}" as="h" hint-placeholder-count="11">
+          <span>{{h.label}}</span>
+        </sc-for>
+      </div>
+    </section>
+
+    <section style="background: #FAF9F7; border: 1px solid #E2E0DB; border-radius: 20px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px">
+      <div style="display: flex; justify-content: space-between; align-items: center">
+        <h2 style="margin: 0; font-size: 16px; font-weight: 700">Mapa regional</h2>
+        <span style="font-size: 12px; color: #5E6168">Costa → Sierra → Amazonía</span>
+      </div>
+      <div style="position: relative; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 2px; border-radius: 12px; overflow: hidden">
+        <sc-for list="{{cells}}" as="c" hint-placeholder-count="60">
+          <span style="{{c.style}}"></span>
+        </sc-for>
+        <span style="position: absolute; left: 46%; top: 30px; display: flex; align-items: center; gap: 4px; background: #16181D; color: #FFFFFF; font-size: 11px; font-weight: 700; padding: 3px 8px 3px 4px; border-radius: 10px">
+          <span style="width: 10px; height: 10px; border-radius: 5px; background: #FFFFFF"></span>Tú
+        </span>
+      </div>
+      <div style="display: flex; justify-content: space-between; font-size: 11px; font-weight: 600; color: #5E6168">
+        <span>Costa</span><span>Sierra</span><span>Amazonía</span>
+      </div>
+    </section>
+
+    <section style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+      <sc-for list="{{tips}}" as="t" hint-placeholder-count="4">
+        <div style="background: #F7E3DF; border-radius: 16px; padding: 12px; display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: #4A1B18">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#A3302B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+          <span>{{t.text}}</span>
+        </div>
+      </sc-for>
+    </section>
+  </div>
+
+  <nav aria-label="Navegación principal" style="position: absolute; left: 16px; right: 16px; bottom: 20px; height: 72px; background: #FAF9F7; border: 1px solid #E2E0DB; border-radius: 28px; box-shadow: 0 8px 24px rgba(28,36,51,0.10); display: flex; align-items: center; justify-content: space-around; padding: 0 6px; box-sizing: border-box">
+    <a href="Main.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; width: 62px; padding: 7px 0; border-radius: 16px; color: #5E6168; text-decoration: none; font-size: 11px; font-weight: 600">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Inicio</a>
+    <a href="Aire.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; width: 62px; padding: 7px 0; border-radius: 16px; color: #5E6168; text-decoration: none; font-size: 11px; font-weight: 600">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h11a3 3 0 1 0-3-3"/><path d="M3 12h16a3 3 0 1 1-3 3"/><path d="M3 16h7"/></svg>Aire</a>
+    <a href="Clasificar.dc.html" aria-label="Clasificar residuo con la cámara" style="width: 60px; height: 60px; border-radius: 30px; background: #1C2433; color: #FFFFFF; display: flex; align-items: center; justify-content: center; margin-top: -30px; box-shadow: 0 8px 18px rgba(28,36,51,0.30)">
+      <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></svg></a>
+    <a href="UV.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; gap: 3px; width: 62px; padding: 7px 0; border-radius: 16px; background: #E1EDE6; color: #1F5E43; text-decoration: none; font-size: 11px; font-weight: 700">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>UV</a>
+    <a href="Mapa.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; width: 62px; padding: 7px 0; border-radius: 16px; color: #5E6168; text-decoration: none; font-size: 11px; font-weight: 600">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Mapa</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var color = function (v) {
+      if (v <= 2) return '#3FA34D';
+      if (v <= 5) return '#E8C33A';
+      if (v <= 7) return '#EC8B2F';
+      if (v <= 10) return '#D9443C';
+      return '#9B59C7';
+    };
+    var uv = [1, 3, 5, 8, 10, 12, 12, 10, 7, 4, 2];
+    var hours = uv.map(function (v, i) {
+      return {
+        label: String(7 + i),
+        style: 'display:block;height:' + Math.max(6, v * 6) + 'px;border-radius:5px;background:' + color(v)
+      };
+    });
+    var base = [6, 6, 7, 7, 9, 11, 12, 11, 9, 8, 8, 7];
+    var cells = [];
+    for (var r = 0; r < 5; r++) {
+      for (var c = 0; c < 12; c++) {
+        var v = base[c] + ((r + c) % 3 === 0 ? 1 : 0) - (r === 4 ? 1 : 0);
+        cells.push({ style: 'display:block;height:18px;background:' + color(v) });
+      }
+    }
+    var tips = [
+      { text: 'Protector FPS 50+' },
+      { text: 'Gorra y gafas UV' },
+      { text: 'Sombra de 11 a 15 h' },
+      { text: 'Reaplica cada 2 h' }
+    ];
+    return { hours: hours, cells: cells, tips: tips };
+  }
+}
+</script>
+</body>
+</html>

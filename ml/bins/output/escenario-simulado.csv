@@ -1,0 +1,341 @@
+registro,id,lat,lon,fecha,waste_type,quantity,source,color,category,capacity_l,condition,fill_level,litter_around,campus_zone,description,feasible,notes,simulated
+reporte,6def9b97-391a-4aa8-821c-cfcfdca51364,-1.65984,-78.678609,2026-07-11T09:50:00Z,no_reciclables,media,app,,,,,,,,,,,True
+reporte,8f8a3fad-1a83-448f-b6de-a821e3f9339d,-1.650543,-78.684558,2026-04-11T16:42:00Z,reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,ce999a8a-af9e-4ec3-ad60-228db8fbe066,-1.656787,-78.674634,2026-08-04T09:26:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,644fc070-cae0-4bf5-9bf2-1fcb3ce8c0f9,-1.655851,-78.676381,2026-05-03T07:45:00Z,reciclables,mucha,app,,,,,,,,,,,True
+reporte,bebc0dda-9fc0-4f7f-93b8-488386db00ac,-1.657977,-78.677578,2026-06-29T11:41:00Z,reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,234b9369-3221-45ee-8baf-3f45301c5d97,-1.65697,-78.674515,2026-04-17T09:17:00Z,reciclables,media,app,,,,,,,,,,,True
+reporte,96b93684-5974-4d10-8246-90a998c2ee90,-1.653383,-78.680444,2026-05-27T10:36:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,e66b4b22-767d-4e96-98ec-cfd42f452c4c,-1.656969,-78.674526,2026-05-22T14:50:00Z,organicos,media,app,,,,,,,,,,,True
+reporte,7c09e4f3-f075-4db5-94f8-f0d67b8d0534,-1.6544,-78.678339,2026-08-16T10:21:00Z,no_reciclables,media,recorrido,,,,,,,,,,,True
+reporte,cb123811-89b2-4806-aa16-f44a29b5418c,-1.650444,-78.684503,2026-07-26T13:15:00Z,no_reciclables,media,recorrido,,,,,,,,,,,True
+reporte,bf397ef9-d5b4-4f1b-b6f4-d411eda115e1,-1.657201,-78.674474,2026-08-01T07:54:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,976d8e55-21eb-4362-bfd5-2b3646663185,-1.652264,-78.681227,2026-08-06T12:36:00Z,no_reciclables,mucha,app,,,,,,,,,,,True
+reporte,78d603c9-dc3f-44dc-be64-acafba3fda38,-1.650468,-78.684418,2026-04-15T13:26:00Z,reciclables,mucha,app,,,,,,,,,,,True
+reporte,0557ab64-fa71-4968-945c-cfc69b53dbbb,-1.650421,-78.684561,2026-08-20T07:48:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,98fc5216-3086-4396-b405-a61975f0ba5e,-1.654424,-78.678466,2026-06-06T07:49:00Z,organicos,media,app,,,,,,,,,,,True
+reporte,c1fdd474-4986-4a31-98c6-59aa60216c49,-1.649153,-78.685052,2026-07-23T09:22:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,2f0bb1a0-4364-4c10-a3c2-2be3c88410ae,-1.654563,-78.678337,2026-08-06T08:29:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,4f51b484-3846-4b55-95e3-3ffb24994f9b,-1.656718,-78.674307,2026-08-16T07:08:00Z,reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,e7eff56e-f592-45a0-bca8-0675eb90c788,-1.657288,-78.674282,2026-05-03T15:33:00Z,reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,4cb055fb-3309-4189-9d35-51d634c6d49f,-1.654572,-78.678494,2026-05-16T15:15:00Z,organicos,poca,app,,,,,,,,,,,True
+reporte,d83f5ff9-0c0e-4a92-a665-103c866f7f7d,-1.648826,-78.685049,2026-08-23T09:49:00Z,no_reciclables,media,app,,,,,,,,,,,True
+reporte,7fe8ec1d-cfbb-41c4-ba8c-0f2ff0389168,-1.656957,-78.674754,2026-05-19T08:12:00Z,reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,c3f251d7-5c04-4c7e-a509-eac7baaa1a26,-1.6492,-78.68499,2026-04-10T07:22:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,4bacf9aa-a4e0-43a3-9c3e-6f6e1cce38a0,-1.650597,-78.684423,2026-07-21T12:49:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,b8b59b05-7fbf-4a19-9ef1-02730777add1,-1.658001,-78.677539,2026-04-23T08:21:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,b4a9fef0-7477-4356-a72d-f9fce9f84eb1,-1.654421,-78.678552,2026-05-05T15:57:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,2b7c335b-b4a2-4be5-b345-417c188ed574,-1.659936,-78.678459,2026-07-06T11:10:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,04e1f59d-5d4a-4b98-99a7-c0822cdebc91,-1.652218,-78.681288,2026-06-15T13:55:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,b1fc6a91-6d00-434f-a876-9f1332308524,-1.65351,-78.680561,2026-04-30T08:25:00Z,reciclables,media,app,,,,,,,,,,,True
+reporte,9d6e1ac3-722d-4e41-85aa-3f518a963b6d,-1.654189,-78.678621,2026-08-19T10:31:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,7a99453d-9749-4803-a5f2-e65654d81577,-1.654499,-78.678629,2026-05-31T13:27:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,4c121019-19bc-4c64-bf0e-459f959e911e,-1.658061,-78.677541,2026-06-11T10:59:00Z,no_reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,3e6f06a5-41a0-46b3-ae87-66ec2ada422c,-1.652243,-78.681447,2026-07-04T14:23:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,508762a6-4bbb-4483-803b-642c59af353f,-1.654402,-78.678271,2026-06-13T14:25:00Z,organicos,mucha,recorrido,,,,,,,,,,,True
+reporte,1674580d-ad03-42c3-ad63-78c8bb0d6b93,-1.652348,-78.681186,2026-06-13T09:46:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,4ffcc727-fc6b-466d-b801-aa7f4edc0b2f,-1.656989,-78.674517,2026-08-24T14:17:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,6cbf593d-ec54-4a1d-ad49-f3a2067edb73,-1.660034,-78.678597,2026-08-22T14:19:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,a22577a2-e374-4302-a4e2-257ff0064d35,-1.660046,-78.678538,2026-04-23T08:55:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,9af82444-65a9-491a-b82a-4a9ab2e0ffda,-1.657138,-78.674488,2026-08-26T11:49:00Z,no_reciclables,poca,app,,,,,,,,,,,True
+reporte,1bfb6137-0d10-458f-9a4a-adc7cd050232,-1.653401,-78.680481,2026-07-05T08:09:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,82f8a5c6-5ce4-4fd5-bab5-657b213a34bc,-1.653538,-78.680387,2026-04-20T14:23:00Z,no_reciclables,media,recorrido,,,,,,,,,,,True
+reporte,fa9fcfd7-4dd9-4b21-b994-75d334dfcd73,-1.6505,-78.684649,2026-04-12T13:16:00Z,organicos,poca,recorrido,,,,,,,,,,,True
+reporte,5be8c963-6d80-424d-b48e-a2b72e5076ca,-1.659922,-78.678505,2026-08-05T12:05:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,3c20617b-4d25-4676-8d5f-62483a149313,-1.658951,-78.675894,2026-06-15T13:31:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,b05b5f27-1564-46fe-9520-0915c82b1105,-1.648849,-78.685093,2026-08-27T12:36:00Z,no_reciclables,media,recorrido,,,,,,,,,,,True
+reporte,5a672733-3b22-4fbf-800f-5eee870da390,-1.649189,-78.684951,2026-08-19T10:38:00Z,no_reciclables,media,recorrido,,,,,,,,,,,True
+reporte,6dc8c027-01a2-4a36-b299-7187c5dbe47c,-1.652309,-78.681568,2026-08-15T16:32:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,0d7bc6ef-5f1e-4f82-a652-a5ebeda544a1,-1.654491,-78.678562,2026-05-10T14:02:00Z,reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,e5cc3271-0cb2-4744-8980-97280f38d611,-1.653445,-78.680547,2026-05-20T13:54:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,a0a7c93c-91c1-4461-8ca6-5e66b56f1b2d,-1.650436,-78.684415,2026-07-04T09:54:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,eac0470c-4635-46ce-980b-d1e0846255ab,-1.656009,-78.676543,2026-05-03T10:27:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,4da6f1c6-fa89-4c0b-9307-3a630ab5d92d,-1.6535,-78.680366,2026-07-20T12:54:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,c7e0e0d5-e6cc-484c-90c6-63403354248d,-1.657913,-78.677545,2026-08-13T12:38:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,99ff70a7-b834-4654-bb0c-a374e5010b2b,-1.657005,-78.674568,2026-08-24T10:30:00Z,organicos,poca,recorrido,,,,,,,,,,,True
+reporte,d778539c-e0f5-4959-bf12-912b712b729b,-1.652553,-78.681412,2026-08-20T15:45:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,4890d1d7-378d-4881-8e5e-1b3ce08e6b77,-1.658022,-78.677624,2026-04-10T08:49:00Z,reciclables,media,app,,,,,,,,,,,True
+reporte,87d18ee6-834f-406b-8842-58ce75e2c971,-1.648987,-78.684869,2026-05-09T10:05:00Z,organicos,poca,app,,,,,,,,,,,True
+reporte,f19d6390-e0c7-4ef4-9b49-43341deb7b02,-1.657032,-78.674587,2026-06-10T09:31:00Z,reciclables,mucha,app,,,,,,,,,,,True
+reporte,738da91b-6158-4f3a-a571-3e23c102a7a9,-1.656003,-78.67649,2026-08-05T07:14:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,4616d4a9-dfcd-493e-b87a-79710cf627a6,-1.652131,-78.68129,2026-05-05T09:46:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,5466e104-1d48-4fb7-906e-88945bc0b17d,-1.64938,-78.68494,2026-08-01T13:58:00Z,no_reciclables,media,app,,,,,,,,,,,True
+reporte,4585a9f6-24bf-4d25-a5c8-7da990129d47,-1.65792,-78.67737,2026-07-30T07:39:00Z,reciclables,mucha,app,,,,,,,,,,,True
+reporte,492a6c2b-3388-4276-91dc-025e4e888eb3,-1.659281,-78.676133,2026-07-28T15:50:00Z,organicos,mucha,recorrido,,,,,,,,,,,True
+reporte,25df5f90-7a6d-459e-bd6f-fbb4f8d02f4b,-1.653407,-78.680431,2026-05-07T08:42:00Z,reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,8a0856dd-ecd8-4c7d-a587-fccedd44723d,-1.656981,-78.674336,2026-04-23T11:24:00Z,organicos,mucha,app,,,,,,,,,,,True
+reporte,0add262a-58c0-48a2-867f-8c3a9d2891ad,-1.6526,-78.681243,2026-04-27T14:11:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,84212051-b173-43b4-bc0c-12fceff4d2cc,-1.654722,-78.678375,2026-04-07T08:10:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,bbd8ce21-7bef-481e-a2a4-4f4b4b7d486f,-1.654576,-78.678509,2026-04-12T15:36:00Z,organicos,mucha,app,,,,,,,,,,,True
+reporte,d0178ef6-f05f-49e7-a82b-51c26c1b514a,-1.64888,-78.684913,2026-08-11T07:26:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,fe18b55c-e489-41ec-b43f-fbc78d4f39b4,-1.659012,-78.675901,2026-07-30T10:04:00Z,reciclables,media,app,,,,,,,,,,,True
+reporte,17edc823-5b45-4b8d-818a-70f4a7733b67,-1.656716,-78.674407,2026-06-23T07:55:00Z,no_reciclables,media,recorrido,,,,,,,,,,,True
+reporte,c06e0db0-a1b8-4eac-b4cc-e3c474bf58c9,-1.66008,-78.678412,2026-07-30T14:38:00Z,organicos,media,app,,,,,,,,,,,True
+reporte,ab5a1997-a9e5-43d6-ac35-06cca01140f0,-1.652382,-78.681796,2026-07-25T13:05:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,5ad3ba0f-b7eb-45d9-bf7a-fed230a5ecc5,-1.658119,-78.677807,2026-06-20T12:18:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,1dd058e3-3e1a-4778-bb1e-6f41f0c35f2b,-1.653618,-78.680456,2026-08-11T09:28:00Z,no_reciclables,poca,app,,,,,,,,,,,True
+reporte,f3f83ada-7b78-4f32-b695-1b6aebb6dfa2,-1.656062,-78.676518,2026-04-10T11:23:00Z,no_reciclables,mucha,app,,,,,,,,,,,True
+reporte,dda8ed28-ba7a-4da3-a40c-024380300df8,-1.655894,-78.676487,2026-04-26T14:58:00Z,no_reciclables,media,recorrido,,,,,,,,,,,True
+reporte,ec68ea8a-ba94-44fa-bba6-8bdc258312a6,-1.648651,-78.685159,2026-08-23T12:17:00Z,no_reciclables,media,recorrido,,,,,,,,,,,True
+reporte,6adc4be6-7b74-4788-8677-c5f17aa88817,-1.657026,-78.67469,2026-07-17T11:48:00Z,reciclables,mucha,app,,,,,,,,,,,True
+reporte,b9309480-e922-44eb-abc7-041b7d7ec758,-1.649073,-78.685198,2026-06-01T10:48:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,15e52a5c-6901-44c3-97a0-a2bc32dc05bf,-1.654571,-78.678613,2026-06-06T10:19:00Z,reciclables,mucha,app,,,,,,,,,,,True
+reporte,60b21132-64fb-490d-937b-167380d227c0,-1.64913,-78.684786,2026-07-30T10:57:00Z,no_reciclables,mucha,app,,,,,,,,,,,True
+reporte,9ca6b368-b8b1-402d-8fef-bae57ad70188,-1.659174,-78.676069,2026-05-16T16:36:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,466bedee-59c8-40b0-aed3-9f7eb073c3ad,-1.654464,-78.678518,2026-08-24T16:40:00Z,no_reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,ca8f2b5d-bf43-4421-b2f0-14500cc641fa,-1.658771,-78.676206,2026-06-10T16:49:00Z,reciclables,mucha,app,,,,,,,,,,,True
+reporte,bcdd8058-f301-4e95-a8e4-86dc2d9a7872,-1.649115,-78.68491,2026-05-18T14:08:00Z,no_reciclables,media,recorrido,,,,,,,,,,,True
+reporte,18c28328-72dc-4950-8325-86cf6232516b,-1.654508,-78.678565,2026-07-21T16:16:00Z,organicos,mucha,app,,,,,,,,,,,True
+reporte,37987607-a6f6-403d-8ce3-7c372062177f,-1.650624,-78.684279,2026-04-19T16:50:00Z,no_reciclables,media,app,,,,,,,,,,,True
+reporte,1a5d6070-b506-4876-b9a4-16910fb7a6e8,-1.652291,-78.681554,2026-08-04T16:36:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,43739a1a-5819-4b45-abe4-c06307d95ac4,-1.651385,-78.682595,2026-07-16T16:19:00Z,no_reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,872abb47-b875-4af0-866a-b44e41bd4d6d,-1.656984,-78.674506,2026-08-09T09:40:00Z,organicos,media,app,,,,,,,,,,,True
+reporte,9b23a2e7-4699-4856-9dbc-7c44fb308abe,-1.657099,-78.67438,2026-06-07T09:37:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,0dfa97f0-db98-41d5-aa94-8c0324d8cf2d,-1.652357,-78.681245,2026-05-28T11:08:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,660c0d09-540f-468d-850f-9534c4c6a126,-1.6546,-78.678443,2026-08-01T15:00:00Z,organicos,media,app,,,,,,,,,,,True
+reporte,923ae71d-fe6d-4a96-8361-fd76af3ccdfb,-1.658005,-78.677446,2026-05-08T16:14:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,7fffc3c9-2fb9-475a-a8c6-3809e4077b06,-1.655937,-78.676573,2026-07-29T09:13:00Z,organicos,poca,app,,,,,,,,,,,True
+reporte,9bb54e16-8652-45d6-82c2-e77b53cbfae5,-1.658128,-78.677612,2026-05-31T10:32:00Z,no_reciclables,media,recorrido,,,,,,,,,,,True
+reporte,5ddabf1d-2ed3-4df4-b981-276f9dce2129,-1.650567,-78.684426,2026-07-19T10:33:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,1fc35a0f-c0ec-47a1-a361-70354bc3dde6,-1.656972,-78.674443,2026-07-18T08:42:00Z,organicos,media,recorrido,,,,,,,,,,,True
+reporte,d6929556-d961-44c2-9523-510a7b565327,-1.656036,-78.676531,2026-08-07T16:20:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,1f374b11-0144-44eb-b9e6-2074b04118c9,-1.648725,-78.685094,2026-04-15T07:18:00Z,reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,1d12befd-b4aa-44b1-9e90-f68b5bf3da24,-1.65805,-78.677558,2026-05-11T09:57:00Z,reciclables,media,app,,,,,,,,,,,True
+reporte,d13ffb63-1212-487d-a0a4-67fda355f0d5,-1.650525,-78.684536,2026-06-14T16:55:00Z,organicos,media,app,,,,,,,,,,,True
+reporte,301f7c62-4f51-4312-a964-8c925ae980ef,-1.65347,-78.680566,2026-05-21T16:19:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,2d30ec65-1a01-4f03-bd24-2a0cb8a16021,-1.651369,-78.682679,2026-06-24T14:30:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,b050a580-f3ae-472f-a839-c09958b2c631,-1.652272,-78.681334,2026-06-26T12:44:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,08131309-6b04-4ba7-9c4b-22cee11ba195,-1.648995,-78.684833,2026-06-14T13:59:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,45f5e36c-5aa2-44ef-9240-dc9dad604230,-1.654458,-78.67862,2026-05-10T12:12:00Z,reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,682bb545-54d7-4e73-be51-d1cd54b006d7,-1.656979,-78.674531,2026-04-07T14:08:00Z,no_reciclables,media,recorrido,,,,,,,,,,,True
+reporte,a38138d6-bb21-4d3a-a862-5bd0d324849b,-1.649075,-78.68496,2026-06-03T12:17:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,6f789a8e-f4fc-4a9b-ad90-ee01b0cfbbea,-1.650516,-78.68452,2026-04-06T10:14:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,77f28036-a1d9-4c40-ba2c-1ae36512c2b9,-1.651569,-78.682488,2026-07-04T12:34:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,d7842d0d-cb12-4874-89c9-302288b4afed,-1.649143,-78.684931,2026-04-19T14:44:00Z,no_reciclables,poca,app,,,,,,,,,,,True
+reporte,e3abe1d2-7b28-4f72-a694-63ee17462b10,-1.656946,-78.674547,2026-04-11T15:17:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,d1494357-d427-41c8-a295-2b6b71224744,-1.659102,-78.675978,2026-08-27T13:30:00Z,organicos,poca,recorrido,,,,,,,,,,,True
+reporte,c33daa07-d088-4570-a5d4-fee9c3f331bf,-1.650487,-78.684593,2026-08-06T13:08:00Z,no_reciclables,poca,app,,,,,,,,,,,True
+reporte,e01dcb65-f8dd-4dc5-b98d-6463ba13c586,-1.659032,-78.675997,2026-07-08T08:03:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,66c5b3b0-db34-4a1a-895e-7400bf9fa9cb,-1.656839,-78.674249,2026-07-17T12:04:00Z,no_reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,3d66a876-f8ba-490b-b0ac-7af921212895,-1.648951,-78.684986,2026-04-13T16:19:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,c0f03944-cb89-4fa1-b00d-7e6a7c4981cb,-1.650544,-78.684609,2026-05-23T13:29:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,2dec0b1d-71a5-4b2e-a5de-d414992f079e,-1.651677,-78.682562,2026-08-25T11:34:00Z,no_reciclables,media,recorrido,,,,,,,,,,,True
+reporte,e7933fbe-5855-4006-9687-fa9f19827b29,-1.648896,-78.685084,2026-08-17T09:11:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,6e6faae2-17f3-4f63-b216-1c72008865ea,-1.65699,-78.674468,2026-06-16T15:02:00Z,organicos,poca,recorrido,,,,,,,,,,,True
+reporte,1578a1fe-ddb9-4656-bf55-e9ddbe294975,-1.650569,-78.684476,2026-05-05T16:36:00Z,no_reciclables,mucha,app,,,,,,,,,,,True
+reporte,28a2ea1b-3734-4d6a-be0c-4137110322f5,-1.653555,-78.680478,2026-06-05T11:24:00Z,reciclables,mucha,app,,,,,,,,,,,True
+reporte,3158dd3d-bbed-4469-ac36-ecef1fd29169,-1.653524,-78.680426,2026-04-07T09:17:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,08720c8c-dbce-4816-a13c-d55ed5224592,-1.650745,-78.684287,2026-07-26T08:18:00Z,no_reciclables,media,app,,,,,,,,,,,True
+reporte,5c799b0a-732e-4167-9e84-fe2ec8f36085,-1.653492,-78.680308,2026-07-12T16:08:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,94396d6a-54b3-4e74-82c1-df31298df5e5,-1.657093,-78.674724,2026-06-27T07:38:00Z,organicos,poca,recorrido,,,,,,,,,,,True
+reporte,33c0abad-e5ff-49d5-a1ea-fc89ae13e88b,-1.654376,-78.678472,2026-06-13T11:27:00Z,reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,d14ed1e8-ae30-4214-980d-3cdca87dae91,-1.657988,-78.677358,2026-07-25T13:04:00Z,no_reciclables,poca,app,,,,,,,,,,,True
+reporte,4cade94e-4c7d-470c-8a6e-66b75bf78685,-1.6534,-78.680557,2026-05-30T11:06:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,1da5f707-bb08-45ce-8a72-d0420afc8681,-1.65054,-78.684517,2026-05-03T09:23:00Z,reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,75295c60-ef18-45b2-9b6e-cb780b6959ac,-1.650325,-78.684478,2026-05-16T09:59:00Z,organicos,mucha,recorrido,,,,,,,,,,,True
+reporte,b505d5e7-0ccc-4266-9c62-abc7a0ff56ac,-1.65717,-78.674188,2026-07-26T15:39:00Z,no_reciclables,mucha,app,,,,,,,,,,,True
+reporte,15f3c29c-4abc-4b70-b47b-e6978d6b03d3,-1.654458,-78.678374,2026-07-28T12:07:00Z,organicos,media,recorrido,,,,,,,,,,,True
+reporte,ecbd5887-e023-42d2-94f4-451dd9fb2d3a,-1.65721,-78.674496,2026-05-15T16:53:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,d111fa3d-0780-4ab8-b116-7dde924a4f44,-1.656086,-78.676601,2026-05-13T10:29:00Z,no_reciclables,media,recorrido,,,,,,,,,,,True
+reporte,cbb16ea1-8fa1-4b5a-b79c-8c7bd9df1fd0,-1.650455,-78.684556,2026-07-31T16:12:00Z,organicos,media,app,,,,,,,,,,,True
+reporte,a7d03556-b15b-44b0-be8b-3d0558d406c4,-1.659967,-78.678574,2026-04-18T16:17:00Z,no_reciclables,poca,app,,,,,,,,,,,True
+reporte,9e73f31c-622f-46fb-9737-8933d6e8ad1d,-1.660106,-78.67847,2026-08-21T12:57:00Z,no_reciclables,media,app,,,,,,,,,,,True
+reporte,b39fda4d-93d1-4e65-b99c-e89ec77ccc93,-1.657908,-78.67752,2026-08-15T15:53:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,0ef45b7c-f075-42b2-b509-2626343d3376,-1.659178,-78.676029,2026-08-07T16:02:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,5956a878-d135-4c95-92e2-9ae642ea5126,-1.652402,-78.681475,2026-04-26T15:32:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,4e6c70df-65ff-445b-985d-a19b6a014552,-1.653668,-78.680602,2026-04-24T09:08:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,abf5bc22-a009-4626-b27f-1507bb8203bd,-1.660129,-78.678519,2026-05-23T09:52:00Z,organicos,media,recorrido,,,,,,,,,,,True
+reporte,e4debe9d-075d-4dce-849b-df58869e2d9c,-1.650576,-78.684317,2026-05-14T11:28:00Z,organicos,poca,app,,,,,,,,,,,True
+reporte,3c700625-703c-4503-8840-4a4ad59f0a17,-1.650643,-78.684555,2026-05-01T11:22:00Z,no_reciclables,media,recorrido,,,,,,,,,,,True
+reporte,8829e083-d0c0-4131-bb55-6b5ad70ddadb,-1.650348,-78.684569,2026-07-01T16:31:00Z,organicos,mucha,app,,,,,,,,,,,True
+reporte,a474265c-1545-459f-90e6-69412a3b6624,-1.660039,-78.67835,2026-05-07T11:35:00Z,organicos,poca,recorrido,,,,,,,,,,,True
+reporte,e862d631-5069-4784-b2ba-e6f29d37df74,-1.658969,-78.675831,2026-05-02T13:52:00Z,no_reciclables,media,recorrido,,,,,,,,,,,True
+reporte,ace35bd3-0a15-47c4-8cfb-897e1f41d2b9,-1.656843,-78.674443,2026-07-01T16:46:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,349889e1-0f60-4e33-be0a-ee45ce206942,-1.649034,-78.685049,2026-07-12T10:34:00Z,organicos,media,app,,,,,,,,,,,True
+reporte,207968cc-108a-4c96-baf3-f1b2df3a0d97,-1.652601,-78.68151,2026-08-08T07:10:00Z,reciclables,media,app,,,,,,,,,,,True
+reporte,4a26bd4f-0b85-4681-a9c5-02b77defc58c,-1.656132,-78.676311,2026-05-02T14:36:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,d08ff8ff-45f8-404f-97e9-27e540e1af8c,-1.656024,-78.676585,2026-06-07T07:40:00Z,no_reciclables,media,app,,,,,,,,,,,True
+reporte,3e081b1c-93b7-424c-8e6d-7202032ee681,-1.656196,-78.676656,2026-05-15T13:05:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,a64d0286-e081-483d-ae7d-54a1ece57a91,-1.648782,-78.685147,2026-07-17T10:04:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,b845ca43-7a14-4834-8d8b-ccd4f6191c27,-1.656995,-78.674582,2026-07-16T12:21:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,813ca5a6-82ef-47aa-a40f-afce739f7fa5,-1.658111,-78.677573,2026-07-31T08:01:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,6fa5aead-0280-4361-98bd-73c10f4de478,-1.650542,-78.684539,2026-07-22T15:29:00Z,organicos,poca,recorrido,,,,,,,,,,,True
+reporte,a9630870-43bc-49b2-8c4f-450f92e06d93,-1.65998,-78.678575,2026-07-27T13:13:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,46daff97-c249-4ffd-b0ae-7494a79f04d9,-1.657081,-78.674401,2026-05-14T16:25:00Z,organicos,mucha,app,,,,,,,,,,,True
+reporte,46dfb4e8-cc58-4681-82ae-b7205c26c8f4,-1.65796,-78.677599,2026-08-13T14:51:00Z,organicos,poca,recorrido,,,,,,,,,,,True
+reporte,f6595550-2e45-4524-bbff-82900f0b24f3,-1.649186,-78.685018,2026-07-05T07:48:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,0a101acc-8999-432a-9ecc-1780fdf6c361,-1.648802,-78.685027,2026-08-12T16:20:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,d95410dd-b7e2-4830-9109-af4978f27130,-1.652305,-78.681916,2026-08-07T14:39:00Z,reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,5be6d1ad-5a4d-4424-8b08-3046fe8ae735,-1.654555,-78.678356,2026-07-10T12:14:00Z,reciclables,media,app,,,,,,,,,,,True
+reporte,0d7f81b4-ad95-47dd-9221-8e5dfa0e9a57,-1.659729,-78.67839,2026-07-17T09:44:00Z,reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,62494d7c-5072-4e8c-9272-8278c38993dc,-1.652627,-78.681485,2026-07-21T10:41:00Z,reciclables,media,app,,,,,,,,,,,True
+reporte,0d6c72e2-5380-4c11-833b-8c3a9d92f2d0,-1.654467,-78.678635,2026-06-05T11:26:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,c789a7ed-bd37-4ddb-82cb-f99907737997,-1.652201,-78.681672,2026-06-28T09:13:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,967dd602-cdae-4093-8a17-ace51e9faa4a,-1.649055,-78.685087,2026-06-21T09:11:00Z,no_reciclables,poca,app,,,,,,,,,,,True
+reporte,8aa2f645-ac7a-4e43-af1e-a8ce17a9fbf2,-1.650577,-78.684601,2026-06-24T08:16:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,b8272a73-d29f-40cd-b9ef-fe733563eaba,-1.650766,-78.684535,2026-08-12T12:44:00Z,organicos,mucha,recorrido,,,,,,,,,,,True
+reporte,fbaa0ce0-d11e-4ea0-8dfe-a5ae6495a584,-1.654505,-78.678489,2026-04-07T12:49:00Z,no_reciclables,media,recorrido,,,,,,,,,,,True
+reporte,e2584b4f-bd8b-4707-9724-e7e3c4222303,-1.649073,-78.685049,2026-04-08T12:31:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,1aaf8320-775a-46fa-bd23-b0430c6aff15,-1.660002,-78.678526,2026-08-23T13:15:00Z,no_reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,1b9cce70-1b1b-46fa-b43d-dda844e9977c,-1.654495,-78.678627,2026-05-06T11:42:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,9cc06294-9ac4-4247-bf0a-dd1e493b860d,-1.648939,-78.684895,2026-07-05T10:36:00Z,organicos,poca,app,,,,,,,,,,,True
+reporte,0c68f7c6-b802-480a-b330-8365f2f18e8c,-1.657234,-78.674273,2026-06-16T15:48:00Z,reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,2a7d1eef-72bd-4496-9c95-b53f4329878e,-1.660138,-78.678683,2026-08-18T11:06:00Z,no_reciclables,mucha,app,,,,,,,,,,,True
+reporte,8af458af-76d5-4e0c-b722-72c777a381d3,-1.657951,-78.677461,2026-08-09T14:54:00Z,reciclables,media,app,,,,,,,,,,,True
+reporte,e37184ee-c1ec-43b1-8706-6c9330705118,-1.652673,-78.68148,2026-07-30T11:52:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,c4f27bd2-3964-4313-a262-704460a2050b,-1.654346,-78.678538,2026-07-29T13:05:00Z,organicos,media,app,,,,,,,,,,,True
+reporte,3464f1a4-55a5-427a-b636-46e2b619e3cf,-1.654308,-78.678578,2026-04-22T12:16:00Z,no_reciclables,media,app,,,,,,,,,,,True
+reporte,f592545b-5151-405a-a51a-6a4469f03a2b,-1.659948,-78.678478,2026-08-20T15:22:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,4e15afaa-4a54-4e38-9bb0-fbe5e6570c46,-1.652868,-78.681747,2026-05-13T16:03:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,593b4992-d087-40e6-b02e-63d9f92ab843,-1.64914,-78.685271,2026-06-25T10:02:00Z,no_reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,afe08465-1c74-4f7f-9b95-f8e666e70cfd,-1.654404,-78.678262,2026-08-20T13:37:00Z,organicos,mucha,recorrido,,,,,,,,,,,True
+reporte,e9de2f02-bc33-45ef-9370-2aa4bacad136,-1.655979,-78.676424,2026-06-03T11:28:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,fcb14fc2-2260-4fdb-9d9e-2020a80fe608,-1.657132,-78.67455,2026-06-16T14:17:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,feb16394-fab1-4a13-a041-d2acdcc81ea3,-1.650227,-78.681633,2026-07-10T12:39:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,d7f8ebe3-24cc-4ce3-959f-6b158ff7bf83,-1.65037,-78.682407,2026-06-22T14:20:00Z,peligrosos,poca,recorrido,,,,,,,,,,,True
+reporte,abc4e151-71ef-4a1e-acb2-5f1979de4ad2,-1.652495,-78.68141,2026-05-05T07:55:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,f1d43823-78b0-4c72-8155-853265135393,-1.658294,-78.679739,2026-04-20T10:53:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,8573f10e-3115-450a-96d2-707b9de174ee,-1.649567,-78.685492,2026-04-06T07:41:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,fb77d607-bea4-4a3a-bfac-893e7340d3ec,-1.653137,-78.676438,2026-08-09T13:34:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,a7be17bf-0286-47de-bd9a-5188cd12502e,-1.651184,-78.683478,2026-04-30T14:48:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,ea151c54-09f2-44f3-874e-5348b84e98bd,-1.657264,-78.677286,2026-05-01T10:48:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,0d795fca-6b24-4e74-9b76-d76468607981,-1.648801,-78.687437,2026-05-09T09:02:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,fe472691-8887-4792-b16b-4700184fc63b,-1.659532,-78.677068,2026-06-14T16:41:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,f1851ed1-dc64-4c87-9873-d96354e485d3,-1.65078,-78.682109,2026-06-24T10:23:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,d54b38bb-6be3-4480-bfe9-9a0b66583d1e,-1.658042,-78.680036,2026-08-27T13:32:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,bd5c3aa2-48be-43be-b1f4-000f0cf638dc,-1.651052,-78.682265,2026-07-01T14:46:00Z,reciclables,media,app,,,,,,,,,,,True
+reporte,a6ca6529-999d-4b9b-980a-8489e135daf9,-1.656059,-78.672954,2026-06-21T12:37:00Z,peligrosos,poca,recorrido,,,,,,,,,,,True
+reporte,b2359782-7e51-4f85-bcda-d89aa08b1cd7,-1.648942,-78.681952,2026-07-20T16:23:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,c3fd375a-f571-4d22-bf52-13a5af079e68,-1.65203,-78.681803,2026-05-31T16:56:00Z,no_reciclables,media,app,,,,,,,,,,,True
+reporte,4c1af793-8c6c-44d3-9e2c-4cbe04696cb1,-1.652904,-78.678348,2026-07-29T15:09:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,8236faa1-3394-477e-b08d-bc85e28372de,-1.658443,-78.675693,2026-08-07T11:50:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,7d62ae19-7d4e-4707-9809-b8d65b585302,-1.657735,-78.674766,2026-05-26T16:27:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,7de32165-014c-4715-979b-fc70b2cebd5a,-1.655665,-78.677401,2026-06-19T09:25:00Z,no_reciclables,poca,app,,,,,,,,,,,True
+reporte,15bc2344-5e0a-48d6-b591-9cd80bf13753,-1.660165,-78.678885,2026-05-26T11:10:00Z,no_reciclables,poca,app,,,,,,,,,,,True
+reporte,ffd029a4-3d1c-4111-9b9f-785106c91c9f,-1.65805,-78.677324,2026-05-18T07:04:00Z,especiales,media,recorrido,,,,,,,,,,,True
+reporte,6d88c17d-849b-4427-a0a7-ceb587353254,-1.654492,-78.673999,2026-06-28T07:59:00Z,reciclables,poca,app,,,,,,,,,,,True
+reporte,05a758d1-a4aa-49c6-a57a-d3e78d069c79,-1.656606,-78.676871,2026-07-20T10:33:00Z,organicos,media,app,,,,,,,,,,,True
+reporte,45e6d0db-2782-4a28-a33d-b1f18ceabed2,-1.652658,-78.682546,2026-05-11T08:50:00Z,organicos,media,recorrido,,,,,,,,,,,True
+reporte,e0849588-372e-44f2-936e-cdf1866a662c,-1.653593,-78.678825,2026-06-18T07:46:00Z,no_reciclables,mucha,recorrido,,,,,,,,,,,True
+reporte,505d1f80-0ef7-43fb-90ca-7a049399b759,-1.649235,-78.685061,2026-07-15T09:59:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,d41fe17a-b8b8-4d25-8ec1-7fa8bd7168ec,-1.659732,-78.675765,2026-05-06T10:15:00Z,no_reciclables,media,recorrido,,,,,,,,,,,True
+reporte,9db8e139-9789-451d-b202-9716e54998a8,-1.655731,-78.673901,2026-05-05T10:38:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,5b254184-e61f-4232-a7c6-bf04e4739a88,-1.649438,-78.686119,2026-05-09T16:06:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,76ea1c03-57e1-4632-824e-0aaf7799605d,-1.654738,-78.678164,2026-06-19T12:13:00Z,peligrosos,poca,recorrido,,,,,,,,,,,True
+reporte,0d4f8bc5-fa12-486d-9e7a-ebb7bc4f4d3c,-1.653009,-78.682629,2026-05-29T07:36:00Z,no_reciclables,media,recorrido,,,,,,,,,,,True
+reporte,59e3f82e-6517-49c7-9de0-52e66d048690,-1.653102,-78.677164,2026-04-29T13:15:00Z,reciclables,media,recorrido,,,,,,,,,,,True
+reporte,023f0d58-93cf-4ee4-ab6d-1b4f3a36dbac,-1.649151,-78.68313,2026-05-07T13:56:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,cef0f46c-1722-437d-a494-9e18ee586b55,-1.651938,-78.685032,2026-04-14T14:57:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,ca16ee11-5875-4eea-8024-ac482bc51c59,-1.647506,-78.684042,2026-04-11T15:19:00Z,organicos,poca,recorrido,,,,,,,,,,,True
+reporte,79d012e3-2f5b-4139-a8a3-1b1d52f95d09,-1.653837,-78.681286,2026-04-22T09:02:00Z,no_reciclables,poca,app,,,,,,,,,,,True
+reporte,6a2eaa53-0cc0-43aa-9fa8-25830dbcea86,-1.651174,-78.680636,2026-07-27T14:18:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,bb2bafb9-46aa-4318-a9d1-7786355c344b,-1.654848,-78.679504,2026-07-13T12:34:00Z,no_reciclables,poca,app,,,,,,,,,,,True
+reporte,d4d25fb4-3057-4491-a7e7-790bde986006,-1.656063,-78.680371,2026-08-08T14:52:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,76822125-e16b-43f3-9523-f3fada1b0c50,-1.653607,-78.679814,2026-05-27T14:17:00Z,no_reciclables,media,app,,,,,,,,,,,True
+reporte,c747a438-4e17-4ac9-80f9-dccdb9284d6a,-1.649751,-78.685971,2026-04-21T16:33:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,b285c842-a637-48be-a120-a147a7757375,-1.655708,-78.67693,2026-06-16T16:22:00Z,especiales,poca,app,,,,,,,,,,,True
+reporte,3b68b0e2-a92a-4a5e-a621-6af5aa132b02,-1.653848,-78.679251,2026-08-20T13:41:00Z,reciclables,media,app,,,,,,,,,,,True
+reporte,04b860f0-ae45-47d5-b0e6-1f0da4417bc4,-1.650877,-78.679633,2026-07-26T11:46:00Z,no_reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,dc7cf790-433f-4221-a77d-eb6452a28f34,-1.650366,-78.685039,2026-07-13T08:59:00Z,organicos,poca,recorrido,,,,,,,,,,,True
+reporte,19f5d097-dbc9-4624-90ef-26b9357070c4,-1.652454,-78.682536,2026-07-20T11:59:00Z,reciclables,poca,recorrido,,,,,,,,,,,True
+reporte,52c706d4-7a4a-4172-a0d3-29d1faa4a7a1,-1.656891,-78.677533,2026-08-19T07:14:00Z,no_reciclables,poca,app,,,,,,,,,,,True
+tacho,5c290462-5453-48f2-97a4-a474e2f933ee,-1.650453,-78.684473,2026-04-07T07:00:00Z,,,,negro,no_reciclables,240,sin_tapa,medio,poca,Noroeste,,,Dato simulado (bien ubicado).,True
+tacho,8cbde029-f585-4701-a224-64cb8454395d,-1.650594,-78.684446,2026-04-06T07:00:00Z,,,,azul,reciclables,80,danado,lleno,ninguna,Noroeste,,,Dato simulado (redundante).,True
+tacho,f2172f83-6bdf-415b-8d9f-612b8b873c30,-1.650522,-78.684624,2026-04-19T07:00:00Z,,,,negro,no_reciclables,80,bueno,vacio,ninguna,Noroeste,,,Dato simulado (redundante).,True
+tacho,213d5299-4ed7-4828-bfc4-ffb236c987db,-1.649,-78.684955,2026-04-18T07:00:00Z,,,,azul,reciclables,240,bueno,vacio,ninguna,Noroeste,,,Dato simulado (bien ubicado).,True
+tacho,4714bfd0-844c-4eea-bd3e-33cb1781c172,-1.649093,-78.685034,2026-04-18T07:00:00Z,,,,negro,no_reciclables,80,danado,medio,ninguna,Noroeste,,,Dato simulado (redundante).,True
+tacho,49e14a96-da21-4201-921f-c648bc4a5b71,-1.653446,-78.6805,2026-04-06T07:00:00Z,,,,azul,reciclables,240,sin_tapa,medio,ninguna,Centro,,,Dato simulado (bien ubicado).,True
+tacho,b916b5a2-4d88-492d-afcb-79c61042c0c2,-1.654523,-78.678461,2026-04-12T07:00:00Z,,,,azul,reciclables,120,bueno,vacio,poca,Centro,,,Dato simulado (bien ubicado (color por revisar)).,True
+tacho,4d532103-86d2-4347-9009-5d3799f6fdc6,-1.654441,-78.678601,2026-04-12T07:00:00Z,,,,azul,reciclables,120,danado,medio,ninguna,Centro,,,Dato simulado (redundante).,True
+tacho,97fdb45d-8f36-4a8e-af4d-ef743fdd78e8,-1.655955,-78.676456,2026-04-17T07:00:00Z,,,,negro,no_reciclables,120,bueno,lleno,poca,Sureste,,,Dato simulado (bien ubicado).,True
+tacho,3a3dd769-356b-47a0-a202-48fbad3aa6c5,-1.652931,-78.681747,2026-04-08T07:00:00Z,,,,negro,no_reciclables,60,bueno,medio,poca,Centro,,,Dato simulado (mal ubicado).,True
+tacho,7dbaa778-d7e0-4520-b96c-f2675a2b620a,-1.657624,-78.677716,2026-04-17T07:00:00Z,,,,negro,no_reciclables,240,bueno,medio,mucha,Centro,,,Dato simulado (mal ubicado).,True
+tacho,086ea1a5-83e7-4b18-b4ff-5d44c8f051a2,-1.654394,-78.673439,2026-04-17T07:00:00Z,,,,negro,no_reciclables,120,bueno,medio,ninguna,Sureste,,,Dato simulado (sin tránsito).,True
+tacho,85d209da-bce9-4f6b-a8a4-75011d126b37,-1.648474,-78.683181,2026-04-10T07:00:00Z,,,,azul,reciclables,120,bueno,lleno,ninguna,Noroeste,,,Dato simulado (sin tránsito).,True
+tacho,478f25d6-6f76-419d-a8c1-750ff5166882,-1.650235,-78.682807,2026-04-12T07:00:00Z,,,,negro,no_reciclables,60,bueno,medio,poca,Noroeste,,,Dato simulado (sin tránsito).,True
+tacho,30b17dbd-4793-4cc0-8158-a0e829162084,-1.65279,-78.683773,2026-04-17T07:00:00Z,,,,verde,organicos,60,bueno,medio,ninguna,Noroeste,,,Dato simulado (sin tránsito).,True
+tacho,0af3d7cc-d834-4251-b4c5-3924742c79b9,-1.65723,-78.67571,2026-04-06T07:00:00Z,,,,azul,reciclables,120,sin_tapa,medio,poca,Sureste,,,Dato simulado (sin tránsito).,True
+tacho,efbededf-0d7f-42ab-b090-8e3a86c497ae,-1.656169,-78.672707,2026-04-19T07:00:00Z,,,,negro,no_reciclables,240,bueno,vacio,mucha,Sureste,,,Dato simulado (sin tránsito).,True
+tacho,e091e626-f8d1-4e7a-a5ff-c1672114b2c4,-1.657521,-78.675619,2026-04-13T07:00:00Z,,,,rojo,peligrosos,120,bueno,vacio,poca,Sureste,,,Dato simulado (sin tránsito).,True
+tacho,0a7cdb42-c64b-4fef-9fe9-50bb8109410f,-1.650571,-78.683301,2026-04-17T07:00:00Z,,,,negro,no_reciclables,120,bueno,lleno,poca,Noroeste,,,Dato simulado (sin tránsito).,True
+tacho,d79da7fa-c04b-4655-9e34-b3c6ae98ef5b,-1.648976,-78.683659,2026-04-09T07:00:00Z,,,,azul,reciclables,240,bueno,desbordado,ninguna,Noroeste,,,Dato simulado (sin tránsito).,True
+candidato,5c7d28d8-e8d2-42b7-a6ba-ef0ed3f2d901,-1.65047,-78.684467,,,,,,,,,,,,Junto a Bar A · sitio 1 (simulado),True,,True
+candidato,46c1596f-8010-4cb5-9879-f7fec11805ee,-1.650379,-78.684367,,,,,,,,,,,,Junto a Bar A · sitio 2 (simulado),True,,True
+candidato,d0ba4469-fd84-45d0-a760-d48bc071579b,-1.650634,-78.68438,,,,,,,,,,,,Junto a Bar A · sitio 3 (simulado),True,,True
+candidato,02f0dbc2-8115-485b-a2bd-3dfa3b063215,-1.650621,-78.684633,,,,,,,,,,,,Junto a Bar A · sitio 4 (simulado),True,,True
+candidato,e156b5ff-fe4b-4135-80d6-6f537fb763e0,-1.650366,-78.68462,,,,,,,,,,,,Junto a Bar A · sitio 5 (simulado),True,,True
+candidato,209c4ea6-b59e-475c-981c-43211bb04614,-1.648977,-78.684961,,,,,,,,,,,,Junto a Bloque de aulas 1 · sitio 1 (simulado),True,,True
+candidato,0edc5c2f-8733-47e0-b048-d859cfef6977,-1.64891,-78.684844,,,,,,,,,,,,Junto a Bloque de aulas 1 · sitio 2 (simulado),True,,True
+candidato,6aa7baaf-2b9b-4a32-9b1f-287f0bfbdd60,-1.649157,-78.68491,,,,,,,,,,,,Junto a Bloque de aulas 1 · sitio 3 (simulado),True,,True
+candidato,1a2c41c3-3cdb-438b-8a18-f1d1520d607d,-1.64909,-78.685156,,,,,,,,,,,,Junto a Bloque de aulas 1 · sitio 4 (simulado),True,,True
+candidato,89c56b12-33a2-4cdb-89fa-9e019fa5ef73,-1.648843,-78.68509,,,,,,,,,,,,Junto a Bloque de aulas 1 · sitio 5 (simulado),True,,True
+candidato,7f056407-8c4c-49d8-bf6e-a60ec5422efa,-1.652456,-78.681489,,,,,,,,,,,,Junto a Canchas deportivas · sitio 1 (simulado),True,,True
+candidato,5c802968-98db-48b4-9446-f23b2c101fe1,-1.652325,-78.681456,,,,,,,,,,,,Junto a Canchas deportivas · sitio 2 (simulado),True,,True
+candidato,ec76fb69-fce2-4f27-9621-0759aca0d30d,-1.652545,-78.681326,,,,,,,,,,,,Junto a Canchas deportivas · sitio 3 (simulado),True,,True
+candidato,50194972-e919-4d8d-b166-17fdbc137924,-1.652675,-78.681544,,,,,,,,,,,,Junto a Canchas deportivas · sitio 4 (simulado),True,,True
+candidato,cf3a2cb4-e132-44fb-82e6-01287f30edee,-1.652455,-78.681674,,,,,,,,,,,,Junto a Canchas deportivas · sitio 5 (simulado),True,,True
+candidato,f5e9f532-3f4e-4e23-b901-5083eefa0154,-1.653458,-78.680483,,,,,,,,,,,,Junto a Biblioteca · sitio 1 (simulado),True,,True
+candidato,0573ecb9-ce2e-4ab4-b4e7-bada942f2981,-1.653333,-78.680432,,,,,,,,,,,,Junto a Biblioteca · sitio 2 (simulado),True,,True
+candidato,94d27e1d-f9aa-4299-825d-ff88e92afe17,-1.653568,-78.680334,,,,,,,,,,,,Junto a Biblioteca · sitio 3 (simulado),True,,True
+candidato,6ec5fbec-dabb-4a7a-a4b1-6c5ed2381e55,-1.653667,-78.680568,,,,,,,,,,,,Junto a Biblioteca · sitio 4 (simulado),True,,True
+candidato,fa8cbe17-ebb0-4546-85f0-109f13b5eda3,-1.653432,-78.680666,,,,,,,,,,,,Junto a Biblioteca · sitio 5 (simulado),True,,True
+candidato,175d3471-0749-4f0f-be82-a86607fa99e4,-1.654478,-78.678461,,,,,,,,,,,,Junto a Bar B · sitio 1 (simulado),True,,True
+candidato,4aefe8ec-c250-4946-99c0-8636e525ed2d,-1.65441,-78.678344,,,,,,,,,,,,Junto a Bar B · sitio 2 (simulado),True,,True
+candidato,2c886b8f-561a-44a6-bacc-4938f69a9aec,-1.654657,-78.678411,,,,,,,,,,,,Junto a Bar B · sitio 3 (simulado),True,,True
+candidato,b39a16fc-dd23-4416-ad14-9645e300518e,-1.65459,-78.678656,,,,,,,,,,,,Junto a Bar B · sitio 4 (simulado),True,,True
+candidato,1edea6f4-5719-4f86-8fde-c6b35b31fea8,-1.654343,-78.678589,,,,,,,,,,,,Junto a Bar B · sitio 5 (simulado),True,,True
+candidato,310e4bde-7a5e-40f2-9294-67c200e7256f,-1.655986,-78.676457,,,,,,,,,,,,Junto a Bloque de aulas 2 · sitio 1 (simulado),True,,True
+candidato,60cc32bf-530f-4ac4-84aa-7c4cca698eef,-1.655943,-78.67633,,,,,,,,,,,,Junto a Bloque de aulas 2 · sitio 2 (simulado),True,,True
+candidato,1472d6d2-32f3-4d65-b161-0b54ad94b6fd,-1.656172,-78.676443,,,,,,,,,,,,Junto a Bloque de aulas 2 · sitio 3 (simulado),True,,True
+candidato,502f8191-a5ce-488a-aefd-b0e0d383d9d1,-1.656057,-78.67667,,,,,,,,,,,,Junto a Bloque de aulas 2 · sitio 4 (simulado),True,,True
+candidato,a2079625-d522-4791-b8c8-d8c7bfb26d0f,-1.655828,-78.676557,,,,,,,,,,,,Junto a Bloque de aulas 2 · sitio 5 (simulado),True,,True
+candidato,572343dd-2d7d-4ba7-8fb4-7e72205661dd,-1.657981,-78.677459,,,,,,,,,,,,Junto a Bloque de aulas 3 · sitio 1 (simulado),True,,True
+candidato,250ece0d-4ebb-4ef4-8d0f-75f8ee10d100,-1.657924,-78.677337,,,,,,,,,,,,Junto a Bloque de aulas 3 · sitio 2 (simulado),True,,True
+candidato,665658ad-a44b-4446-86dc-1ff77abd7270,-1.658164,-78.677424,,,,,,,,,,,,Junto a Bloque de aulas 3 · sitio 3 (simulado),True,,True
+candidato,1dc95b38-4aa3-4f64-8783-0f965fb35aba,-1.658076,-78.677663,,,,,,,,,,,,Junto a Bloque de aulas 3 · sitio 4 (simulado),True,,True
+candidato,0a070918-b49d-4f1d-bb9a-9fb765100d31,-1.657836,-78.677576,,,,,,,,,,,,Junto a Bloque de aulas 3 · sitio 5 (simulado),True,,True
+candidato,5a421d83-623e-48e2-8895-8f2214e706c1,-1.656988,-78.674457,,,,,,,,,,,,Junto a Patio de comidas C · sitio 1 (simulado),True,,True
+candidato,d62a160d-d4f6-45fa-85bc-2d274d0791cb,-1.65695,-78.674327,,,,,,,,,,,,Junto a Patio de comidas C · sitio 2 (simulado),True,,True
+candidato,e9c6c227-7de5-4e74-ba62-fa67dc353532,-1.657174,-78.674451,,,,,,,,,,,,Junto a Patio de comidas C · sitio 3 (simulado),True,,True
+candidato,e0953cb4-9e6a-4f6d-9a46-3bc9864ce5e5,-1.65705,-78.674673,,,,,,,,,,,,Junto a Patio de comidas C · sitio 4 (simulado),True,,True
+candidato,1ae8819c-5f10-4e9a-87da-dc3e9f6cd89c,-1.656826,-78.674549,,,,,,,,,,,,Junto a Patio de comidas C · sitio 5 (simulado),True,,True
+candidato,c2800b8f-5957-4220-ad28-af1d15c288bc,-1.659956,-78.678489,,,,,,,,,,,,Junto a Parada de bus · sitio 1 (simulado),True,,True
+candidato,28615871-13b5-439b-9d89-a21048150a9a,-1.659825,-78.678456,,,,,,,,,,,,Junto a Parada de bus · sitio 2 (simulado),True,,True
+candidato,dca0917e-7c2e-43da-9bdd-59c1f0f99809,-1.660045,-78.678326,,,,,,,,,,,,Junto a Parada de bus · sitio 3 (simulado),True,,True
+candidato,ce816c5a-6ba3-4f54-ab30-83470fb2e7ea,-1.660175,-78.678544,,,,,,,,,,,,Junto a Parada de bus · sitio 4 (simulado),True,,True
+candidato,b8636131-a5c0-4b64-9eb8-bcfd259166d8,-1.659955,-78.678674,,,,,,,,,,,,Junto a Parada de bus · sitio 5 (simulado),True,,True
+candidato,602fb69d-a219-4635-b76c-e4793d29342f,-1.658976,-78.675962,,,,,,,,,,,,Junto a Coliseo · sitio 1 (simulado),True,,True
+candidato,add0a81e-4c48-4121-9aef-f836c8000397,-1.658903,-78.675849,,,,,,,,,,,,Junto a Coliseo · sitio 2 (simulado),True,,True
+candidato,d8733acb-9517-4935-b398-c2864abdd110,-1.659152,-78.675903,,,,,,,,,,,,Junto a Coliseo · sitio 3 (simulado),True,,True
+candidato,f9ea70b3-7332-40d9-8fe7-627dcbd69c40,-1.659097,-78.676151,,,,,,,,,,,,Junto a Coliseo · sitio 4 (simulado),True,,True
+candidato,5974b961-bb2c-4c05-b172-0e27936c1487,-1.658848,-78.676097,,,,,,,,,,,,Junto a Coliseo · sitio 5 (simulado),True,,True
+candidato,91e4b4e9-4737-489d-9a3b-d5e39f484fcc,-1.651475,-78.682462,,,,,,,,,,,,Junto a Parqueadero · sitio 1 (simulado),True,,True
+candidato,5c069c48-7974-41c9-9883-ca6e5af22447,-1.651401,-78.68235,,,,,,,,,,,,Junto a Parqueadero · sitio 2 (simulado),True,,True
+candidato,fb94addf-f9cc-4d2c-ad24-bf7fb93ed9b4,-1.651651,-78.682402,,,,,,,,,,,,Junto a Parqueadero · sitio 3 (simulado),True,,True
+candidato,3dd5a1a5-6ddf-42c1-a768-0f814a7a8883,-1.651599,-78.68265,,,,,,,,,,,,Junto a Parqueadero · sitio 4 (simulado),True,,True
+candidato,0f3bccae-9d4a-4a9d-aee1-3088e2e2f63f,-1.651349,-78.682598,,,,,,,,,,,,Junto a Parqueadero · sitio 5 (simulado),True,,True
+candidato,5b9c4c24-c1fa-4e1e-bed5-d3c7326aa4d0,-1.658884,-78.679137,,,,,,,,,,,,Sitio libre 1 · Sur (simulado),True,,True
+candidato,0793bc6a-fc5c-41b0-a6fd-9235d490e54c,-1.652549,-78.677919,,,,,,,,,,,,Sitio libre 2 · Centro (simulado),True,,True
+candidato,a0aa48bc-925e-46bd-beeb-d36d0ce56c6f,-1.655703,-78.674033,,,,,,,,,,,,Sitio libre 3 · Sureste (simulado),True,,True
+candidato,2db9e23e-8fc7-4eb6-9624-38c4ad3e3c14,-1.655653,-78.678435,,,,,,,,,,,,Sitio libre 4 · Centro (simulado),True,,True
+candidato,ab928dcd-bdf9-4a9e-94de-1d57c6c894f3,-1.658163,-78.678158,,,,,,,,,,,,Sitio libre 5 · Centro (simulado),True,,True
+candidato,965a4ee9-1d53-4a68-9a9f-96683389c646,-1.655751,-78.678172,,,,,,,,,,,,Sitio libre 6 · Centro (simulado),True,,True
+candidato,a9135082-f86b-442f-9b03-866bdcc34810,-1.648658,-78.687542,,,,,,,,,,,,Sitio libre 7 · Noroeste (simulado),True,,True
+candidato,8f4f2d57-11e4-485d-bdbe-fd14948f1c96,-1.656186,-78.67498,,,,,,,,,,,,Sitio libre 8 · Sureste (simulado),True,,True
+candidato,3f15272a-e7cf-44b9-a5ca-d02cb62cb114,-1.656245,-78.675085,,,,,,,,,,,,Sitio libre 9 · Sureste (simulado),True,,True
+candidato,def67f57-5d96-44d3-9505-06930bf1ee30,-1.651568,-78.683631,,,,,,,,,,,,Sitio libre 10 · Noroeste (simulado),True,,True
+candidato,2c215366-b4b5-41ad-9748-faa3a5036f1f,-1.66044,-78.679358,,,,,,,,,,,,Sitio libre 11 · Sur (simulado),True,,True
+candidato,917c566d-d695-4890-9a42-bcebbdf4be46,-1.650584,-78.679374,,,,,,,,,,,,Sitio libre 12 · Centro (simulado),True,,True
+candidato,b935b97d-7311-4b83-a323-7b45a7bde56c,-1.651223,-78.687254,,,,,,,,,,,,Sitio libre 13 · Noroeste (simulado),True,,True
+candidato,0ee5d82d-a58b-487c-8642-1f0cf7c981d2,-1.658479,-78.677824,,,,,,,,,,,,Sitio libre 14 · Centro (simulado),True,,True
+candidato,40be4c2b-8ce3-43a7-a83c-7a3c073b4edb,-1.651347,-78.685769,,,,,,,,,,,,Sitio libre 15 · Noroeste (simulado),True,,True
+candidato,cf9519e4-4631-4abd-8157-bb1a016db218,-1.649965,-78.683093,,,,,,,,,,,,Sitio libre 16 · Noroeste (simulado),False,,True
+candidato,c3c8b161-6322-48f7-943f-44a140c03ffd,-1.649297,-78.684395,,,,,,,,,,,,Sitio libre 17 · Noroeste (simulado),True,,True
+candidato,7aa8895e-ee17-47f7-9634-77c4acfa2b42,-1.653785,-78.67628,,,,,,,,,,,,Sitio libre 18 · Sureste (simulado),False,,True
+candidato,1ec791d6-fb0f-49aa-bf56-d3ca985b5521,-1.651429,-78.685482,,,,,,,,,,,,Sitio libre 19 · Noroeste (simulado),True,,True
+candidato,b1f709d4-cd78-44a8-b6f1-42ac05bf0855,-1.65309,-78.681421,,,,,,,,,,,,Sitio libre 20 · Centro (simulado),True,,True
+candidato,7dcdd397-0fa6-4713-b00a-1b4c178f4dba,-1.648921,-78.683519,,,,,,,,,,,,Sitio libre 21 · Noroeste (simulado),True,,True
+candidato,1e27fa09-9a04-4edd-a41b-0a7ae5fb4216,-1.657,-78.674143,,,,,,,,,,,,Sitio libre 22 · Sureste (simulado),True,,True
+candidato,08fa2289-b513-4dab-8b42-31fe82c87e90,-1.652425,-78.67853,,,,,,,,,,,,Sitio libre 23 · Centro (simulado),True,,True
+candidato,ceb0c56f-5e26-4e0a-892c-8d3d4a0e8942,-1.653971,-78.681023,,,,,,,,,,,,Sitio libre 24 · Centro (simulado),True,,True
+candidato,738a6b74-3ad6-41c7-bc03-7063fd44a536,-1.653228,-78.681935,,,,,,,,,,,,Sitio libre 25 · Centro (simulado),True,,True

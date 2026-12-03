@@ -1,0 +1,22 @@
+{
+  "descargado": "2026-12-02T05:48:54+00:00",
+  "fuente": "https://air-quality-api.open-meteo.com/v1/air-quality",
+  "modelo": "CAMS global (Copernicus), servido por Open-Meteo",
+  "licencia": "CC-BY 4.0",
+  "latitud": -1.6636,
+  "longitud": -78.6546,
+  "zona_horaria": "America/Guayaquil",
+  "desde": "2022-08-03",
+  "hasta": "2026-12-01",
+  "filas": 37968,
+  "variables": [
+    "pm2_5",
+    "pm10",
+    "ozone",
+    "nitrogen_dioxide",
+    "carbon_monoxide",
+    "us_aqi",
+    "uv_index",
+    "uv_index_clear_sky"
+  ]
+}

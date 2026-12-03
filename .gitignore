@@ -1,0 +1,59 @@
+# Dependencias
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Python
+.venv/
+.venv-tf/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Entorno y secretos (solo se versiona .env.example)
+.env*
+!.env.example
+
+# Datos descargados (solo se versiona data/README.md)
+data/*
+!data/README.md
+data/raw/
+
+# Modelos pesados de Keras (el modelo TF.js exportado en public/models sí se versiona)
+*.h5
+*.keras
+ml/**/checkpoints/
+
+# Logs de la noche y herramientas
+logs/
+.visual-check/
+npm-debug.log*
+.DS_Store
+.vercel
+
+# Clasificador: datasets descargados y artefactos de entrenamiento (se regeneran).
+# Se versionan el modelo TF.js (public/models/residuos) y los informes (ml/classifier/reports).
+ml/classifier/data/
+ml/classifier/artifacts/
+
+# Histórico de aire/UV: se regenera con ml/air_uv/download.py (solo se versiona descarga.json)
+ml/air_uv/data/*.csv
+
+# Notas internas de trabajo: viven en la rama del servidor, no en el repo público
+CLAUDE.md
+DECISIONES-NOCHE.md
+LEEME-PRIMERO.md
+PLAN.md
+PROGRESO.md
+BLOQUEOS.md
+prompts/
+run-noche.sh
+.claude/

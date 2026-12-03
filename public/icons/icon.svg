@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>EcoPoli</title>
+  <rect width="512" height="512" rx="112" fill="#1F5E43"/>
+  <circle cx="256" cy="256" r="150" fill="#9FD3B4"/>
+  <path d="M256 150c-58 40-86 84-86 128a86 86 0 0 0 172 0c0-44-28-88-86-128z" fill="#1F5E43"/>
+  <path d="M256 210v150" stroke="#9FD3B4" stroke-width="16" stroke-linecap="round"/>
+</svg>

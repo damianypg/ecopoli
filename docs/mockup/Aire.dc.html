@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Calidad del aire</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1F5E43}a:hover{color:#164530}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #EDECE8; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #16181D; box-sizing: border-box">
+  <div style="padding: 28px 20px 120px; display: flex; flex-direction: column; gap: 18px; box-sizing: border-box">
+
+    <header style="display: flex; align-items: center; gap: 14px">
+      <div style="display: flex; flex-direction: column; gap: 2px">
+        <h1 style="margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.4px">Calidad del aire</h1>
+        <span style="font-size: 13px; color: #5E6168">Riobamba · actualizado hace 10 min</span>
+      </div>
+    </header>
+
+    <section style="background: #FAF9F7; border: 1px solid #E2E0DB; border-radius: 24px; padding: 20px; display: flex; flex-direction: column; gap: 16px">
+      <div style="display: flex; justify-content: space-between; align-items: center">
+        <div style="display: flex; flex-direction: column; gap: 2px">
+          <span style="font-size: 13px; font-weight: 600; color: #5E6168">Índice de calidad del aire (AQI)</span>
+          <span style="font-size: 56px; font-weight: 800; letter-spacing: -2px; line-height: 1">42</span>
+        </div>
+        <span style="font-size: 15px; font-weight: 700; color: #1F5E43; background: #D7EBDD; padding: 8px 14px; border-radius: 14px">Buena</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 8px">
+        <div style="position: relative; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px">
+          <span style="height: 10px; border-radius: 5px; background: #3FA34D"></span>
+          <span style="height: 10px; border-radius: 5px; background: #E8C33A"></span>
+          <span style="height: 10px; border-radius: 5px; background: #EC8B2F"></span>
+          <span style="height: 10px; border-radius: 5px; background: #D9443C"></span>
+          <span style="height: 10px; border-radius: 5px; background: #8E3FA0"></span>
+          <span style="height: 10px; border-radius: 5px; background: #6B1F2A"></span>
+          <span style="position: absolute; left: 12%; top: -5px; width: 20px; height: 20px; border-radius: 10px; background: #FFFFFF; border: 3px solid #16181D; box-sizing: border-box"></span>
+        </div>
+        <div style="display: flex; justify-content: space-between; font-size: 11px; font-weight: 600; color: #5E6168">
+          <span>Buena</span><span>Moderada</span><span>Dañina</span><span>Peligrosa</span>
+        </div>
+      </div>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 10px">
+      <h2 style="margin: 0; font-size: 17px; font-weight: 700">Contaminantes</h2>
+      <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+        <div style="background: #FAF9F7; border: 1px solid #E2E0DB; border-radius: 16px; padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 4px">
+          <span style="font-size: 12px; font-weight: 700; color: #5E6168">PM2.5</span>
+          <span style="font-size: 20px; font-weight: 800">8</span>
+          <span style="font-size: 10px; color: #5E6168">µg/m³</span>
+          <span style="width: 8px; height: 8px; border-radius: 4px; background: #3FA34D"></span>
+        </div>
+        <div style="background: #FAF9F7; border: 1px solid #E2E0DB; border-radius: 16px; padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 4px">
+          <span style="font-size: 12px; font-weight: 700; color: #5E6168">PM10</span>
+          <span style="font-size: 20px; font-weight: 800">15</span>
+          <span style="font-size: 10px; color: #5E6168">µg/m³</span>
+          <span style="width: 8px; height: 8px; border-radius: 4px; background: #3FA34D"></span>
+        </div>
+        <div style="background: #FAF9F7; border: 1px solid #E2E0DB; border-radius: 16px; padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 4px">
+          <span style="font-size: 12px; font-weight: 700; color: #5E6168">O₃</span>
+          <span style="font-size: 20px; font-weight: 800">61</span>
+          <span style="font-size: 10px; color: #5E6168">µg/m³</span>
+          <span style="width: 8px; height: 8px; border-radius: 4px; background: #E8C33A"></span>
+        </div>
+        <div style="background: #FAF9F7; border: 1px solid #E2E0DB; border-radius: 16px; padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 4px">
+          <span style="font-size: 12px; font-weight: 700; color: #5E6168">NO₂</span>
+          <span style="font-size: 20px; font-weight: 800">6</span>
+          <span style="font-size: 10px; color: #5E6168">µg/m³</span>
+          <span style="width: 8px; height: 8px; border-radius: 4px; background: #3FA34D"></span>
+        </div>
+      </div>
+    </section>
+
+    <section style="background: #E1EDE6; border-radius: 20px; padding: 16px; display: flex; gap: 12px; align-items: flex-start">
+      <span style="width: 36px; height: 36px; border-radius: 18px; background: #1F5E43; color: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+      </span>
+      <div style="display: flex; flex-direction: column; gap: 4px">
+        <span style="font-size: 15px; font-weight: 700; color: #16181D">Puedes salir con normalidad</span>
+        <span style="font-size: 13px; color: #2F4A3C; line-height: 1.45">Buen momento para caminar o hacer ejercicio al aire libre. Si eres sensible al ozono, evita el esfuerzo fuerte al mediodía.</span>
+      </div>
+    </section>
+
+    <section style="background: #FAF9F7; border: 1px solid #E2E0DB; border-radius: 20px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
+      <div style="display: flex; justify-content: space-between; align-items: center">
+        <h2 style="margin: 0; font-size: 17px; font-weight: 700">Próximas 24 horas</h2>
+        <span style="font-size: 12px; color: #5E6168">AQI cada 3 h</span>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 8px; align-items: end; height: 76px">
+        <span style="height: 34px; border-radius: 6px; background: #3FA34D"></span>
+        <span style="height: 40px; border-radius: 6px; background: #3FA34D"></span>
+        <span style="height: 58px; border-radius: 6px; background: #E8C33A"></span>
+        <span style="height: 66px; border-radius: 6px; background: #E8C33A"></span>
+        <span style="height: 48px; border-radius: 6px; background: #3FA34D"></span>
+        <span style="height: 30px; border-radius: 6px; background: #3FA34D"></span>
+        <span style="height: 24px; border-radius: 6px; background: #3FA34D"></span>
+        <span style="height: 28px; border-radius: 6px; background: #3FA34D"></span>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 8px; font-size: 11px; color: #5E6168; text-align: center">
+        <span>Ahora</span><span>21h</span><span>0h</span><span>3h</span><span>6h</span><span>9h</span><span>12h</span><span>15h</span>
+      </div>
+    </section>
+  </div>
+
+  <nav aria-label="Navegación principal" style="position: absolute; left: 16px; right: 16px; bottom: 20px; height: 72px; background: #FAF9F7; border: 1px solid #E2E0DB; border-radius: 28px; box-shadow: 0 8px 24px rgba(28,36,51,0.10); display: flex; align-items: center; justify-content: space-around; padding: 0 6px; box-sizing: border-box">
+    <a href="Main.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; width: 62px; padding: 7px 0; border-radius: 16px; color: #5E6168; text-decoration: none; font-size: 11px; font-weight: 600">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Inicio</a>
+    <a href="Aire.dc.html" aria-current="page" style="display: flex; flex-direction: column; align-items: center; gap: 3px; width: 62px; padding: 7px 0; border-radius: 16px; background: #E1EDE6; color: #1F5E43; text-decoration: none; font-size: 11px; font-weight: 700">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h11a3 3 0 1 0-3-3"/><path d="M3 12h16a3 3 0 1 1-3 3"/><path d="M3 16h7"/></svg>Aire</a>
+    <a href="Clasificar.dc.html" aria-label="Clasificar residuo con la cámara" style="width: 60px; height: 60px; border-radius: 30px; background: #1C2433; color: #FFFFFF; display: flex; align-items: center; justify-content: center; margin-top: -30px; box-shadow: 0 8px 18px rgba(28,36,51,0.30)">
+      <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></svg></a>
+    <a href="UV.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; width: 62px; padding: 7px 0; border-radius: 16px; color: #5E6168; text-decoration: none; font-size: 11px; font-weight: 600">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>UV</a>
+    <a href="Mapa.dc.html" style="display: flex; flex-direction: column; align-items: center; gap: 3px; width: 62px; padding: 7px 0; border-radius: 16px; color: #5E6168; text-decoration: none; font-size: 11px; font-weight: 600">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Mapa</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

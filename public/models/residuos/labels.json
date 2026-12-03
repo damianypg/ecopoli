@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "input": {
+    "width": 224,
+    "height": 224,
+    "channels": 3,
+    "range": [
+      0,
+      255
+    ],
+    "layout": "NHWC"
+  },
+  "classes": [
+    "battery",
+    "biological",
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "categories": {
+    "battery": "peligrosos",
+    "biological": "organicos",
+    "cardboard": "reciclables",
+    "glass": "reciclables",
+    "metal": "reciclables",
+    "paper": "reciclables",
+    "plastic": "reciclables",
+    "trash": "no_reciclables"
+  },
+  "trained_at": "2026-12-02T06:49:59+00:00",
+  "reduced": false,
+  "test_accuracy": 0.8759,
+  "test_accuracy_by_bin": 0.9522,
+  "datasets": [
+    "TrashNet (garythung/trashnet)",
+    "Garbage Classification 12 clases (battery, biological)"
+  ]
+}

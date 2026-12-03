@@ -1,0 +1,16 @@
+# Dependencias de Python para ml/ (Python 3.14, entorno .venv en la raíz).
+# Instalar: python3 -m venv .venv && .venv/bin/pip install -r ml/requirements.txt
+# TensorFlow va aparte en .venv-tf (Python 3.12), ver ml/classifier.
+folium==1.0.0
+# HiGHS: solver de PuLP 4 (ya no trae CBC incluido)
+highspy==1.16.0
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.2
+PuLP==4.3.1
+# Proyección UTM 17S (EPSG:32717) para distancias en metros
+pyproj==3.8.0
+pytest==9.2.0
+requests==2.34.2
+scikit-learn==1.9.1
+scipy==1.18.1
