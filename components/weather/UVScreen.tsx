@@ -1,5 +1,6 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { CheckIcon } from "@/components/icons";
 import {
   dailyPeak,
@@ -15,6 +16,12 @@ import type { UserLocation } from "@/lib/location";
 import { updatedAgo, useNowMinute, useOpenMeteo } from "@/lib/useOpenMeteo";
 import { DataAttribution, ErrorCard, LocationNotice, ScreenHeader, Skeleton, StaleNotice } from "./Common";
 
+// Leaflet solo funciona en el navegador.
+const UVRegionMap = dynamic(() => import("./UVRegionMap"), {
+  ssr: false,
+  loading: () => <div className="h-[220px] w-full animate-pulse rounded-2xl bg-[#E4E2DC]" />,
+});
+
 const loadUV = (lat: number, lon: number, force: boolean) => getUV(lat, lon, { force });
 const loadRegion = (_lat: number, _lon: number, force: boolean) => getRegionalUV({ force });
 
@@ -23,7 +30,8 @@ export default function UVScreen() {
   const region = useOpenMeteo(loadRegion);
   const nowMinute = useNowMinute();
 
-  const place = location.status === "device" ? "Tu ubicación" : "Riobamba · 2 750 m de altura";
+  // Un solo lugar para toda la pantalla: tarjeta, gráfico y marcador del mapa.
+  const place = location.status === "device" ? "Tu ubicación" : "Campus ESPOCH · Riobamba, 2 750 m";
   const subtitle = data ? `${place} · ${updatedAgo(data.fetchedAt, nowMinute)}` : `${place} · cargando…`;
 
   return (
@@ -46,9 +54,9 @@ export default function UVScreen() {
       {region.error && !region.data ? (
         <ErrorCard message={region.error} onRetry={region.retry} />
       ) : region.data && data ? (
-        <RegionalStrip region={region.data} day={uvDisplayDay(data.current.time).day} location={location} />
+        <RegionalMap region={region.data} data={data} location={location} />
       ) : (
-        <Skeleton className="h-[120px]" />
+        <Skeleton className="h-[330px]" />
       )}
 
       {data && <Tips data={data} />}
@@ -165,65 +173,70 @@ function UVContent({ data }: { data: UVData }) {
   );
 }
 
-function distanceKm(aLat: number, aLon: number, bLat: number, bLon: number) {
-  const rad = Math.PI / 180;
-  const dLat = (bLat - aLat) * rad;
-  const dLon = (bLon - aLon) * rad;
-  const h = Math.sin(dLat / 2) ** 2 + Math.cos(aLat * rad) * Math.cos(bLat * rad) * Math.sin(dLon / 2) ** 2;
-  return 2 * 6371 * Math.asin(Math.sqrt(h));
-}
-
-function RegionalStrip({ region, day, location }: { region: RegionalUV; day: string; location: UserLocation }) {
-  // "Tú" se marca en la ciudad más cercana si estás a menos de 60 km.
-  let nearest: string | null = null;
-  let best = 60;
-  for (const p of region.points) {
-    const d = distanceKm(location.lat, location.lon, p.lat, p.lon);
-    if (d < best) {
-      best = d;
-      nearest = p.id;
-    }
-  }
+function RegionalMap({ region, data, location }: { region: RegionalUV; data: UVData; location: UserLocation }) {
+  // El mismo día y la misma serie que la tarjeta y el gráfico de arriba.
+  const { day, isTomorrow } = uvDisplayDay(data.current.time);
+  const ownPeak = dailyPeak(data.hourly.time, data.hourly.uvIndex, day)?.value ?? null;
+  const cities = region.points.map((p) => ({
+    id: p.id,
+    name: p.name,
+    lat: p.lat,
+    lon: p.lon,
+    peak: dailyPeak(p.hourlyTime, p.hourly, day)?.value ?? null,
+  }));
+  const isDevice = location.status === "device";
+  const place = { lat: location.lat, lon: location.lon, label: isDevice ? "Tú" : "ESPOCH", peak: ownPeak };
 
   return (
     <section
-      className="flex flex-col gap-2 rounded-[20px] border border-line bg-page px-4 py-3.5"
+      className="flex flex-col gap-2.5 rounded-[20px] border border-line bg-page px-4 py-3.5"
       aria-labelledby="uv-region"
     >
       <div className="flex items-center justify-between gap-2">
         <h2 id="uv-region" className="text-[16px] font-bold">
-          Mapa regional
+          UV en Ecuador
         </h2>
-        <span className="text-[12px] text-muted">Costa → Sierra → Amazonía</span>
+        <span className="text-[12px] text-muted">Pico {isTomorrow ? "de mañana" : "de hoy"}</span>
       </div>
-      <ul className="grid grid-cols-4 gap-1 overflow-hidden rounded-xl">
-        {region.points.map((p) => {
-          const peak = dailyPeak(p.hourlyTime, p.hourly, day);
-          const v = peak?.value ?? null;
-          const l = v === null ? null : uvLevel(v);
-          return (
-            <li
-              key={p.id}
-              className="relative flex flex-col items-center gap-0.5 px-1 pt-2 pb-2.5"
-              style={{ background: l?.badgeBg ?? "#E2E0DB", color: l?.badgeFg ?? "#16181D" }}
-            >
-              {nearest === p.id && (
-                <span className="mb-0.5 rounded-full bg-ink px-2 py-px text-[10px] font-bold text-white">Tú</span>
-              )}
-              <span className="text-[22px] leading-tight font-extrabold">{v === null ? "—" : roundUv(v)}</span>
-              <span className="text-[11px] font-bold">{p.name}</span>
-              <span className="text-[10px] opacity-90">{l?.label ?? "Sin dato"}</span>
-            </li>
-          );
-        })}
-      </ul>
-      <div className="grid grid-cols-4 gap-1 text-center text-[11px] font-semibold text-muted" aria-hidden>
-        {region.points.map((p) => (
-          <span key={p.id}>{p.region}</span>
+      <div
+        className="relative isolate overflow-hidden rounded-2xl"
+        role="group"
+        aria-label="Mapa de Ecuador con el pico de UV por ciudad. Los mismos valores están en la lista de abajo."
+      >
+        <UVRegionMap cities={cities} place={place} />
+      </div>
+      <ul className="grid grid-cols-2 gap-x-3 gap-y-1.5 text-[13px]" aria-label={`Pico de UV ${isTomorrow ? "de mañana" : "de hoy"}`}>
+        <li className="col-span-2 flex items-center gap-2 font-semibold">
+          <span aria-hidden className="h-3.5 w-3.5 shrink-0 rounded-full border-[3px] border-map" />
+          <span className="flex-1">{isDevice ? "Tú (tu ubicación)" : "Campus ESPOCH (lugar de esta pantalla)"}</span>
+          <PeakBadge value={ownPeak} />
+        </li>
+        {cities.map((c) => (
+          <li key={c.id} className="flex items-center gap-2">
+            <span className="flex-1">{c.name}</span>
+            <PeakBadge value={c.peak} />
+          </li>
         ))}
-      </div>
-      <p className="text-[11px] text-muted">Pico del día en cada ciudad (pronóstico CAMS).</p>
+      </ul>
+      <p className="text-[11px] text-muted">
+        Círculos: pico del día en cada ciudad (pronóstico CAMS). El anillo oscuro es el lugar de la tarjeta y el gráfico
+        de arriba.
+      </p>
     </section>
+  );
+}
+
+function PeakBadge({ value }: { value: number | null }) {
+  const l = value === null ? null : uvLevel(value);
+  return (
+    <span
+      className="min-w-[30px] rounded-lg px-1.5 py-0.5 text-center text-[12px] font-extrabold"
+      style={{ background: l?.badgeBg ?? "#E2E0DB", color: l?.badgeFg ?? "#16181D" }}
+      title={l?.label}
+    >
+      {value === null ? "—" : roundUv(value)}
+      <span className="sr-only"> ({l?.label ?? "sin dato"})</span>
+    </span>
   );
 }
 

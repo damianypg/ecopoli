@@ -278,3 +278,12 @@ Decisiones tomadas sin supervisión. Formato: fecha · decisión · por qué · 
 ### 2026-12-02 · Logo oficial
 - **Decisión:** se usan los archivos del kit `marca/` tal cual (copiados a `public/icons/` y `public/favicon.ico`); se borran los íconos genéricos y `scripts/gen-icons.py`, que los habría vuelto a dibujar. En la presentación de escritorio (fondo verde oscuro) se usa `ecopoli-logo-horizontal-oscuro.svg`, la variante del mismo kit para fondos oscuros; en "Acerca de" (fondo claro), `ecopoli-logo-horizontal.svg`. `marca/` no entra al build ni al repo.
 - **Por qué:** el logo horizontal normal tiene "Eco" en `#16181D`: sobre `#143D2C` el contraste es ≈ 1,6:1.
+
+### 2026-12-02 · Mapa de UV de Ecuador y un solo lugar por pantalla
+- **Decisión:** en `/uv`, "Mapa regional" pasa a un mapa Leaflet (OSM, sin zoom con la rueda, 220 px) con 7 ciudades (Guayaquil, Manta, Quito, Riobamba, Cuenca, Puyo, Tena; una sola petición a Open-Meteo). Cada ciudad es un círculo con el pico del día en el color de la escala (variante con contraste ≥ 4,5:1). El lugar de la pantalla es un anillo oscuro con "Tú · N" (o "ESPOCH · N") y su valor sale de la misma serie que la tarjeta y el gráfico; ya no se marca "la ciudad más cercana".
+- **Ubicación imprecisa:** si el dispositivo informa precisión peor que 3 km (típico de la ubicación por IP o red) no se usa: se muestra el campus con un aviso y el botón "Intentar de nuevo". Se pide `enableHighAccuracy` para que el teléfono use GPS.
+- **Descartado:** mostrar la posición imprecisa con un círculo de error (los datos de aire y UV serían de otro lugar).
+
+### 2026-12-02 · Enlaces "tachados" y la isla del marco
+- **Decisión:** los enlaces usan `text-underline-position: under` y un desplazamiento fijo; la isla del teléfono de escritorio pasa a una franja del marco (52 px) fuera del iframe, y dentro del iframe ya no se simula zona segura superior.
+- **Por qué:** en Safari el subrayado "desde la fuente" caía a media altura y parecía tachado; la isla superpuesta tapaba los títulos al hacer scroll.

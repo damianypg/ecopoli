@@ -70,12 +70,15 @@ export interface RegionalUV {
   points: (RegionPoint & { current: Num; hourlyTime: string[]; hourly: Num[] })[];
 }
 
-/** Franja oeste → este de Ecuador para el "mapa regional" de UV (puntos reales). */
+/** Ciudades del mapa de UV de Ecuador (Costa, Sierra y Amazonía; coordenadas del centro urbano). */
 export const REGION_POINTS: readonly RegionPoint[] = [
   { id: "guayaquil", name: "Guayaquil", region: "Costa", lat: -2.19, lon: -79.89 },
-  { id: "riobamba", name: "Riobamba", region: "Sierra", lat: -1.66, lon: -78.65 },
+  { id: "manta", name: "Manta", region: "Costa", lat: -0.95, lon: -80.73 },
   { id: "quito", name: "Quito", region: "Sierra", lat: -0.18, lon: -78.47 },
+  { id: "riobamba", name: "Riobamba", region: "Sierra", lat: -1.66, lon: -78.65 },
+  { id: "cuenca", name: "Cuenca", region: "Sierra", lat: -2.9, lon: -79.0 },
   { id: "puyo", name: "Puyo", region: "Amazonía", lat: -1.49, lon: -77.99 },
+  { id: "tena", name: "Tena", region: "Amazonía", lat: -0.99, lon: -77.81 },
 ];
 
 export class OpenMeteoError extends Error {}
@@ -301,7 +304,7 @@ export async function getUV(lat: number, lon: number, opts: FetchOptions = {}): 
 
 /** UV de los puntos de REGION_POINTS en una sola petición. */
 export async function getRegionalUV(opts: FetchOptions = {}): Promise<RegionalUV> {
-  return cached<RegionalUV>("uv:region", opts, async () => {
+  return cached<RegionalUV>("uv:region:v2", opts, async () => {
     const raw = await requestJson(
       {
         latitude: REGION_POINTS.map((p) => p.lat).join(","),

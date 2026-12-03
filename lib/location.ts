@@ -8,6 +8,8 @@
  *   (antes se explica para qué; DECISIONES-NOCHE §7). Si aceptó una vez, en las
  *   siguientes visitas se vuelve a pedir sola (el navegador ya no pregunta).
  * - Si la niega o falla, se vuelve al campus.
+ * - Si llega imprecisa (precisión peor que 3 km: suele ser por IP o por la red), tampoco
+ *   se usa: se muestra el campus con un aviso, para no dar datos de un lugar equivocado.
  * - Las coordenadas se redondean a 2 decimales (~1 km) y no se guardan ni se envían
  *   a ningún lado salvo a Open-Meteo.
  */
@@ -16,7 +18,15 @@ import { useEffect, useSyncExternalStore } from "react";
 import { CAMPUS_CENTER } from "@/config/campus";
 import { roundCoord } from "@/lib/openmeteo";
 
-export type LocationStatus = "default" | "locating" | "device" | "denied" | "unavailable";
+export type LocationStatus = "default" | "locating" | "device" | "imprecise" | "denied" | "unavailable";
+
+/** Precisión máxima aceptada (metros). Peor que esto suele ser ubicación por IP o red. */
+export const MAX_ACCURACY_M = 3000;
+
+/** ¿Sirve esta posición del dispositivo? Sin dato de precisión se toma como imprecisa. */
+export function isPreciseFix(accuracyM: number | null | undefined): boolean {
+  return typeof accuracyM === "number" && Number.isFinite(accuracyM) && accuracyM <= MAX_ACCURACY_M;
+}
 
 export interface UserLocation {
   lat: number;
@@ -24,6 +34,8 @@ export interface UserLocation {
   status: LocationStatus;
   /** Texto corto para la cabecera ("Riobamba" o "Tu ubicación"). */
   label: string;
+  /** Precisión que informó el dispositivo (m), si la descartamos por imprecisa. */
+  accuracyM?: number;
 }
 
 const PREF_KEY = "ecopoli:geo";
@@ -65,6 +77,10 @@ export function requestDeviceLocation() {
   navigator.geolocation.getCurrentPosition(
     (pos) => {
       savePref("granted");
+      if (!isPreciseFix(pos.coords.accuracy)) {
+        set({ ...DEFAULT, status: "imprecise", accuracyM: pos.coords.accuracy });
+        return;
+      }
       set({
         lat: roundCoord(pos.coords.latitude),
         lon: roundCoord(pos.coords.longitude),
@@ -77,7 +93,7 @@ export function requestDeviceLocation() {
       if (denied) savePref("denied");
       set({ ...DEFAULT, status: denied ? "denied" : "unavailable" });
     },
-    { enableHighAccuracy: false, timeout: 10_000, maximumAge: 10 * 60 * 1000 },
+    { enableHighAccuracy: true, timeout: 15_000, maximumAge: 10 * 60 * 1000 },
   );
 }
 

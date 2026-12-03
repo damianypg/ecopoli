@@ -53,7 +53,8 @@
 }
 
 html.ecopoli-embedded {
-  --safe-top: 48px;
+  /* La isla es parte del marco (franja superior fuera del iframe): no tapa contenido. */
+  --safe-top: 0px;
   --safe-bottom: 20px;
   /* El iframe no necesita barra de desplazamiento visible: se siente como un teléfono. */
   scrollbar-width: none;
@@ -96,6 +97,14 @@ html.ecopoli-embedded::-webkit-scrollbar {
 
   a {
     color: inherit;
+    /*
+     * Subrayado debajo de las letras, sin depender de la métrica de la fuente: en
+     * Safari (iPhone) la posición "desde la fuente" de Plus Jakarta Sans ponía la
+     * línea a media altura y los enlaces pequeños se veían tachados.
+     */
+    text-underline-position: under;
+    text-underline-offset: 2px;
+    text-decoration-thickness: 1px;
   }
 
   /* Formularios en claro también en Safari (iPhone) y Chrome (Android). */

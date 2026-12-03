@@ -151,7 +151,7 @@ describe("cliente Open-Meteo", () => {
     const one = { latitude: 0, longitude: 0, current: { uv_index: 0 }, hourly: { time, uv_index: time.map(() => 5) } };
     const fetchImpl = okFetch(REGION_POINTS.map(() => one));
     const r = await getRegionalUV({ fetchImpl });
-    expect(r.points.map((p) => p.name)).toEqual(["Guayaquil", "Riobamba", "Quito", "Puyo"]);
+    expect(r.points.map((p) => p.name)).toEqual(["Guayaquil", "Manta", "Quito", "Riobamba", "Cuenca", "Puyo", "Tena"]);
     const url = new URL(String((fetchImpl as unknown as ReturnType<typeof vi.fn>).mock.calls[0][0]));
     expect(url.searchParams.get("latitude")?.split(",")).toHaveLength(REGION_POINTS.length);
   });

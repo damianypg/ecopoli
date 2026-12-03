@@ -35,7 +35,9 @@ export function LocationNotice({ location }: { location: UserLocation }) {
   const message =
     location.status === "denied"
       ? "No diste permiso de ubicación; mostramos el campus ESPOCH."
-      : location.status === "unavailable"
+      : location.status === "imprecise"
+        ? `Tu ubicación llegó imprecisa (±${Math.round((location.accuracyM ?? 0) / 1000)} km; suele pasar cuando se calcula por internet y no por GPS). Para no mostrarte datos de otro lugar, usamos el campus ESPOCH.`
+        : location.status === "unavailable"
         ? "No pudimos obtener tu ubicación; mostramos el campus ESPOCH."
         : "Mostramos el campus ESPOCH. Si compartes tu ubicación, la usamos solo para pedir los datos de tu zona; no se guarda.";
 
@@ -50,7 +52,11 @@ export function LocationNotice({ location }: { location: UserLocation }) {
           className="flex min-h-11 shrink-0 items-center gap-1.5 rounded-xl bg-primary px-3 text-[13px] font-bold text-white disabled:opacity-70"
         >
           <LocateIcon size={16} aria-hidden />
-          {location.status === "locating" ? "Ubicando…" : "Usar mi ubicación"}
+          {location.status === "locating"
+            ? "Ubicando…"
+            : location.status === "imprecise"
+              ? "Intentar de nuevo"
+              : "Usar mi ubicación"}
         </button>
       )}
     </div>
@@ -63,7 +69,12 @@ export function DataAttribution() {
       <InfoIcon size={14} className="mt-0.5 shrink-0" aria-hidden />
       <p>
         Datos:{" "}
-        <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer" className="font-semibold underline">
+        <a
+          href="https://open-meteo.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-semibold underline underline-offset-2"
+        >
           Open-Meteo
         </a>{" "}
         /{" "}
@@ -71,7 +82,7 @@ export function DataAttribution() {
           href="https://atmosphere.copernicus.eu/"
           target="_blank"
           rel="noopener noreferrer"
-          className="font-semibold underline"
+          className="font-semibold underline underline-offset-2"
         >
           Copernicus CAMS
         </a>{" "}
@@ -80,7 +91,7 @@ export function DataAttribution() {
           href="https://creativecommons.org/licenses/by/4.0/deed.es"
           target="_blank"
           rel="noopener noreferrer"
-          className="underline"
+          className="underline underline-offset-2"
         >
           CC-BY 4.0
         </a>

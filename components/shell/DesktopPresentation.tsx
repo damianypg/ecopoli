@@ -9,6 +9,8 @@ import { withBase } from "@/lib/base-path";
 const SCREEN_W = 390;
 const SCREEN_H = 844;
 const BEZEL = 14;
+/** Alto de la franja superior con la isla (fuera del iframe). */
+const ISLAND_STRIP = 52;
 const PHONE_W = SCREEN_W + BEZEL * 2;
 const PHONE_H = SCREEN_H + BEZEL * 2;
 const MARGIN_Y = 48;
@@ -113,17 +115,17 @@ export default function DesktopPresentation() {
               className="relative h-full w-full rounded-[62px] bg-[#0E1116] shadow-[0_0_0_2px_#3A4250,0_50px_100px_rgba(0,0,0,0.45),inset_0_0_0_2px_#1C2129]"
               style={{ padding: BEZEL }}
             >
-              <div className="relative h-full w-full overflow-hidden rounded-[48px] bg-page">
+              <div className="relative flex h-full w-full flex-col overflow-hidden rounded-[48px] bg-page">
+                {/* Franja de la isla: es parte del marco, no del contenido, así que nada
+                    del iframe pasa por debajo al hacer scroll. */}
+                <div aria-hidden className="relative shrink-0" style={{ height: ISLAND_STRIP }}>
+                  <span className="absolute top-[11px] left-1/2 h-[34px] w-[122px] -translate-x-1/2 rounded-full bg-black" />
+                </div>
                 <iframe
                   src={src}
                   title="EcoPoli funcionando dentro de un teléfono"
                   allow="camera; geolocation"
-                  className="block h-full w-full border-0"
-                />
-                {/* Isla */}
-                <span
-                  aria-hidden
-                  className="pointer-events-none absolute top-[11px] left-1/2 h-[34px] w-[122px] -translate-x-1/2 rounded-full bg-black"
+                  className="block w-full flex-1 border-0"
                 />
                 {/* Indicador de inicio */}
                 <span
