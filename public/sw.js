@@ -9,7 +9,7 @@
  * - APIs externas (Open-Meteo, tiles del mapa) no se tocan: siempre van a la red.
  * Cambia VERSION para invalidar la caché al publicar cambios grandes.
  */
-const VERSION = "ecopoli-v4";
+const VERSION = "ecopoli-v5";
 const SCOPE = new URL(self.registration.scope).pathname; // "/" o "/ecopoli/"
 // En GitHub Pages las páginas terminan en "/" (aire/ → aire/index.html); se avisa con ?slash=1 al registrar.
 const SLASH = new URL(self.location.href).searchParams.get("slash") === "1" ? "/" : "";
@@ -25,7 +25,7 @@ const SHELL = [
   page("acerca"),
   `${SCOPE}data/tachos-resultado.json`,
   `${SCOPE}manifest.webmanifest`,
-  `${SCOPE}icons/icon.svg`,
+  `${SCOPE}icons/ecopoli-icono.svg`,
   `${SCOPE}icons/icon-192.png`,
   `${SCOPE}icons/icon-512.png`,
 ];

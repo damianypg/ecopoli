@@ -19,7 +19,6 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#1F5E43",
     categories: ["education", "utilities", "weather"],
     icons: [
-      { src: withBase("/icons/icon.svg"), sizes: "any", type: "image/svg+xml", purpose: "any" },
       { src: withBase("/icons/icon-192.png"), sizes: "192x192", type: "image/png", purpose: "any" },
       { src: withBase("/icons/icon-512.png"), sizes: "512x512", type: "image/png", purpose: "any" },
       { src: withBase("/icons/icon-maskable-512.png"), sizes: "512x512", type: "image/png", purpose: "maskable" },

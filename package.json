@@ -8,7 +8,6 @@
     "build:pages": "node scripts/gen-qr.mjs && GITHUB_PAGES=true next build",
     "start": "next start -p 3101 -H 0.0.0.0",
     "lint": "eslint .",
-    "icons": "python3 scripts/gen-icons.py",
     "test": "vitest run",
     "qr": "node scripts/gen-qr.mjs"
   },

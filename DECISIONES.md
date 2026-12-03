@@ -27,7 +27,7 @@ Decisiones tomadas sin supervisión. Formato: fecha · decisión · por qué · 
 - **Por qué:** CLAUDE.md lo pide; un intento previo había dejado SVG inline porque no podía usar npm.
 
 ### 2026-12-02 · Íconos PNG generados con un script sin dependencias
-- **Decisión:** `scripts/gen-icons.py` dibuja los PNG con la librería estándar de Python (`npm run icons`).
+- **Decisión:** `scripts/gen-icons.py` dibuja los PNG con la librería estándar de Python (`npm run icons`). *(Reemplazado después por el kit de marca oficial; ver "Logo oficial" al final.)*
 - **Por qué:** no hay ImageMagick ni Pillow garantizados y no se instalan paquetes del sistema.
 
 ### 2026-12-02 · Service worker propio y solo en producción
@@ -266,3 +266,15 @@ Decisiones tomadas sin supervisión. Formato: fecha · decisión · por qué · 
 ### 2026-12-02 · Historia nueva para el repo público
 - **Decisión:** la rama `pages` es huérfana (sin el historial de `main`) y sus commits usan la identidad noreply de GitHub. No se publican las notas internas de trabajo (instrucciones de la noche, prompts, progreso y bloqueos con datos del servidor).
 - **Por qué:** los commits de `main` llevan un correo personal y las notas internas tienen datos del servidor.
+
+### 2026-12-02 · Texto oscuro sobre fondos oscuros: regla base fuera de las capas
+- **Decisión:** las reglas base de `app/globals.css` (`a { color: inherit }`, formularios, botones) pasan a `@layer base`. La app queda solo en modo claro: `color-scheme: light`, `<meta name="color-scheme" content="light">` y la variante `dark:` de Tailwind atada a una clase que nunca se usa. `tests/contrast.test.ts` comprueba ≥ 4.5:1 en los colores fijos y en los niveles de aire y UV.
+- **Por qué:** en Tailwind v4 las utilidades viven en capas y cualquier regla suelta les gana. `a { color: inherit }` anulaba `text-white` en todos los `<Link>`: el título de la tarjeta "Ahora en…" y el ícono de la cámara salían casi negros sobre `#1C2433`. No era el modo oscuro del sistema (la app no tenía `prefers-color-scheme`).
+
+### 2026-12-02 · Espacio para la barra inferior
+- **Decisión:** `#app-root` deja abajo `--bottom-nav-space` = 72 px (barra) + 30 px (cámara) + `max(20px, safe-area-inset-bottom)` + 24 px, en vez de `pb-32` fijo.
+- **Por qué:** en iPhone, con la barra de gestos, 128 px no alcanzaban y "Acciones rápidas" quedaba tapada.
+
+### 2026-12-02 · Logo oficial
+- **Decisión:** se usan los archivos del kit `marca/` tal cual (copiados a `public/icons/` y `public/favicon.ico`); se borran los íconos genéricos y `scripts/gen-icons.py`, que los habría vuelto a dibujar. En la presentación de escritorio (fondo verde oscuro) se usa `ecopoli-logo-horizontal-oscuro.svg`, la variante del mismo kit para fondos oscuros; en "Acerca de" (fondo claro), `ecopoli-logo-horizontal.svg`. `marca/` no entra al build ni al repo.
+- **Por qué:** el logo horizontal normal tiene "Eco" en `#16181D`: sobre `#143D2C` el contraste es ≈ 1,6:1.

@@ -24,11 +24,15 @@ export const metadata: Metadata = {
     "App ciudadana ambiental: calidad del aire, radiación UV, clasificación de residuos y mapa de tachos del campus ESPOCH.",
   applicationName: "EcoPoli",
   icons: {
+    // Kit de marca oficial (marca/), copiado tal cual en public/.
     icon: [
-      { url: withBase("/icons/icon.svg"), type: "image/svg+xml" },
-      { url: withBase("/icons/icon-192.png"), sizes: "192x192", type: "image/png" },
+      { url: withBase("/favicon.ico"), sizes: "16x16 32x32 48x48" },
+      { url: withBase("/icons/ecopoli-favicon.svg"), type: "image/svg+xml" },
+      { url: withBase("/icons/favicon-16.png"), sizes: "16x16", type: "image/png" },
+      { url: withBase("/icons/favicon-32.png"), sizes: "32x32", type: "image/png" },
+      { url: withBase("/icons/favicon-48.png"), sizes: "48x48", type: "image/png" },
     ],
-    apple: withBase("/icons/apple-touch-icon.png"),
+    apple: [{ url: withBase("/icons/apple-touch-icon-180.png"), sizes: "180x180", type: "image/png" }],
   },
   appleWebApp: {
     capable: true,
@@ -42,6 +46,8 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
+  // Solo modo claro: <meta name="color-scheme" content="light">.
+  colorScheme: "light",
   // Se puede ampliar con dos dedos (accesibilidad); el zoom accidental se evita con
   // touch-action y letra de 16 px en los campos (globals.css).
 };
@@ -55,7 +61,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body className="bg-page font-sans text-ink antialiased">
         <AppShell>
-          <div id="app-root" className="mx-auto min-h-dvh w-full max-w-md pb-32">
+          <div id="app-root" className="mx-auto min-h-dvh w-full max-w-md">
             {children}
           </div>
           <BottomNav />

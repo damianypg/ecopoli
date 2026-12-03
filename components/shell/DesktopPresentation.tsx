@@ -52,11 +52,16 @@ export default function DesktopPresentation() {
       />
       <div className="relative mx-auto grid min-h-full max-w-[1240px] grid-cols-1 items-center gap-x-14 px-10 py-6 min-[900px]:grid-cols-[minmax(260px,1fr)_auto] xl:grid-cols-[1fr_auto_1fr]">
         <section className="hidden max-w-[400px] flex-col gap-6 justify-self-end min-[900px]:flex">
-          <div className="flex items-center gap-3">
-            {/* eslint-disable-next-line @next/next/no-img-element -- SVG estático de public/ */}
-            <img src={withBase("/icons/icon.svg")} alt="" width={44} height={44} className="rounded-xl" />
-            <span className="text-[22px] font-extrabold tracking-tight">EcoPoli</span>
-          </div>
+          {/* Logo oficial, variante del kit para fondos oscuros (la normal tiene "Eco" en
+              casi negro y no se leería sobre este verde). */}
+          {/* eslint-disable-next-line @next/next/no-img-element -- SVG estático de public/ */}
+          <img
+            src={withBase("/icons/ecopoli-logo-horizontal-oscuro.svg")}
+            alt="EcoPoli"
+            width={143}
+            height={56}
+            className="h-14 w-auto self-start"
+          />
           <div className="flex flex-col gap-3">
             <h1 className="text-[40px] leading-[1.08] font-extrabold tracking-tight text-balance">
               EcoPoli está pensada para el celular

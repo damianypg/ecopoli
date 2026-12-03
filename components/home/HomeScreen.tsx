@@ -58,7 +58,13 @@ export default function HomeScreen() {
         <div className="flex flex-col gap-1">
           <div className="mb-1.5 flex items-center gap-1.5">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={withBase("/icons/icon.svg")} alt="" width={34} height={34} className="rounded-[10px]" />
+            <img
+              src={withBase("/icons/ecopoli-icono.svg")}
+              alt=""
+              width={34}
+              height={34}
+              className="h-[34px] w-[34px] rounded-[10px]"
+            />
             <span className="text-[17px] font-extrabold tracking-[-0.3px]">
               Eco<span className="text-primary">Poli</span>
             </span>

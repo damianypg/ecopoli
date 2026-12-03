@@ -3,6 +3,7 @@ import Link from "next/link";
 import SimulatedBanner from "@/components/SimulatedBanner";
 import { ChevronLeftIcon } from "@/components/icons";
 import { TACHOS, TACHOS_NOTA, WASTE_CATEGORIES } from "@/config/tachos";
+import { withBase } from "@/lib/base-path";
 
 export const metadata: Metadata = { title: "Acerca de" };
 
@@ -59,6 +60,16 @@ export default function Page() {
         </Link>
         <h1 className="text-[24px] font-extrabold">Acerca de EcoPoli</h1>
       </header>
+
+      {/* Logo oficial (kit de marca), tal cual. */}
+      {/* eslint-disable-next-line @next/next/no-img-element -- SVG estático de public/ */}
+      <img
+        src={withBase("/icons/ecopoli-logo-horizontal.svg")}
+        alt="EcoPoli"
+        width={163}
+        height={64}
+        className="h-16 w-auto self-start"
+      />
 
       <section className="flex flex-col gap-2" aria-labelledby="proposito">
         <h2 id="proposito" className="text-[17px] font-bold">

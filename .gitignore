@@ -57,3 +57,6 @@ BLOQUEOS.md
 prompts/
 run-noche.sh
 .claude/
+
+# Kit de marca original (fuente). Lo que usa la app está copiado en public/icons y public/favicon.ico.
+marca/
